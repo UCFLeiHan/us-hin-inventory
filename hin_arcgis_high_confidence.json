@@ -1,0 +1,3371 @@
+[
+  {
+    "state": "CA",
+    "place": "San Francisco",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "dc5040dda41242b5a87ae79fd343e4e8",
+        "title": "Vision Zero High Injury Network Map",
+        "type": "Web Map",
+        "owner": "dph.opendata_sfgov",
+        "url": null,
+        "snippet": "Traffic related injuries and Vision Zero High Injury Network in San Francisco, CA."
+      },
+      {
+        "score": 9,
+        "id": "25d06501f18e458491ca7c6d4e3813b4",
+        "title": "vz_hin_2017_single_line",
+        "type": "Feature Service",
+        "owner": "dph.opendata_sfgov",
+        "url": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/vz_hin_2017_single_line/FeatureServer",
+        "snippet": null
+      },
+      {
+        "score": 9,
+        "id": "7b46fec86405477c992cfc2002b64e9b",
+        "title": "High Injury Corridors - copy",
+        "type": "Feature Service",
+        "owner": "johnmarble777",
+        "url": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/vz_hin_2017_single_line/FeatureServer",
+        "snippet": null
+      },
+      {
+        "score": 9,
+        "id": "990c88f76d604120b867cc8a64fce57e",
+        "title": "Regional High Injury Network production new ",
+        "type": "Web Mapping Application",
+        "owner": "scaggisadmin",
+        "url": "https://SCAG.maps.arcgis.com/apps/Cascade/index.html?appid=990c88f76d604120b867cc8a64fce57e",
+        "snippet": "To identify where most of the collisions are occurring, SCAG created a high injury network at a regional scale. High Injury Networks include stretches of roadways where the highest concentrations of collisions occur on the transportation network.\u00a0"
+      },
+      {
+        "score": 7,
+        "id": "361ddd05fa1346669b6c080131ffbc25",
+        "title": "Pleasanton Transportation Safety and Collision Dashboard",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Pleasanton_Collisions_Dashboard_WFL1/FeatureServer",
+        "snippet": "A Pleasanton, California transportation safety service combining collision records, high injury network segments, bicycle and pedestrian focus layers, and supporting infrastructure such as bikeways, crosswalks, signals, bus stops, parks, and schools."
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Los Angeles",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "488062f00db44ef0a29bf481aa337cb3",
+        "title": "High Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "vladimir.gallegos_ladot",
+        "url": "https://ladot.maps.arcgis.com/apps/MapJournal/index.html?appid=488062f00db44ef0a29bf481aa337cb3&webmap=6ad51e9cf42c4ef09817e4b3b4d2eeb0",
+        "snippet": "This Story Map explores the High Injury Network in relation to health outcomes and other ongoing strategic planning efforts. "
+      },
+      {
+        "score": 9,
+        "id": "a45d3efd7b1d4ef49f362caadb4754b0",
+        "title": "Collision Landscape in Los Angeles",
+        "type": "Web Mapping Application",
+        "owner": "vladimir.gallegos_ladot",
+        "url": "https://ladot.maps.arcgis.com/apps/MapJournal/index.html?appid=a45d3efd7b1d4ef49f362caadb4754b0",
+        "snippet": "Five years of fatal and severe crashes involving pedestrians or bicyclists (2009-2013)."
+      },
+      {
+        "score": 9,
+        "id": "a1fb5f1eb42a4e139cc8c89b468865a7",
+        "title": "High-Injury Network (2018) ",
+        "type": "Feature Service",
+        "owner": "vladimir.gallegos_ladot",
+        "url": "https://services1.arcgis.com/tp9wqSVX1AitKgjd/arcgis/rest/services/hin_07112017/FeatureServer",
+        "snippet": "The High-Injury Network (HIN) spotlights streets with the highest incidence of severe and fatal injury collisions in the City of Los Angeles. The HIN is the guiding document for prioritizing our efforts and the framework for achieving Vision Zero."
+      },
+      {
+        "score": 9,
+        "id": "6c51c0b4c67b493ba1be595852bbeb87",
+        "title": "Prioritized Stations - Walkability",
+        "type": "Web Map",
+        "owner": "jbell_lahub",
+        "url": null,
+        "snippet": "The City of LA is encouraging greater walkability by improving sidewalks, ensuring safety, and inspiring with beauty."
+      },
+      {
+        "score": 9,
+        "id": "7222e0f9babf46a080f580bc305d5c9f",
+        "title": "LA Vision Zero High Injury Network",
+        "type": "Feature Service",
+        "owner": "vladimir.gallegos_ladot",
+        "url": "https://services1.arcgis.com/tp9wqSVX1AitKgjd/arcgis/rest/services/HIN_20170711/FeatureServer",
+        "snippet": "This is a feature service that allows for you to add the Los Angeles Vision Zero High Injury Network to your web maps and applications in ArcGIS Online or in ESRI ArcMAP. Street segments and their endpoints are indicated. "
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "SCAG California HIN Guidance",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "5e1d651575f549c3987a381820fbf135",
+        "title": "Modesto SS4A Safety Action Plan StoryMap Elements",
+        "type": "Feature Service",
+        "owner": "robbylong_apd",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/StoryMap_Elements_v3_WFL1/FeatureServer",
+        "snippet": "This feature service supports the Modesto SS4A (Safe Streets and Roads for All) Safety Action Plan StoryMap and provides geospatial data layers related to transportation safety, infrastructure, land use, transit, and equity within and around Modesto, California. The service includes high injury network collision data, corridor prioritization scoring, short-term transportation improvement recommendations, street network and labeling data, city boundaries and buffers, transit and rail infrastructure, parks and land use information, and environmental and socioeconomic context layers. These datasets support transportation planning, safety analysis, project prioritization, multimodal connectivity, and equity-focused decision-making for the City of Modesto and surrounding areas."
+      },
+      {
+        "score": 9,
+        "id": "361ddd05fa1346669b6c080131ffbc25",
+        "title": "Pleasanton Transportation Safety and Collision Dashboard",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Pleasanton_Collisions_Dashboard_WFL1/FeatureServer",
+        "snippet": "A Pleasanton, California transportation safety service combining collision records, high injury network segments, bicycle and pedestrian focus layers, and supporting infrastructure such as bikeways, crosswalks, signals, bus stops, parks, and schools."
+      },
+      {
+        "score": 9,
+        "id": "9ea96acd62774435904546225c2c5b37",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "hgrant@santabarbaraca.gov_santabarbara",
+        "url": "https://services3.arcgis.com/hMpg7vsYb74pEKjX/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "Roadway safety layers for the City of Santa Barbara, including high priority intersections and high injury network corridors used for transportation planning and traffic operations for staff use."
+      },
+      {
+        "score": 9,
+        "id": "a1fb5f1eb42a4e139cc8c89b468865a7",
+        "title": "High-Injury Network (2018) ",
+        "type": "Feature Service",
+        "owner": "vladimir.gallegos_ladot",
+        "url": "https://services1.arcgis.com/tp9wqSVX1AitKgjd/arcgis/rest/services/hin_07112017/FeatureServer",
+        "snippet": "The High-Injury Network (HIN) spotlights streets with the highest incidence of severe and fatal injury collisions in the City of Los Angeles. The HIN is the guiding document for prioritizing our efforts and the framework for achieving Vision Zero."
+      },
+      {
+        "score": 9,
+        "id": "4c28c8f5ca54486d9bfacd8b157b066e",
+        "title": "Fresno County Transportation and Safety Data",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Fresno_Collisions_gdb/FeatureServer",
+        "snippet": "Spatial datasets for Fresno County covering road networks, bicycle and pedestrian infrastructure, parks, traffic collisions, and high injury safety corridors."
+      }
+    ]
+  },
+  {
+    "state": "CO",
+    "place": "Denver",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "d3eca7842ae6462195519696575c29eb",
+        "title": "DRCOG High Injury Network",
+        "type": "Feature Service",
+        "owner": "drcog_gis",
+        "url": "https://services2.arcgis.com/lCUrzfRwZYxmwIse/arcgis/rest/services/DRCOG_High_Injury_Network/FeatureServer",
+        "snippet": "The Regional High Injury Network identifies the roadways with the highest number of fatal and severe injury crashes (also known as killed and severely injured crashes, or \u201cKSI\u201d crashes)."
+      },
+      {
+        "score": 9,
+        "id": "96dd1a4a6f864792bf75271cdd9d9e56",
+        "title": "Current High Injury Network including Critical Corridors",
+        "type": "Feature Service",
+        "owner": "cconnally",
+        "url": "https://services2.arcgis.com/lCUrzfRwZYxmwIse/arcgis/rest/services/REGIONAL_HIGH_INJURY_NETWORK_AND_CRITICAL_CORRIDORS/FeatureServer",
+        "snippet": "The Regional High Injury Network identifies the roadways with the highest number of fatal and severe injury crashes (also known as killed and severely injured crashes, or \u201cKSI\u201d crashes)."
+      },
+      {
+        "score": 9,
+        "id": "53cbabee22244b37b9f89d8ed5484096",
+        "title": "DRCOG Critical Corridors",
+        "type": "Feature Service",
+        "owner": "drcog_gis",
+        "url": "https://services2.arcgis.com/lCUrzfRwZYxmwIse/arcgis/rest/services/DRCOG_Critical_Corridors/FeatureServer",
+        "snippet": "The Regional High Injury Network identifies the roadways with the highest number of fatal and severe injury crashes (also known as killed and severely injured crashes, or \u201cKSI\u201d crashes)."
+      },
+      {
+        "score": 9,
+        "id": "5e800e522040467581ff5d21f6369cc7",
+        "title": "Safety Focus Areas",
+        "type": "Feature Service",
+        "owner": "202998_geospatialDenver",
+        "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Safety_Focus_Areas/FeatureServer",
+        "snippet": "Areas that show were there is need for immediate remedial safety work."
+      },
+      {
+        "score": 9,
+        "id": "1a11b22cafa84b49bd99da515b66651a",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jmd88_CalvinGIS",
+        "url": "https://services2.arcgis.com/DBcRJmfPI2l07jMS/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "Streets on the High Injury Network (HIN) have disproportionately high rates of traffic deaths and serious injuries. DOTI prioritizes these streets for targeted safety improvements."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "MetroPlan Orlando",
+    "missing": [],
+    "candidates": [
+      {
+        "score": 10,
+        "id": "4cbce4a11b824287b9b5247f5fa377f8",
+        "title": "All Regional High Injury Networks",
+        "type": "Web Map",
+        "owner": "pjsmith_MetroPlan",
+        "url": null,
+        "snippet": "Web map showing the extent of all regional HINs for MetroPlan Orlando."
+      },
+      {
+        "score": 10,
+        "id": "b4a718f2c3f646ffbffbf75990c472cb",
+        "title": "Individual HIN Web Layer 2024_06_07",
+        "type": "Feature Service",
+        "owner": "SSpana_MetroPlan",
+        "url": "https://services3.arcgis.com/0gEhw9JctymdZD3f/arcgis/rest/services/Individual_HIN_Web_Layer_2024_06_07/FeatureServer",
+        "snippet": "Layer consisting of all HINs (regional, countywide, citywide) developed in MetroPlan Orlando region while MetroPlan Vision Zero Action Plan was being developed."
+      },
+      {
+        "score": 10,
+        "id": "a86ae888e6dd402faa7574f934c9ba81",
+        "title": "MetroPlan Regional VZ HIN 2023_08_04",
+        "type": "Feature Service",
+        "owner": "SSpana_MetroPlan",
+        "url": "https://services3.arcgis.com/0gEhw9JctymdZD3f/arcgis/rest/services/MetroPlan_Regional_VZ_HIN_2023_08_04/FeatureServer",
+        "snippet": "Developed 2023_08_04. This is the regional HIN for the 3 MetroPlan Orlando counties using the Federal Aid eligible network."
+      },
+      {
+        "score": 10,
+        "id": "8304e1a1767346eda24ea9fa64220577",
+        "title": "Regional HIN and Top Intersections Web Map",
+        "type": "Web Map",
+        "owner": "SSpana_MetroPlan",
+        "url": "",
+        "snippet": "A web map displaying the HIN and top intersections for the entire MetroPlan Orlando region."
+      },
+      {
+        "score": 10,
+        "id": "7796ac634d714baab9f84793e09edc73",
+        "title": "HIN Dashboard",
+        "type": "Dashboard",
+        "owner": "SSpana_MetroPlan",
+        "url": "",
+        "snippet": "A dashboard containing HIN for every MetroPlan Orlando jurisdiction."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Tampa",
+    "missing": [
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "26f3a52af49840fd8192017fbf0a948b",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "PublicInfo_TampaGIS",
+        "url": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Transportation/MapServer/10",
+        "snippet": "High Injury Network located with in the city of Tampa."
+      },
+      {
+        "score": 8,
+        "id": "f1380986d3734904a5ea938f59e9ea97",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "rm895_uoe",
+        "url": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Transportation/MapServer/10",
+        "snippet": "High Injury Network located with in the city of Tampa."
+      },
+      {
+        "score": 8,
+        "id": "0d00b7b23a484dbb9bd4ee0cc0086883",
+        "title": "Pedestrian Accidents",
+        "type": "Feature Service",
+        "owner": "rm895_uoe",
+        "url": "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Transportation/MapServer/10",
+        "snippet": "High Injury Network located with in the city of Tampa."
+      },
+      {
+        "score": 8,
+        "id": "e3754878941b42f19c2ba39d5ffe47c3",
+        "title": "E 21st Ave from Nebraska to 34th Corridor Improvement",
+        "type": "StoryMap",
+        "owner": "U81278372_usflibrary",
+        "url": "https://storymaps.arcgis.com/stories/e3754878941b42f19c2ba39d5ffe47c3",
+        "snippet": "Master of Urban and Regional Planning, University of South Florida"
+      },
+      {
+        "score": 7,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Miami-Dade County",
+    "missing": [
+      "official",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 13,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 13,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      },
+      {
+        "score": 13,
+        "id": "09f8e32c8d18441492d2b9a06778f2ec",
+        "title": "Miami_Dade County SS4A and HIN Map_WFL1",
+        "type": "Feature Service",
+        "owner": "isaac.pinckeny_ConsorLLC",
+        "url": "https://services5.arcgis.com/eZ3AleDZdwnqtB9E/arcgis/rest/services/Miami_Dade_County_SS4A_and_HIN_Map_WFL1/FeatureServer",
+        "snippet": "Miami-Dade County Vision Zero map with a variety of layers"
+      },
+      {
+        "score": 12,
+        "id": "6d770b3f965247f09f3e687e13946931",
+        "title": "High Injury Network - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 12,
+        "id": "b2df95908f8747fca44ad73cb0f0abd8",
+        "title": "MDC Vision Zero Analysis 2020-2021",
+        "type": "Feature Service",
+        "owner": "smc354_UMiami",
+        "url": "https://services1.arcgis.com/B4MnusZHL3vmqU3t/arcgis/rest/services/High_Injury_Networks_and_Priority_Corridors_/FeatureServer",
+        "snippet": "Miami-Dade County Vision Zero Project data. FDOT Crash data: 2015-2019\n\n1) MDC Crashes Resulting In Incapacitating Injuries of Fatalities Within 30 Days 2015-2019 \n\n2) High Injury Networks and Priority Corridors \n\n3) Equity Priority Areas"
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Jacksonville",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "09a9fb589271402299f7a87030f28c5d",
+        "title": "COJ VZAP State Roadway HIN",
+        "type": "Web Map",
+        "owner": "fkristianssonKAI",
+        "url": "",
+        "snippet": "City of Jacksonville Vision Zero Action Plan State Roadway High Injury Network"
+      },
+      {
+        "score": 8,
+        "id": "3d7efa90139f48f484bae5674cf17079",
+        "title": "COJ VZAP Local Road HIN",
+        "type": "Web Map",
+        "owner": "fkristianssonKAI",
+        "url": "",
+        "snippet": "City of Jacksonville Vision Zero Action Plan Local Road High Injury Network"
+      },
+      {
+        "score": 7,
+        "id": "389e8d328d54453295de898b444bc0e3",
+        "title": "COJ VZAP State Roadway HIN",
+        "type": "Form",
+        "owner": "fkristianssonKAI",
+        "url": null,
+        "snippet": "Provide comments on the City of Jacksonville Vision Zero State Roadway High Injury Network"
+      },
+      {
+        "score": 7,
+        "id": "34975e42d7e945d08565edb3b5973586",
+        "title": "BayCounty_HIN_AGOL_Map",
+        "type": "Map Package",
+        "owner": "Thomas.MacAvoy@mbakerintl.com_Baker",
+        "url": "",
+        "snippet": "High Injury Network map package for Bay County.  "
+      },
+      {
+        "score": 7,
+        "id": "6fc9e10ef35b49ddbb0e2dbeb8a0ddd5",
+        "title": "COJ VZAP Local Road HIN",
+        "type": "Form",
+        "owner": "fkristianssonKAI",
+        "url": null,
+        "snippet": "Provide comments on the City of Jacksonville Vision Zero Local Road High Injury Network"
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Pinellas County / Forward Pinellas",
+    "missing": [
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 13,
+        "id": "eef849cfd05e4bf89b30334124c41190",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jversnick",
+        "url": "https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network"
+      },
+      {
+        "score": 9,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 9,
+        "id": "13307c3db97140068ddda52190036148",
+        "title": "Priority Corridors and High Injury Network Map",
+        "type": "Web Map",
+        "owner": "smc354_UMiami",
+        "url": null,
+        "snippet": "Vision Zero 2020 DTPW 2015-2019 Crash Analysis:\r\nPriority projects are composed of high injury networks and intersections throughout the county."
+      },
+      {
+        "score": 9,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      },
+      {
+        "score": 7,
+        "id": "5a64c9e952dd4639bceacf817e600999",
+        "title": "High Injury Network Crashes",
+        "type": "Web Map",
+        "owner": "KimleyHornWPB",
+        "url": "",
+        "snippet": "This dataset was developed to track and analyze traffic crashes occurring along High Injury Network corridors in the City of Fort Pierce from 2018\u20132023. Its primary purpose is to support a public-facing safety dashboard that promotes transparency, helps identify trends, and guides continuous improvement in roadway safety planning and decision-making."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Sarasota-Manatee MPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 7,
+        "id": "5a64c9e952dd4639bceacf817e600999",
+        "title": "High Injury Network Crashes",
+        "type": "Web Map",
+        "owner": "KimleyHornWPB",
+        "url": "",
+        "snippet": "This dataset was developed to track and analyze traffic crashes occurring along High Injury Network corridors in the City of Fort Pierce from 2018\u20132023. Its primary purpose is to support a public-facing safety dashboard that promotes transparency, helps identify trends, and guides continuous improvement in roadway safety planning and decision-making."
+      },
+      {
+        "score": 7,
+        "id": "eef849cfd05e4bf89b30334124c41190",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jversnick",
+        "url": "https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network"
+      },
+      {
+        "score": 7,
+        "id": "13307c3db97140068ddda52190036148",
+        "title": "Priority Corridors and High Injury Network Map",
+        "type": "Web Map",
+        "owner": "smc354_UMiami",
+        "url": null,
+        "snippet": "Vision Zero 2020 DTPW 2015-2019 Crash Analysis:\r\nPriority projects are composed of high injury networks and intersections throughout the county."
+      },
+      {
+        "score": 7,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Palm Beach County / Palm Beach TPA",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 9,
+        "id": "eef849cfd05e4bf89b30334124c41190",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jversnick",
+        "url": "https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network"
+      },
+      {
+        "score": 9,
+        "id": "13307c3db97140068ddda52190036148",
+        "title": "Priority Corridors and High Injury Network Map",
+        "type": "Web Map",
+        "owner": "smc354_UMiami",
+        "url": null,
+        "snippet": "Vision Zero 2020 DTPW 2015-2019 Crash Analysis:\r\nPriority projects are composed of high injury networks and intersections throughout the county."
+      },
+      {
+        "score": 9,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      },
+      {
+        "score": 7,
+        "id": "5a64c9e952dd4639bceacf817e600999",
+        "title": "High Injury Network Crashes",
+        "type": "Web Map",
+        "owner": "KimleyHornWPB",
+        "url": "",
+        "snippet": "This dataset was developed to track and analyze traffic crashes occurring along High Injury Network corridors in the City of Fort Pierce from 2018\u20132023. Its primary purpose is to support a public-facing safety dashboard that promotes transparency, helps identify trends, and guides continuous improvement in roadway safety planning and decision-making."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Volusia-Flagler / River to Sea TPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 7,
+        "id": "5a64c9e952dd4639bceacf817e600999",
+        "title": "High Injury Network Crashes",
+        "type": "Web Map",
+        "owner": "KimleyHornWPB",
+        "url": "",
+        "snippet": "This dataset was developed to track and analyze traffic crashes occurring along High Injury Network corridors in the City of Fort Pierce from 2018\u20132023. Its primary purpose is to support a public-facing safety dashboard that promotes transparency, helps identify trends, and guides continuous improvement in roadway safety planning and decision-making."
+      },
+      {
+        "score": 7,
+        "id": "eef849cfd05e4bf89b30334124c41190",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jversnick",
+        "url": "https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network"
+      },
+      {
+        "score": 7,
+        "id": "13307c3db97140068ddda52190036148",
+        "title": "Priority Corridors and High Injury Network Map",
+        "type": "Web Map",
+        "owner": "smc354_UMiami",
+        "url": null,
+        "snippet": "Vision Zero 2020 DTPW 2015-2019 Crash Analysis:\r\nPriority projects are composed of high injury networks and intersections throughout the county."
+      },
+      {
+        "score": 7,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Broward County",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "8101b90893614b8492a24ee50da4bc58",
+        "title": "HIN_Sections",
+        "type": "Feature Service",
+        "owner": "KFritz@deerfieldbeachfl.gov_dfb",
+        "url": "https://services1.arcgis.com/yJ4j7ns7W6juha0m/arcgis/rest/services/HIN_Sections/FeatureServer",
+        "snippet": "HIN layers with main roads divided by sections for Vision Zero analysis"
+      },
+      {
+        "score": 9,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 9,
+        "id": "eef849cfd05e4bf89b30334124c41190",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jversnick",
+        "url": "https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network"
+      },
+      {
+        "score": 9,
+        "id": "13307c3db97140068ddda52190036148",
+        "title": "Priority Corridors and High Injury Network Map",
+        "type": "Web Map",
+        "owner": "smc354_UMiami",
+        "url": null,
+        "snippet": "Vision Zero 2020 DTPW 2015-2019 Crash Analysis:\r\nPriority projects are composed of high injury networks and intersections throughout the county."
+      },
+      {
+        "score": 9,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Brevard County / Space Coast TPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "6bd596cefeda4177bb217f4d9659f9f1",
+        "title": "High Injury Network (Dashboarding View) - Feature Layer",
+        "type": "Feature Service",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "https://services.arcgis.com/8Pc9XBTAsYuxx9Ny/arcgis/rest/services/High_Injury_Network_Public/FeatureServer",
+        "snippet": "This layer represents the High Injury Network (HIN) for Miami-Dade County, identifying the corridors and intersections with the highest concentration of severe and fatal traffic crashes. The HIN is a critical component of the Vision Zero initiative, aimed at reducing traffic-related fatalities and serious injuries. The network is derived from historical crash data and highlights areas where interventions and safety improvements are prioritized."
+      },
+      {
+        "score": 9,
+        "id": "eef849cfd05e4bf89b30334124c41190",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "jversnick",
+        "url": "https://services.arcgis.com/rD2ylXRs80UroD90/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network"
+      },
+      {
+        "score": 9,
+        "id": "13307c3db97140068ddda52190036148",
+        "title": "Priority Corridors and High Injury Network Map",
+        "type": "Web Map",
+        "owner": "smc354_UMiami",
+        "url": null,
+        "snippet": "Vision Zero 2020 DTPW 2015-2019 Crash Analysis:\r\nPriority projects are composed of high injury networks and intersections throughout the county."
+      },
+      {
+        "score": 9,
+        "id": "d36c6c4eb41b4727a5c0793da68c5ed1",
+        "title": "MDC Vision Zero - Web Map",
+        "type": "Web Map",
+        "owner": "E318068@miamidade.gov_MDC",
+        "url": "",
+        "snippet": "This web map is used within the MDC Vision Zero Dashboard."
+      },
+      {
+        "score": 7,
+        "id": "5a64c9e952dd4639bceacf817e600999",
+        "title": "High Injury Network Crashes",
+        "type": "Web Map",
+        "owner": "KimleyHornWPB",
+        "url": "",
+        "snippet": "This dataset was developed to track and analyze traffic crashes occurring along High Injury Network corridors in the City of Fort Pierce from 2018\u20132023. Its primary purpose is to support a public-facing safety dashboard that promotes transparency, helps identify trends, and guides continuous improvement in roadway safety planning and decision-making."
+      }
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Illinois VRU HIN",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "fa0ebec9a1cc495ba53d8c1061f41b88",
+        "title": "Illinois VRU High-Injury Network",
+        "type": "Feature Service",
+        "owner": "Madeleine.Prak@jacobs.com_Jacobs",
+        "url": "https://services9.arcgis.com/eNX73FDxjlKFtCtH/arcgis/rest/services/Illinois_VRU_Segments_SlidingWindow/FeatureServer",
+        "snippet": "High-Injury Network - Corridors"
+      },
+      {
+        "score": 9,
+        "id": "f937c823f7c64d73b64abf0b4d54969e",
+        "title": "High-Injury Network (IDOT, Current)",
+        "type": "Feature Service",
+        "owner": "eludwig_cmapgis",
+        "url": "https://services9.arcgis.com/eNX73FDxjlKFtCtH/arcgis/rest/services/Illinois_VRU_Segments_SlidingWindow/FeatureServer",
+        "snippet": "The High-Injury Network (HIN) identifies areas of bicycle and pedestrian crash concentrations that may be potential locations for improvements. The HIN analysis was performed over all statewide public roads using safety performance measures that consider both observed and perceived safety for Vulnerable Road Users."
+      }
+    ]
+  },
+  {
+    "state": "KY",
+    "place": "Louisville HIN",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "8a3987b9b1a04f10b6458b0040545ec3",
+        "title": "Louisville Metro KY - High Injury Network",
+        "type": "Feature Service",
+        "owner": "LOJICData",
+        "url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataTransportation/MapServer/14",
+        "snippet": "High Injury Network for Jefferson County, Kentucky using 2018-2022 crash data, joined with Louisville Metro\u2019s Street Centerline data."
+      }
+    ]
+  },
+  {
+    "state": "KY",
+    "place": "Louisville Metro",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "8a3987b9b1a04f10b6458b0040545ec3",
+        "title": "Louisville Metro KY - High Injury Network",
+        "type": "Feature Service",
+        "owner": "LOJICData",
+        "url": "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataTransportation/MapServer/14",
+        "snippet": "High Injury Network for Jefferson County, Kentucky using 2018-2022 crash data, joined with Louisville Metro\u2019s Street Centerline data."
+      }
+    ]
+  },
+  {
+    "state": "LA",
+    "place": "New Orleans",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "4b35524ec6df441a99d94d0770684255",
+        "title": "City of Scranton - Safer Streets Priority Finder",
+        "type": "Web Map",
+        "owner": "scrplan",
+        "url": "",
+        "snippet": "This map shows crash data from the Safer Streets Priority Finder for the City of Scranton.\n"
+      }
+    ]
+  },
+  {
+    "state": "MA",
+    "place": "Boston Region MPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "3a9ac2c9b6bd4af18150a793e46d0c61",
+        "title": "VZDashboard_Intersection_PriorityNetwork_Regional",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Intersection_PriorityNetwork_Regional/FeatureServer",
+        "snippet": "This layer shows priority intersections at the regional level from Boston Region MPO's Vision Zero Priority Network. "
+      },
+      {
+        "score": 11,
+        "id": "08bbc1e252354c978a8bf349b4c750dc",
+        "title": "VZDashboard_Intersection_PriorityNetwork_Municipal",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Intersection_PriorityNetwork_Municipal/FeatureServer",
+        "snippet": "This layer shows priority intersections at the municipal level from Boston Region MPO's Vision Zero Priority Network. "
+      },
+      {
+        "score": 11,
+        "id": "c97fa236be9b491ab1ba591783c6c8cd",
+        "title": "VZDashboard_Segment_PriorityNetwork_Regional",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Segment_PriorityNetwork_Regional/FeatureServer",
+        "snippet": "This layer shows priority segments at the regional level from Boston Region MPO's Vision Zero Priority Network. "
+      },
+      {
+        "score": 11,
+        "id": "e17019ae0c854026a7203060d95a3f1b",
+        "title": "VZDashboard_Segment_PriorityNetwork_Municipal",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Segment_PriorityNetwork_Municipal/FeatureServer",
+        "snippet": "This layer shows priority segments at the municipal level from Boston Region MPO's Vision Zero Priority Network. "
+      },
+      {
+        "score": 11,
+        "id": "a3a841e9d7624710a7e5e285a169be0b",
+        "title": "Municipal Network",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services2.arcgis.com/d0NFID1O0ng4wccB/arcgis/rest/services/Municipal_HighInjuryNetwork_Weighted/FeatureServer",
+        "snippet": "This layer shows priority segments at the municipal level from Boston Region MPO's Vision Zero Priority Network. "
+      }
+    ]
+  },
+  {
+    "state": "MI",
+    "place": "SEMCOG",
+    "missing": [
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "0317ec92a46047a6bdc7fd2ed153fe18",
+        "title": "High-Injury Network",
+        "type": "Feature Service",
+        "owner": "SEMCOG_GIS",
+        "url": "https://gis.semcog.org/server/rest/services/Hosted/High_Injury_Network/FeatureServer",
+        "snippet": "The High-Injury Network is the set of road segments that had at least one fatal or serious injury crash during the 5-year span from 2017 to 2021. This layer includes roads in the seven-county Southeast Michigan region."
+      },
+      {
+        "score": 8,
+        "id": "e4606d539ddc4c7da92eb07efd7f8f6f",
+        "title": "SEMCOG High Injury Network",
+        "type": "Web Map",
+        "owner": "swanson_SEMCOG",
+        "url": "",
+        "snippet": "Map displaying SEMCOG High Injury Network"
+      },
+      {
+        "score": 8,
+        "id": "66919d6b5b694c058395c1c2632af582",
+        "title": "SEMCOG High Injury Network (2017-2021)",
+        "type": "Web Mapping Application",
+        "owner": "swanson_SEMCOG",
+        "url": "https://semcog.maps.arcgis.com/apps/instant/basic/index.html?appid=66919d6b5b694c058395c1c2632af582",
+        "snippet": ""
+      },
+      {
+        "score": 8,
+        "id": "74f5fce253ec4822adc3df7abef34a2b",
+        "title": "High Injury Network_WFL1",
+        "type": "Feature Service",
+        "owner": "penque_SEMCOG",
+        "url": "https://services1.arcgis.com/xUx8EjNc6egUPYWh/arcgis/rest/services/High_Injury_Network_WFL1/FeatureServer",
+        "snippet": ""
+      },
+      {
+        "score": 8,
+        "id": "efc2def0f64b4d6284831adbbc890097",
+        "title": "High Injury Network Analysis_WFL1",
+        "type": "Feature Service",
+        "owner": "penque_SEMCOG",
+        "url": "https://services1.arcgis.com/xUx8EjNc6egUPYWh/arcgis/rest/services/High_Injury_Network_Analysis_WFL1/FeatureServer",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "MN",
+    "place": "MnDOT VRU HIN",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "e9ef1ebabc60474e9280a5e595d84068",
+        "title": "MnDOT_VRU_HIN_Final",
+        "type": "Web Map",
+        "owner": "nathan.drews_mndot",
+        "url": "",
+        "snippet": "This map shows MnDOT's High Injury Network (HIN) created as part of the 2023/2024 MnDOT Vulnerable Road User Safety Assessment (VRUSA). The HIN  consists of roadways with the highest numbers of people who have died or been seriously injured in a traffic crash while walking or biking.\n\n"
+      },
+      {
+        "score": 9,
+        "id": "625d6020e98d45eb9dcb7632bd9e0cf2",
+        "title": "VRU High Injury Network 2016 to 2021 Final",
+        "type": "Feature Service",
+        "owner": "nathan.drews_mndot",
+        "url": "https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/VRU_High_Injury_Network_/FeatureServer",
+        "snippet": "To identify segments corridors with high concentrations of reported vulnerable road user crashes throughout the state."
+      },
+      {
+        "score": 9,
+        "id": "7bdba96db8824bf0b072e70dcff42866",
+        "title": "VRU Crashes 2016 to 2021 Final",
+        "type": "Feature Service",
+        "owner": "nathan.drews_mndot",
+        "url": "https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/VRU_Crashes_2016_to_2021_2_view/FeatureServer",
+        "snippet": "To identify safety patterns for vulnerable road users throughout the state."
+      }
+    ]
+  },
+  {
+    "state": "NJ",
+    "place": "DVRPC NJ Regional HIN",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "1cc31f13038d452a8e4e0cddfee530fa",
+        "title": "DVRPC New Jersey Regional High Injury Network (RHIN)",
+        "type": "Feature Service",
+        "owner": "DVRPCGIS",
+        "url": "https://arcgis.dvrpc.org/portal/rest/services/transportation/crash_nj_rhin/FeatureServer",
+        "snippet": "DVRPC Regional High Injury Network (RHIN)"
+      },
+      {
+        "score": 11,
+        "id": "ad54cafbc3e34a1ab7a978396fb9dee8",
+        "title": "Sidewalk Construction Index (BETA)",
+        "type": "Web Mapping Application",
+        "owner": "transitbikeped",
+        "url": "https://dvrpcgis.maps.arcgis.com/apps/instant/interactivelegend/index.html?appid=ad54cafbc3e34a1ab7a978396fb9dee8",
+        "snippet": "Priority score (from 1 to 10, with 10 being the highest priority) for building a sidewalk all roads in the Greater Philadelphia region that have a sidewalk on less than half of the street."
+      },
+      {
+        "score": 7,
+        "id": "1d4eb29e3ed448e393bad67528ce0de8",
+        "title": "High Injury Network _HIN_",
+        "type": "Feature Service",
+        "owner": "amcginley_TPD",
+        "url": "https://services9.arcgis.com/izXUvkghw2ajVOfV/arcgis/rest/services/High_Injury_Network__HIN_/FeatureServer",
+        "snippet": "The intent of the dataset is to provide a single, comprehensive, statewide road centerlines data set to serve the needs of the entire New Jersey GIS user community. These enhanced data support complex geocoding, multiple linear referencing systems and provide robust cartographic options. (2014)"
+      },
+      {
+        "score": 7,
+        "id": "06be87f8e01440d59ee57b30e1affad7",
+        "title": "High Injury Network (HIN)",
+        "type": "Feature Service",
+        "owner": "transitbikeped",
+        "url": "https://services1.arcgis.com/LWtWv6q6BJyKidj8/arcgis/rest/services/High_Injury_Network_(HIN)/FeatureServer",
+        "snippet": "The intent of the dataset is to provide a single, comprehensive, statewide road centerlines data set to serve the needs of the entire New Jersey GIS user community. These enhanced data support complex geocoding, multiple linear referencing systems and provide robust cartographic options. (2014)"
+      }
+    ]
+  },
+  {
+    "state": "NJ",
+    "place": "Hudson County HIN Appendix",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "1d4eb29e3ed448e393bad67528ce0de8",
+        "title": "High Injury Network _HIN_",
+        "type": "Feature Service",
+        "owner": "amcginley_TPD",
+        "url": "https://services9.arcgis.com/izXUvkghw2ajVOfV/arcgis/rest/services/High_Injury_Network__HIN_/FeatureServer",
+        "snippet": "The intent of the dataset is to provide a single, comprehensive, statewide road centerlines data set to serve the needs of the entire New Jersey GIS user community. These enhanced data support complex geocoding, multiple linear referencing systems and provide robust cartographic options. (2014)"
+      },
+      {
+        "score": 9,
+        "id": "06be87f8e01440d59ee57b30e1affad7",
+        "title": "High Injury Network (HIN)",
+        "type": "Feature Service",
+        "owner": "transitbikeped",
+        "url": "https://services1.arcgis.com/LWtWv6q6BJyKidj8/arcgis/rest/services/High_Injury_Network_(HIN)/FeatureServer",
+        "snippet": "The intent of the dataset is to provide a single, comprehensive, statewide road centerlines data set to serve the needs of the entire New Jersey GIS user community. These enhanced data support complex geocoding, multiple linear referencing systems and provide robust cartographic options. (2014)"
+      },
+      {
+        "score": 7,
+        "id": "1cc31f13038d452a8e4e0cddfee530fa",
+        "title": "DVRPC New Jersey Regional High Injury Network (RHIN)",
+        "type": "Feature Service",
+        "owner": "DVRPCGIS",
+        "url": "https://arcgis.dvrpc.org/portal/rest/services/transportation/crash_nj_rhin/FeatureServer",
+        "snippet": "DVRPC Regional High Injury Network (RHIN)"
+      },
+      {
+        "score": 7,
+        "id": "ad54cafbc3e34a1ab7a978396fb9dee8",
+        "title": "Sidewalk Construction Index (BETA)",
+        "type": "Web Mapping Application",
+        "owner": "transitbikeped",
+        "url": "https://dvrpcgis.maps.arcgis.com/apps/instant/interactivelegend/index.html?appid=ad54cafbc3e34a1ab7a978396fb9dee8",
+        "snippet": "Priority score (from 1 to 10, with 10 being the highest priority) for building a sidewalk all roads in the Greater Philadelphia region that have a sidewalk on less than half of the street."
+      }
+    ]
+  },
+  {
+    "state": "NC",
+    "place": "Charlotte",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "19d5873aa4a049c984e239c1d0c1f556",
+        "title": "High_Injury_Network_",
+        "type": "Feature Service",
+        "owner": "CharlotteNC",
+        "url": "https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/High_Injury_Network_/FeatureServer/0",
+        "snippet": "The dataset shows the Charlotte streets where crashes with serious injuries and fatalities occurred between 2013-2021. The high injury network is based on five years of fatal and serious injury crashes. To view a specific version of high injury network, use the \"HIN_Version\" field to query out the specific date range (i.e. \"2013-2017\", \"2014-2018\", \"2015-2019\", etc)."
+      },
+      {
+        "score": 9,
+        "id": "c3c1d5ac6e2243868100c24aa003fee9",
+        "title": "Charlotte's High Injury Network",
+        "type": "Web Map",
+        "owner": "Steven.Castongia@CharlotteNC.gov_charlotte",
+        "url": "",
+        "snippet": "Shows Charlotte's High Injury Network (2018-2022) as part of the City's Vision Zero Action Plan."
+      },
+      {
+        "score": 9,
+        "id": "1d08d922776141cca4701dac4b850afb",
+        "title": "High Injury Network_",
+        "type": "Feature Service",
+        "owner": "CharlotteNC",
+        "url": "https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/High_Injury_Network_/FeatureServer",
+        "snippet": "The dataset shows the Charlotte streets where crashes with serious injuries and fatalities occurred between 2013-2024. The high injury network is based on five years of fatal and serious injury crashes. To view a specific version of high injury network, use the \"HIN_Version\" field to query out the specific date range (i.e. \"2013-2017\", \"2014-2018\", \"2015-2019\", etc)."
+      },
+      {
+        "score": 9,
+        "id": "4c653d70dae74df4a2eed7b31badb9ad",
+        "title": "High Injury Network Enforcement Focus Areas",
+        "type": "Feature Service",
+        "owner": "CharlotteNC",
+        "url": "https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/High_Injury_Network_Enforcement_Focus_Areas/FeatureServer/0",
+        "snippet": "Enforcement Focus Areas are a subset of the high injury network. It is based on a KSI greater than or equal to 10 for motorists and a KSI greater than or equal to 6 for pedestrians and bicyclists."
+      },
+      {
+        "score": 9,
+        "id": "bfc7eb03dcbd4599b64c7a337fbeb841",
+        "title": "High Injury Network_ (2014 - 2018)",
+        "type": "Feature Service",
+        "owner": "Steven.Castongia@CharlotteNC.gov_charlotte",
+        "url": "https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/High_Injury_Network_/FeatureServer",
+        "snippet": "The dataset shows the Charlotte streets where crashes with serious injuries and fatalities occurred between 2013-2019. The high injury network is based on five years of fatal and serious injury crashes."
+      }
+    ]
+  },
+  {
+    "state": "OK",
+    "place": "Oklahoma City",
+    "missing": [
+      "official"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "e6e87e60edf64352aebdb07b4e01e9c1",
+        "title": "OKC VZAP- High Injury Network",
+        "type": "Feature Service",
+        "owner": "garrett.perkins_okc",
+        "url": "https://services5.arcgis.com/2mOVdIcRtNH2JsSF/arcgis/rest/services/OKC_High_Injury_Network/FeatureServer",
+        "snippet": "This layer contains the High Injury Network developed during the OKC VZAP project. "
+      },
+      {
+        "score": 11,
+        "id": "38709af0a89b4778bcaa23d4468d4dd9",
+        "title": "OKC VZAP- Crashes",
+        "type": "Feature Service",
+        "owner": "garrett.perkins_okc",
+        "url": "https://services5.arcgis.com/2mOVdIcRtNH2JsSF/arcgis/rest/services/OKC_Crash_Map_WFL1/FeatureServer",
+        "snippet": "This layer contains crash data derived from OHSO for the development for the OKC VZAP. The crash data is for the years 2018-2022 initially. Future year crashes will be appended to this layer."
+      }
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Portland",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "990c88f76d604120b867cc8a64fce57e",
+        "title": "Regional High Injury Network production new ",
+        "type": "Web Mapping Application",
+        "owner": "scaggisadmin",
+        "url": "https://SCAG.maps.arcgis.com/apps/Cascade/index.html?appid=990c88f76d604120b867cc8a64fce57e",
+        "snippet": "To identify where most of the collisions are occurring, SCAG created a high injury network at a regional scale. High Injury Networks include stretches of roadways where the highest concentrations of collisions occur on the transportation network.\u00a0"
+      },
+      {
+        "score": 9,
+        "id": "fe775e1de5654925878588889cbbe455",
+        "title": "Greater Portland High Injury Network 2021 to 2025",
+        "type": "Feature Service",
+        "owner": "LucySinclair1",
+        "url": "https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Greater_Portland_High_Injury_Network_2021_to_2025/FeatureServer",
+        "snippet": "The roadway segments with the most crashes in the Greater Portland region (PACTS & GPCOG). Created using Safer Streets Priority Finder."
+      },
+      {
+        "score": 9,
+        "id": "40ab16fe0065434199ec336fb8a6e5cc",
+        "title": "Portland High Injury Network 2020_June 2025",
+        "type": "Feature Service",
+        "owner": "LucySinclair1",
+        "url": "https://services3.arcgis.com/0UEH6aSHSRlnunGR/arcgis/rest/services/Portland_High_Injury_Network_2020_June_2025/FeatureServer",
+        "snippet": "Using Safer Streets Priority Finder"
+      },
+      {
+        "score": 9,
+        "id": "c48af44d00694e43a93d3b83c78c100b",
+        "title": "Rural & Island Critical Safety Location Dashboard",
+        "type": "Dashboard",
+        "owner": "LucySinclair1",
+        "url": "",
+        "snippet": "A dashboard of the Critical Safety Locations outlined in the Vision Zero Plan for rural and island communities in the Greater Portland region, that includes explanation of the High Injury Network, High Risk Network, equity, and community concern layers that informed these locations."
+      },
+      {
+        "score": 9,
+        "id": "6342a391a05747a79041d396fa9c81ef",
+        "title": "Urban & Suburban Critical Safety Location Dashboard",
+        "type": "Dashboard",
+        "owner": "LucySinclair1",
+        "url": "",
+        "snippet": "A dashboard of the Critical Safety Locations outlined in the Vision Zero Plan for urban and suburban communities in the Greater Portland region, that includes explanation of the High Injury Network, High Risk Network, equity, and community concern layers that informed these locations."
+      }
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Tigard",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "990c88f76d604120b867cc8a64fce57e",
+        "title": "Regional High Injury Network production new ",
+        "type": "Web Mapping Application",
+        "owner": "scaggisadmin",
+        "url": "https://SCAG.maps.arcgis.com/apps/Cascade/index.html?appid=990c88f76d604120b867cc8a64fce57e",
+        "snippet": "To identify where most of the collisions are occurring, SCAG created a high injury network at a regional scale. High Injury Networks include stretches of roadways where the highest concentrations of collisions occur on the transportation network.\u00a0"
+      }
+    ]
+  },
+  {
+    "state": "PA",
+    "place": "Philadelphia",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "d60c609cf0e84cf88b52dbc6dcbce993",
+        "title": "DVRPC Pennsylvania Regional High Injury Network (RHIN)",
+        "type": "Feature Service",
+        "owner": "DVRPCGIS",
+        "url": "https://arcgis.dvrpc.org/portal/rest/services/transportation/crash_pa_rhin/FeatureServer",
+        "snippet": "DVRPC Regional High Injury Network (RHIN)"
+      },
+      {
+        "score": 9,
+        "id": "1cc31f13038d452a8e4e0cddfee530fa",
+        "title": "DVRPC New Jersey Regional High Injury Network (RHIN)",
+        "type": "Feature Service",
+        "owner": "DVRPCGIS",
+        "url": "https://arcgis.dvrpc.org/portal/rest/services/transportation/crash_nj_rhin/FeatureServer",
+        "snippet": "DVRPC Regional High Injury Network (RHIN)"
+      },
+      {
+        "score": 9,
+        "id": "227197508a4d417a88b370c4b8883d80",
+        "title": "Philadelphia Bicycle and Pedestrian_WFL1",
+        "type": "Feature Service",
+        "owner": "shepa135_UMN",
+        "url": "https://services.arcgis.com/8df8p0NlLFEShl0r/arcgis/rest/services/Philadelphia_Bicycle_and_Pedestrian_WFL1/FeatureServer",
+        "snippet": "Philadelphia Map"
+      },
+      {
+        "score": 9,
+        "id": "61fc564bfade4f5790b5f36184c5d43f",
+        "title": " HIN 2017",
+        "type": "Feature Service",
+        "owner": "bridab92@students.rowan.edu_rowanuniversity",
+        "url": "https://services8.arcgis.com/CBiB2HwHGXUi8D4Y/arcgis/rest/services/_HIN_2017/FeatureServer",
+        "snippet": "High Injury Network for City of Philadelphia \nRelease date: 27th September 2017\n\n(This High Injury Network will support the 2017 Vision Zero Three-Year Action Plan.) "
+      },
+      {
+        "score": 9,
+        "id": "70cc9b67047c491dac92f0a413712632",
+        "title": "HIN_MPellegrino",
+        "type": "Feature Service",
+        "owner": "pelleg29@students.rowan.edu_rowanuniversity",
+        "url": "https://services8.arcgis.com/CBiB2HwHGXUi8D4Y/arcgis/rest/services/HIN_MPellegrino/FeatureServer",
+        "snippet": "High Injury Network for City of Philadelphia \nRelease date: 27th September 2017\n\n(This High Injury Network will support the 2017 Vision Zero Three-Year Action Plan.) "
+      }
+    ]
+  },
+  {
+    "state": "PA",
+    "place": "Pittsburgh",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "5f20c480f43642f191b275b8a68ca06b",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "domi_leonardg",
+        "url": "https://services1.arcgis.com/YZCmUqbcsUpOKfj7/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network. Developed by DOMI using City and PennDOT data.  Methodology can be found in the description."
+      },
+      {
+        "score": 8,
+        "id": "b2c35a10133d4ac7a81527829c923412",
+        "title": "GISProjectAthul&Samhita",
+        "type": "Web Map",
+        "owner": "samhitas@andrew.cmu.edu_CarnegieMellon",
+        "url": "",
+        "snippet": ""
+      },
+      {
+        "score": 8,
+        "id": "1f2aaa850e324b9e9162a7b82a227545",
+        "title": "Fatal-Highslope and landslide Athul&Samhita",
+        "type": "Web Map",
+        "owner": "samhitas@andrew.cmu.edu_CarnegieMellon",
+        "url": null,
+        "snippet": null
+      },
+      {
+        "score": 8,
+        "id": "4fe89f2d569746f6a1872a1184b95ba5",
+        "title": "Hotspot Athul&Samhita",
+        "type": "Web Map",
+        "owner": "samhitas@andrew.cmu.edu_CarnegieMellon",
+        "url": null,
+        "snippet": null
+      },
+      {
+        "score": 8,
+        "id": "056c151655d64b678839f689e7af9ba9",
+        "title": "Heat map Athul&Samhita",
+        "type": "Web Map",
+        "owner": "samhitas@andrew.cmu.edu_CarnegieMellon",
+        "url": null,
+        "snippet": null
+      }
+    ]
+  },
+  {
+    "state": "TN",
+    "place": "Nashville",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "5997e1eb362c48a79dbfd718f3d3b0b9",
+        "title": "High Injury Network_WFL1",
+        "type": "Feature Service",
+        "owner": "Matthew.Menendez@nashville.gov_Nashville",
+        "url": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/High_Injury_Network_WFL1/FeatureServer",
+        "snippet": "High Injury Network to Support Vision Zero"
+      },
+      {
+        "score": 8,
+        "id": "c095dec5ec304dd1b3492933ba9976ad",
+        "title": "Vision Zero High Injury Network",
+        "type": "Feature Service",
+        "owner": "NashvilleOpenData",
+        "url": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Vision_Zero_High_Injury_Network_view/FeatureServer",
+        "snippet": "Vision Zero High Injury Network"
+      },
+      {
+        "score": 8,
+        "id": "45b25b283c6e4e0d817d72a76d5f2639",
+        "title": "High Injury Network",
+        "type": "Web Map",
+        "owner": "Matthew.Menendez@nashville.gov_Nashville",
+        "url": "",
+        "snippet": "high injury network to support Vision Zero"
+      },
+      {
+        "score": 7,
+        "id": "832727fd2fa94b3889df584fd879e3f0",
+        "title": "High Injury Network_WFL1",
+        "type": "Service Definition",
+        "owner": "Matthew.Menendez@nashville.gov_Nashville",
+        "url": "",
+        "snippet": "high injury network for Vision Zero"
+      },
+      {
+        "score": 7,
+        "id": "1c1ac7010428428eb18f57f13479648c",
+        "title": "Driver Services",
+        "type": "Dashboard",
+        "owner": "sarah.fielden@tn.gov",
+        "url": "",
+        "snippet": "An ArcGIS Dashboards app optimized for desktop devices and used to locate Driver Services Centers, Clerk Partners, and Kiosks across the state of Tennessee."
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Austin",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "b6f5162c668d41f8aade4b124a7042eb",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "ATD_Publisher",
+        "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "Austin Vision Zero High-Injury Network 2022 update"
+      },
+      {
+        "score": 8,
+        "id": "9d133c89a7944d589e55123aba0ee07f",
+        "title": "High-Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/View/index.html?appid=9d133c89a7944d589e55123aba0ee07f",
+        "snippet": "The High-Injury Network (HIN) is a Vision Zero planning tool that identifies streets in Austin with a relatively high number of serious injury and fatal crashes. "
+      },
+      {
+        "score": 8,
+        "id": "4502c655c37a4d7195a452056f71b261",
+        "title": "ASMP_High_Injury_Network_adopted",
+        "type": "Feature Service",
+        "owner": "ATD_Publisher",
+        "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/ASMP_High_Injury_Network/FeatureServer",
+        "snippet": "This is the Combined High-Injury Network layer in the adopted Austin Strategic Mobility Plan and includes the individual mode specific networks"
+      },
+      {
+        "score": 8,
+        "id": "0af9834f3e1443d88ab784e2d9146442",
+        "title": "High-Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/instant/sidebar/index.html?appid=0af9834f3e1443d88ab784e2d9146442",
+        "snippet": "The High-Injury Network (HIN) is a Vision Zero planning tool that identifies streets in Austin with a relatively high number of serious injury and fatal crashes. "
+      },
+      {
+        "score": 8,
+        "id": "c6c199f182544b51a84e7d03e17b787f",
+        "title": "ASMP High-Injury Network Map - Adopted",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/View/index.html?appid=c6c199f182544b51a84e7d03e17b787f",
+        "snippet": "This online map is reflective of the map adopted in the Austin Strategic Mobility Plan"
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Houston",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "3d341f479f5e4d7db05fc583d24de976",
+        "title": "Houston Vision Zero High Injury Network 2022",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://services.arcgis.com/NummVBqZSIJKUeVR/arcgis/rest/services/COH_Vision_Zero_High_Injury_Network_2022_view/FeatureServer",
+        "snippet": "City of Houston Vision Zero High Injury Network 2022"
+      },
+      {
+        "score": 9,
+        "id": "b7776d846b99409aa94fc09819ec05dd",
+        "title": "Houston Vision Zero High Injury Network 2018",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://services.arcgis.com/NummVBqZSIJKUeVR/arcgis/rest/services/COH_Vision_Zero_High_Injury_Network_2018_view/FeatureServer",
+        "snippet": "City of Houston Vision Zero High Injury Network 2018"
+      },
+      {
+        "score": 9,
+        "id": "99a19cc821734ddc843add58f071ba84",
+        "title": "COH VISION ZERO HIGH INJURY NETWORK 2022",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://mycity2.houstontx.gov/pubgis02/rest/services/HoustonMap/Transportation/MapServer/20",
+        "snippet": "City of Houston VISION ZERO HIGH INJURY NETWORK 2022 web service"
+      },
+      {
+        "score": 9,
+        "id": "d01d5b98c6ae4ad794e6745bbd706eec",
+        "title": "Houston Vision Zero Bike Dangerous Roads (HIN 2022)",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://services.arcgis.com/NummVBqZSIJKUeVR/arcgis/rest/services/COH_Vision_Zero_Bike_Dangerous_Roads_(HIN_2022)_view/FeatureServer",
+        "snippet": "City of Houston Vision Zero Bike Dangerous Roads HIN 2022"
+      },
+      {
+        "score": 9,
+        "id": "4381df6b890840cf8db5fccf049523e7",
+        "title": "COH VISION ZERO HIGH INJURY NETWORK 2018",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://mycity2.houstontx.gov/pubgis02/rest/services/HoustonMap/Transportation/MapServer/21",
+        "snippet": "City of Houston VISION ZERO HIGH INJURY NETWORK 2018 web service"
+      }
+    ]
+  },
+  {
+    "state": "UT",
+    "place": "Mountainland Association of Governments",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 13,
+        "id": "bf146f89be4347e39a2e8b742a9ac316",
+        "title": "MAG Proposed Safety Projects",
+        "type": "Web Mapping Application",
+        "owner": "msilski_MAG",
+        "url": "https://mountainland.maps.arcgis.com/apps/instant/attachmentviewer/index.html?appid=bf146f89be4347e39a2e8b742a9ac316",
+        "snippet": "This map is the result of a Safe Streets for All analysis of crash data and possible countermeasures for non-interstates in Summit County, Utah County, and Wasatch County."
+      },
+      {
+        "score": 9,
+        "id": "fad9adcf66b34e1dbc383eb0e7dc2229",
+        "title": "High Injury Network (HIN)",
+        "type": "Feature Service",
+        "owner": "msilski_MAG",
+        "url": "https://services2.arcgis.com/EiGeaCDLpVDPqdJ5/arcgis/rest/services/Final_Smoothed_HIN_Merged_Dissolved/FeatureServer",
+        "snippet": "This dataset is the High Injury Network (HIN) derived from crash data from 2018-2022 in Summit, Utah, and Wasatch Counties."
+      },
+      {
+        "score": 7,
+        "id": "f389adeb56b545138784e3f7bb5d482a",
+        "title": "US 40 EA Corridor Study - High Injury Network ",
+        "type": "Feature Service",
+        "owner": "kimvoros@altago.com_uplan",
+        "url": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/High_injury_Network/FeatureServer",
+        "snippet": "The WFRC High Injury Network (HIN) shows roadways with high concentrations of crashes. These roadways account for the majority of fatal and severe injury crashes in the region."
+      },
+      {
+        "score": 7,
+        "id": "613a2e117e984bcfbbd881a867fe82e4",
+        "title": "Draft Highway Project Prioritization",
+        "type": "Feature Service",
+        "owner": "MAG_Consultant",
+        "url": "https://services2.arcgis.com/EiGeaCDLpVDPqdJ5/arcgis/rest/services/Highway_Prioritization/FeatureServer",
+        "snippet": "A collection of roadway and area layers supporting highway project prioritization, congestion relief, safety analysis, and regional growth planning."
+      }
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Arlington",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "f9b2f8512eea4b25a590d6fe903ef488",
+        "title": "Quick Builds",
+        "type": "Dashboard",
+        "owner": "mholden@arlingtonva.us_ArlGIS",
+        "url": "",
+        "snippet": "Locations of planned and built Quick Build Safety Projects in Arlington County"
+      },
+      {
+        "score": 9,
+        "id": "90b127319b27422ca93c419fd989fb45",
+        "title": "CoA SS4A Safety Action Plan - Crash Dashboard",
+        "type": "Dashboard",
+        "owner": "joyce.palmer@arlingtontx.gov_arlingtontx",
+        "url": "",
+        "snippet": "This application was developed as part of the Arlington SS4A Safety Action Plan. It references the crash data and high injury network linework developed during the project. It contains a variety of interactive filters for viewing the project GIS data. "
+      },
+      {
+        "score": 8,
+        "id": "294acaf7dee1488fa356e90353d980e8",
+        "title": "CoA SS4A Safety Action Plan - High Injury Network",
+        "type": "Web Map",
+        "owner": "joyce.palmer@arlingtontx.gov_arlingtontx",
+        "url": "",
+        "snippet": "This map shows the High Injury Network developed during the Arlington SS4A Safety Action Plan project"
+      },
+      {
+        "score": 8,
+        "id": "d75fb23a5fed4895832cb667ba6dcc27",
+        "title": "CoA SS4A Safety Action Plan - HIN Pedestrian and Bicycle",
+        "type": "Feature Service",
+        "owner": "joyce.palmer@arlingtontx.gov_arlingtontx",
+        "url": "https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/Arlington_HIN_Pedestian_and_Bicycle/FeatureServer",
+        "snippet": "This layer contains the High Injury Network (Pedestrian and Bicycle) developed during the Arlington SS4A Safety Action Plan project. "
+      },
+      {
+        "score": 8,
+        "id": "09c0d8b69917498b9bc1d25d8d691f5e",
+        "title": "CoA SS4A Safety Action Plan - HIN Vehicle and Motorcycle",
+        "type": "Feature Service",
+        "owner": "joyce.palmer@arlingtontx.gov_arlingtontx",
+        "url": "https://services.arcgis.com/jXi5GuMZwfCYtZP9/arcgis/rest/services/Arlington_HIN_Vehicle_and_Motorcycle/FeatureServer",
+        "snippet": "This layer contains the High Injury Network (Vehicle and Motorcycle) developed during the Arlington SS4A Safety Action Plan project. "
+      }
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Richmond",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "b9f890d968c847f6addd95b3bf28c436",
+        "title": "High Injury Network 2018",
+        "type": "Feature Service",
+        "owner": "brad.duplantis@rva.gov_cor",
+        "url": "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/High_Injury_Network_2018/FeatureServer",
+        "snippet": "High Injury Network 2018"
+      },
+      {
+        "score": 9,
+        "id": "6b7c09756f9f48238ac484c76d8f6eae",
+        "title": "HIN_UPDATE_2023",
+        "type": "Feature Service",
+        "owner": "chad.phillips_cor",
+        "url": "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/HIN_UPDATE_2023/FeatureServer",
+        "snippet": "High Injury Network for the City of Richmond Virginia.  "
+      },
+      {
+        "score": 9,
+        "id": "2052af10bbc04cb88adf4fd87641bb65",
+        "title": "RRTPO Regional Safety Plan FS",
+        "type": "Feature Service",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": "https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/RRTPO_Regional_Safety_Plan_WFL1/FeatureServer",
+        "snippet": "Web map with results supporting the recommendations in the 2022 Richmond Regional Transportation Safety Plan."
+      },
+      {
+        "score": 9,
+        "id": "c7c5d9c2b60b488eb728da13c3f4c721",
+        "title": "Richmond Regional Transportation Safety Plan Web Application",
+        "type": "Web Mapping Application",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": "https://vdot.maps.arcgis.com/apps/webappviewer/index.html?id=c7c5d9c2b60b488eb728da13c3f4c721",
+        "snippet": "This is a study with results supporting the recommendations in the Richmond Regional Transportation Safety Plan."
+      },
+      {
+        "score": 9,
+        "id": "d72bf9970cff40de8b12fb21dde255af",
+        "title": "RRTPO Regional Safety Plan Web Map",
+        "type": "Web Map",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": "",
+        "snippet": "Web map with results supporting the recommendations in the 2022 Richmond Regional Transportation Safety Plan."
+      }
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Seattle",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "94e5cb742c8a45e9afa4ab9973ac3b1b",
+        "title": "High Injury Network Map",
+        "type": "Web Map",
+        "owner": "Transportation_SeattleCityGIS",
+        "url": "",
+        "snippet": "High Injury Network Map"
+      },
+      {
+        "score": 8,
+        "id": "3c5f8c8c540f4fc6953be8beb39b4108",
+        "title": "Vision Zero High Injury Network Score",
+        "type": "Feature Service",
+        "owner": "Transportation_SeattleCityGIS",
+        "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Vision_Zero_High_Injury_Network_Score/FeatureServer",
+        "snippet": "Vision Zero High Injury Network Score"
+      },
+      {
+        "score": 8,
+        "id": "1fe714182b874860b0b822c55171c244",
+        "title": "Vision Zero-High Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "Transportation_SeattleCityGIS",
+        "url": "https://seattlecitygis.maps.arcgis.com/apps/instant/sidebar/index.html?appid=1fe714182b874860b0b822c55171c244",
+        "snippet": "Vision Zero-High Injury Network"
+      },
+      {
+        "score": 8,
+        "id": "2ceabd3810894097967256dce7ce8bf2",
+        "title": "Seattle HIN Scores",
+        "type": "Feature Service",
+        "owner": "joshahmann",
+        "url": "https://services3.arcgis.com/q5Jezm9AgzqyE7Q6/arcgis/rest/services/Seattle_HIN_Scores/FeatureServer",
+        "snippet": "2022 City of Seattle HIN Scores loaded by PMX (5.8.2023)"
+      },
+      {
+        "score": 7,
+        "id": "fcad283240224004a3e0b3ed528bd7f8",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "DCGISopendata",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/MoveDC/MapServer/17",
+        "snippet": "In 2022, DDOT conducted an analysis of all corridors in the District based on reported injury and fatality crash data from June of 2016 \u2013 July of 2021. The resulting corridors are mapped here as the High Injury Network (HIN)."
+      }
+    ]
+  },
+  {
+    "state": "DC",
+    "place": "District of Columbia",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "fcad283240224004a3e0b3ed528bd7f8",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "DCGISopendata",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/MoveDC/MapServer/17",
+        "snippet": "In 2022, DDOT conducted an analysis of all corridors in the District based on reported injury and fatality crash data from June of 2016 \u2013 July of 2021. The resulting corridors are mapped here as the High Injury Network (HIN)."
+      },
+      {
+        "score": 11,
+        "id": "a89e82cf18d240d58ba8d7c9ec62a9fa",
+        "title": "Built Environment Indicators",
+        "type": "Feature Service",
+        "owner": "kareem.ahmed@dc.gov_DCGIS",
+        "url": "https://services.arcgis.com/neT9SoYxizqTHZPH/arcgis/rest/services/Built_Environment_Indicators/FeatureServer",
+        "snippet": "Developed as part of a 2023 Data Science @ DC Hacktoberfest project: Built Environment Indicators & Health - Data & Interactive Map Tool. The data explores the relationship between the built environment and public health outcomes in the District of Columbia."
+      },
+      {
+        "score": 11,
+        "id": "6c52cdd5e9ce4dc1911494883b2650ac",
+        "title": "Built Environment Indicators - Original",
+        "type": "Feature Service",
+        "owner": "kareem.ahmed@dc.gov_DCGIS",
+        "url": "https://services.arcgis.com/neT9SoYxizqTHZPH/arcgis/rest/services/Data_Hacktoberfest_Built_Environment_Final_Data/FeatureServer",
+        "snippet": "Built Environment Indicators:\n\nThis data layer provides a comprehensive set of indicators related to the built environment and their impact on health outcomes across the District of Columbia. It encompasses 41 measures organized into 9 key drivers: Education, Employment, Income, Housing, Transportation, Food Environment, Medical Care, Outdoor Environment, and Community Safety."
+      },
+      {
+        "score": 10,
+        "id": "ce560db830634fff90933dc5664d4ebf",
+        "title": "Built Environment Indicators and Health Map",
+        "type": "Web Experience",
+        "owner": "kareem.ahmed@dc.gov_DCGIS",
+        "url": "https://experience.arcgis.com/experience/ce560db830634fff90933dc5664d4ebf",
+        "snippet": "The Vulnerability Hotspot Analysis is a project that maps indicators of the built environment that influence health outcomes in the District of Columbia. The team drafted 9 Drivers that are related to social determinants of health. Each Driver is composed of a series of indicators."
+      },
+      {
+        "score": 10,
+        "id": "63da840d52c843b5996c91a82ad26f69",
+        "title": "Methodology",
+        "type": "Hub Page",
+        "owner": "KSingh@ddot.dc.gov_DCGIS",
+        "url": "",
+        "snippet": "The District Department of Transportation (DDOT) uses both proactive and reactive sources to determine locations for new or relocated ASCs."
+      }
+    ]
+  },
+  {
+    "state": "AZ",
+    "place": "NACOG / Northern Arizona",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "cfc89ea75c58460280eaacf1ba4f3f5f",
+        "title": "Northern Arizona RTSP High Injury Network",
+        "type": "Web Map",
+        "owner": "mbraughton_kai",
+        "url": "",
+        "snippet": ""
+      },
+      {
+        "score": 11,
+        "id": "388eef13040a4fb7b86aac2a827b42a8",
+        "title": "Northern Arizona RTSP High Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "mbraughton_kai",
+        "url": "https://kai.maps.arcgis.com/apps/instant/basic/index.html?appid=388eef13040a4fb7b86aac2a827b42a8",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "AZ",
+    "place": "MetroPlan Flagstaff",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 10,
+        "id": "1814d5e5f51a4dea88dad01587e88a3d",
+        "title": "MetroPlan Flagstaff 2020-2024 High Injury Network",
+        "type": "Web Map",
+        "owner": "mbraughton_kai",
+        "url": "",
+        "snippet": ""
+      },
+      {
+        "score": 10,
+        "id": "ebb3781330704f979bd58ad1b4755d4f",
+        "title": "MetroPlan Flagstaff 2020-2024 High Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "mbraughton_kai",
+        "url": "https://kai.maps.arcgis.com/apps/instant/basic/index.html?appid=ebb3781330704f979bd58ad1b4755d4f",
+        "snippet": ""
+      },
+      {
+        "score": 7,
+        "id": "cfc89ea75c58460280eaacf1ba4f3f5f",
+        "title": "Northern Arizona RTSP High Injury Network",
+        "type": "Web Map",
+        "owner": "mbraughton_kai",
+        "url": "",
+        "snippet": ""
+      },
+      {
+        "score": 7,
+        "id": "388eef13040a4fb7b86aac2a827b42a8",
+        "title": "Northern Arizona RTSP High Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "mbraughton_kai",
+        "url": "https://kai.maps.arcgis.com/apps/instant/basic/index.html?appid=388eef13040a4fb7b86aac2a827b42a8",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "AR",
+    "place": "Northwest Arkansas Regional Planning Commission",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 17,
+        "id": "afd9efee28b74041a84a775ff20abb42",
+        "title": "NWA High Injury Network view",
+        "type": "Feature Service",
+        "owner": "sfrank_TB",
+        "url": "https://services3.arcgis.com/Saiq4fph9UFbozPk/arcgis/rest/services/NWA_High_Injury_Network_view/FeatureServer",
+        "snippet": "The High Injury Network (HIN) developed as part of the Northwest Arkansas Regional Planning Commission Regional Vision Zero Plan contracted to Toole Design Group.  "
+      },
+      {
+        "score": 9,
+        "id": "6194f564c72e45f9b5c95afbb265defd",
+        "title": "Central Arkansas High Injury Network2",
+        "type": "Web Map",
+        "owner": "emma.brockman",
+        "url": null,
+        "snippet": null
+      },
+      {
+        "score": 7,
+        "id": "6d6ddcce33864558b4a0ff8ffc9754ea",
+        "title": "Searcy High Injury Network_WFL1",
+        "type": "Feature Service",
+        "owner": "Searcy_SS4A",
+        "url": "https://services8.arcgis.com/fsI28Sduww9ZmMyV/arcgis/rest/services/Searcy_High_Injury_Network_WFL1/FeatureServer",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "GA",
+    "place": "Atlanta Regional Commission",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 10,
+        "id": "03f0e265b17e46b3b78ec630209af578",
+        "title": "Regional High Injury Network_WFL1",
+        "type": "Feature Service",
+        "owner": "TKotak_ARC",
+        "url": "https://services1.arcgis.com/Ug5xGQbHsD8zuZzM/arcgis/rest/services/Regional_High_Injury_Network_WFL1/FeatureServer",
+        "snippet": "A high injury network for the Atlanta MPO."
+      },
+      {
+        "score": 7,
+        "id": "a9d118ecf41f496b9a2bf64dbfcaed34",
+        "title": "VRU_HIN_Intersections_Scores",
+        "type": "Feature Service",
+        "owner": "ryan.wozniak_tyli",
+        "url": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/VRU_HIN_Intersections_Scores/FeatureServer",
+        "snippet": "Locations of at-grade intersections, restricted crossovers on divided highways, and termini points for specific routes."
+      }
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Illinois DOT VRU HIN",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "fa0ebec9a1cc495ba53d8c1061f41b88",
+        "title": "Illinois VRU High-Injury Network",
+        "type": "Feature Service",
+        "owner": "Madeleine.Prak@jacobs.com_Jacobs",
+        "url": "https://services9.arcgis.com/eNX73FDxjlKFtCtH/arcgis/rest/services/Illinois_VRU_Segments_SlidingWindow/FeatureServer",
+        "snippet": "High-Injury Network - Corridors"
+      },
+      {
+        "score": 9,
+        "id": "f937c823f7c64d73b64abf0b4d54969e",
+        "title": "High-Injury Network (IDOT, Current)",
+        "type": "Feature Service",
+        "owner": "eludwig_cmapgis",
+        "url": "https://services9.arcgis.com/eNX73FDxjlKFtCtH/arcgis/rest/services/Illinois_VRU_Segments_SlidingWindow/FeatureServer",
+        "snippet": "The High-Injury Network (HIN) identifies areas of bicycle and pedestrian crash concentrations that may be potential locations for improvements. The HIN analysis was performed over all statewide public roads using safety performance measures that consider both observed and perceived safety for Vulnerable Road Users."
+      }
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Tri-County Regional Planning Commission",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "fa0ebec9a1cc495ba53d8c1061f41b88",
+        "title": "Illinois VRU High-Injury Network",
+        "type": "Feature Service",
+        "owner": "Madeleine.Prak@jacobs.com_Jacobs",
+        "url": "https://services9.arcgis.com/eNX73FDxjlKFtCtH/arcgis/rest/services/Illinois_VRU_Segments_SlidingWindow/FeatureServer",
+        "snippet": "High-Injury Network - Corridors"
+      },
+      {
+        "score": 7,
+        "id": "f937c823f7c64d73b64abf0b4d54969e",
+        "title": "High-Injury Network (IDOT, Current)",
+        "type": "Feature Service",
+        "owner": "eludwig_cmapgis",
+        "url": "https://services9.arcgis.com/eNX73FDxjlKFtCtH/arcgis/rest/services/Illinois_VRU_Segments_SlidingWindow/FeatureServer",
+        "snippet": "The High-Injury Network (HIN) identifies areas of bicycle and pedestrian crash concentrations that may be potential locations for improvements. The HIN analysis was performed over all statewide public roads using safety performance measures that consider both observed and perceived safety for Vulnerable Road Users."
+      }
+    ]
+  },
+  {
+    "state": "IN",
+    "place": "Indianapolis",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "deb8b046887047f193e202a6eb308494",
+        "title": "Indianapolis High Injury Network 2026",
+        "type": "Feature Service",
+        "owner": "Jennifer.Dunn",
+        "url": "https://services5.arcgis.com/qVN2o0aio8BMbwcJ/arcgis/rest/services/HIN_Update_2026/FeatureServer",
+        "snippet": "Updated High Injury Network data for Indianapolis, supporting the 2026 Safety Action Plan by identifying roadway segments with elevated injury and fatality risks for vehicles, pedestrians, and cyclists."
+      },
+      {
+        "score": 7,
+        "id": "8c3b5e6b2e484793a910986a1ea432bf",
+        "title": "Town of Highland CSAP Dashboard",
+        "type": "Dashboard",
+        "owner": "GKashyap@structurepoint.com_Structurepoint",
+        "url": "",
+        "snippet": "An ArcGIS Pro project used by transportation, public works, and public safety staff to analyze crash data and identify streets and intersections where concentrations of serious and fatal crashes occur.\nThe Town of Highland, Indiana Comprehensive Safety Action Plan Dashboard, developed in ArcGIS, serves as a dynamic tool for advancing the city's commitment to safety. The plan is crafted with the overarching goal of achieving the objectives of Vision Zero, an initiative aimed at eliminating traffic fatalities and severe injuries. Embracing the principles of the safe systems approach, the dashboard integrates data and analytics to provide a comprehensive overview of the city's safety landscape."
+      },
+      {
+        "score": 7,
+        "id": "25a5a3f4432241048bbde27a0b9a2860",
+        "title": "2028 Call For Projects",
+        "type": "Web Map",
+        "owner": "holly.sedler_indympo",
+        "url": "",
+        "snippet": "A map depicting all considered submittions for the 2028 Call for Projects along with Enviromental Justice Index and High Injury Network."
+      },
+      {
+        "score": 7,
+        "id": "94f3186b963142cb9e3c75da9c5f9a10",
+        "title": "2029 Call for Projects",
+        "type": "Web Map",
+        "owner": "holly.sedler_indympo",
+        "url": "",
+        "snippet": "A map depicting all considered submittions for the 2029 Call for Projects along with Enviromental Justice Index and High Injury Network."
+      }
+    ]
+  },
+  {
+    "state": "KS",
+    "place": "Kansas DOT VRU HIN",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "d832626ad2d44b6c9e176abe87c4d04c",
+        "title": "High Injury Network (HIN) VRU",
+        "type": "Feature Service",
+        "owner": "Wenjun.Yang_KSDOT",
+        "url": "https://services1.arcgis.com/q2CglofYX6ACNEeu/arcgis/rest/services/HIN_KDOT_VRU/FeatureServer",
+        "snippet": "Kansas Roads apart of the HIN (High Injury Network) for VRUs"
+      }
+    ]
+  },
+  {
+    "state": "MN",
+    "place": "Minnesota DOT VRU HIN",
+    "missing": [
+      "report"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "625d6020e98d45eb9dcb7632bd9e0cf2",
+        "title": "VRU High Injury Network 2016 to 2021 Final",
+        "type": "Feature Service",
+        "owner": "nathan.drews_mndot",
+        "url": "https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/VRU_High_Injury_Network_/FeatureServer",
+        "snippet": "To identify segments corridors with high concentrations of reported vulnerable road user crashes throughout the state."
+      },
+      {
+        "score": 9,
+        "id": "e9ef1ebabc60474e9280a5e595d84068",
+        "title": "MnDOT_VRU_HIN_Final",
+        "type": "Web Map",
+        "owner": "nathan.drews_mndot",
+        "url": "",
+        "snippet": "This map shows MnDOT's High Injury Network (HIN) created as part of the 2023/2024 MnDOT Vulnerable Road User Safety Assessment (VRUSA). The HIN  consists of roadways with the highest numbers of people who have died or been seriously injured in a traffic crash while walking or biking.\n\n"
+      },
+      {
+        "score": 9,
+        "id": "7bdba96db8824bf0b072e70dcff42866",
+        "title": "VRU Crashes 2016 to 2021 Final",
+        "type": "Feature Service",
+        "owner": "nathan.drews_mndot",
+        "url": "https://services.arcgis.com/qWbGMYB49y8mLbRt/arcgis/rest/services/VRU_Crashes_2016_to_2021_2_view/FeatureServer",
+        "snippet": "To identify safety patterns for vulnerable road users throughout the state."
+      }
+    ]
+  },
+  {
+    "state": "NM",
+    "place": "New Mexico DOT VRU HIN",
+    "missing": [
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "cb1015629132429194f23c6cef9af728",
+        "title": "New Mexico DOT VRU Analysis",
+        "type": "Web Map",
+        "owner": "kellydunn_apd",
+        "url": "",
+        "snippet": "Analyses for the NMDOT VRU Safety Analysis project"
+      },
+      {
+        "score": 9,
+        "id": "338ec403e50947618f1b7ce7f167fdeb",
+        "title": "New Mexico DOT VRU Analysis",
+        "type": "Web Mapping Application",
+        "owner": "kellydunn_apd",
+        "url": "https://apd.maps.arcgis.com/apps/instant/sidebar/index.html?appid=338ec403e50947618f1b7ce7f167fdeb",
+        "snippet": "2025 NMDOT VRU Assessment Results. "
+      },
+      {
+        "score": 8,
+        "id": "629675caab04433aa6835221137cc8aa",
+        "title": "New Mexico Vulnerable Road Users: High Injury Network",
+        "type": "Web Experience",
+        "owner": "alma.pacheco_NMDOT",
+        "url": "https://experience.arcgis.com/experience/629675caab04433aa6835221137cc8aa",
+        "snippet": "Updated: February 11, 2026.\nHigh injury networks (HIN) illustrate that often a small number of improvable roadways can address the majority of life-altering crashes. This approach moves beyond typical crash history and allows for a better understanding of the types of roadways in New Mexico where vulnerable road users are most at risk."
+      }
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "MORPC / Central Ohio",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 13,
+        "id": "8f4060dc7be34bfc97a22f2cc1ad4e04",
+        "title": "High Injury Network 2019",
+        "type": "Feature Service",
+        "owner": "Jkaper_MORPC",
+        "url": "https://services1.arcgis.com/EjjnBtwS9ivTGI8x/arcgis/rest/services/High_Injury_Network_2019/FeatureServer",
+        "snippet": "MORPC Regional High Injury Network (HIN) developed in 2019 for the Central Ohio Transportation Safety Plan"
+      },
+      {
+        "score": 10,
+        "id": "d1c0f0d931254e38827662e7fe4f676d",
+        "title": "Using the CORPO Safety Action Plan Interactive Web Map",
+        "type": "StoryMap",
+        "owner": "jpetrov_MORPC",
+        "url": "https://storymaps.arcgis.com/stories/d1c0f0d931254e38827662e7fe4f676d",
+        "snippet": "The CORPO Web Map is a tool to help identify priority locations for future transportation safety projects."
+      },
+      {
+        "score": 9,
+        "id": "50839e198fc744c2bdfc93dac461ccf7",
+        "title": "AMATS HIN Data _2019_2023",
+        "type": "Feature Service",
+        "owner": "jtaylor1988",
+        "url": "https://services3.arcgis.com/3Ukh5HzAdI6WZ3KP/arcgis/rest/services/AMATS_HIN_Data__2019_2023/FeatureServer",
+        "snippet": "This feature service contains AMAT's High Injury Network Data from 2019-2023. Created on February 6, 2026."
+      },
+      {
+        "score": 9,
+        "id": "9143742c7a174216a83f33985a2dbd91",
+        "title": "Justice40 Census Tracts and High Injury Network Info",
+        "type": "Web Map",
+        "owner": "EngUser",
+        "url": "",
+        "snippet": "Justice40 communities are areas that have been identified by the federal government as where disadvantaged communities that are marginalized, underserved, and overburdened live. This map is to help with the City of Toledo's Vision Zero mission. Vision Zero is a holistic strategy that seeks to eliminate avoidable loss of life by promoting health, safety, and mobility equity. \nThe City of Toledo, in partnership with the Toledo Metropolitan Area Council of Governments and the Ohio Department of Transportation, will work to reduce roadway fatalities to zero by the year 2031."
+      }
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Columbus",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "fcb5f2d3577046dd8fd4b41fe2898f70",
+        "title": "Vision Zero Columbus: High Injury Network",
+        "type": "Web Map",
+        "owner": "ColumbusOhioHUB",
+        "url": null,
+        "snippet": "Public facing map for High Injury Network"
+      },
+      {
+        "score": 9,
+        "id": "3cdc130eb52c41be9a71e1689fb95342",
+        "title": "Communities of Interest",
+        "type": "Feature Service",
+        "owner": "ColumbusOhioHUB",
+        "url": "https://services1.arcgis.com/9yy6msODkIBzkUXU/arcgis/rest/services/Communities_of_Interest/FeatureServer",
+        "snippet": "HISTORIC VERSION - PLEASE USE CURRENT REPOSITORY VERSION. Vision Zero communities of interest, based on a weighted system looking at 7 key attributes. "
+      },
+      {
+        "score": 9,
+        "id": "3581dd205022417881ead5f9b364ff4a",
+        "title": "Vision Zero Columbus: Crash Data",
+        "type": "Web Map",
+        "owner": "ColumbusOhioHUB",
+        "url": null,
+        "snippet": "Public facing map for Crash Data"
+      },
+      {
+        "score": 8,
+        "id": "8368202bf8de41dab19d702c4c22d8a4",
+        "title": "Vision Zero Columbus: High Injury Network",
+        "type": "Web Map",
+        "owner": "isabella.creatura_usdot",
+        "url": null,
+        "snippet": "Public facing map for High Injury Network"
+      },
+      {
+        "score": 8,
+        "id": "8bfffc7992974b1997a3fa12e554883d",
+        "title": "Intersect_of_High_Injury_Network_and_ColumbusCommunities",
+        "type": "Feature Service",
+        "owner": "Transportation.Lab_GISAG",
+        "url": "https://services1.arcgis.com/wb4Og4gH5mvzQAIV/arcgis/rest/services/Intersect_of_High_Injury_Network_and_ColumbusCommunities/FeatureServer",
+        "snippet": "Feature layer generated from Overlay layers"
+      }
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Miami Valley Regional Planning Commission",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 10,
+        "id": "2249cf2f985644b49f093a349db6ee12",
+        "title": "Cuyahoga County Planning Commission _ High Injury Network_WFL1",
+        "type": "Feature Service",
+        "owner": "GKashyap@structurepoint.com_Structurepoint",
+        "url": "https://services5.arcgis.com/LqsEzmrNtHlDCwkT/arcgis/rest/services/Cuyahoga_County_Planning_Commission___High_Injury_Network_WFL1/FeatureServer",
+        "snippet": "An ArcGIS Pro project used by transportation, public works, and public safety staff to analyze crash data and identify streets and intersections where concentrations of serious and fatal crashes occur."
+      },
+      {
+        "score": 9,
+        "id": "8f4060dc7be34bfc97a22f2cc1ad4e04",
+        "title": "High Injury Network 2019",
+        "type": "Feature Service",
+        "owner": "Jkaper_MORPC",
+        "url": "https://services1.arcgis.com/EjjnBtwS9ivTGI8x/arcgis/rest/services/High_Injury_Network_2019/FeatureServer",
+        "snippet": "MORPC Regional High Injury Network (HIN) developed in 2019 for the Central Ohio Transportation Safety Plan"
+      },
+      {
+        "score": 7,
+        "id": "50839e198fc744c2bdfc93dac461ccf7",
+        "title": "AMATS HIN Data _2019_2023",
+        "type": "Feature Service",
+        "owner": "jtaylor1988",
+        "url": "https://services3.arcgis.com/3Ukh5HzAdI6WZ3KP/arcgis/rest/services/AMATS_HIN_Data__2019_2023/FeatureServer",
+        "snippet": "This feature service contains AMAT's High Injury Network Data from 2019-2023. Created on February 6, 2026."
+      },
+      {
+        "score": 7,
+        "id": "9143742c7a174216a83f33985a2dbd91",
+        "title": "Justice40 Census Tracts and High Injury Network Info",
+        "type": "Web Map",
+        "owner": "EngUser",
+        "url": "",
+        "snippet": "Justice40 communities are areas that have been identified by the federal government as where disadvantaged communities that are marginalized, underserved, and overburdened live. This map is to help with the City of Toledo's Vision Zero mission. Vision Zero is a holistic strategy that seeks to eliminate avoidable loss of life by promoting health, safety, and mobility equity. \nThe City of Toledo, in partnership with the Toledo Metropolitan Area Council of Governments and the Ohio Department of Transportation, will work to reduce roadway fatalities to zero by the year 2031."
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Dallas",
+    "missing": [
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "6529c98d4b094ed0b933baa3d33b706b",
+        "title": "All Modes High Injury Network",
+        "type": "Feature Service",
+        "owner": "maria.durcanska@dallascityhall.com_DallasGIS",
+        "url": "https://services2.arcgis.com/rwnOSbfKSwyTBcwN/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "The High Injury Network (HIN) is composed of the streets that account for\nthe highest percentage of fatal and severe crashes. It identifies the 7% of\nroads that account for 62% of severe crashes , and is the composite of the\nmotor vehicle, pedestrian, and bicycle high injury networks."
+      },
+      {
+        "score": 9,
+        "id": "9362d97744f54f4b8f6a2d7eee27204b",
+        "title": "Dallas Vision Zero High Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "maria.durcanska@dallascityhall.com_DallasGIS",
+        "url": "https://dallasgis.maps.arcgis.com/apps/webappviewer/index.html?id=9362d97744f54f4b8f6a2d7eee27204b",
+        "snippet": "The High Injury Network (HIN) is composed of the streets that account for the highest percentage of fatal and severe crashes. It identifies the 7% of roads that account for 62% of severe crashes , and is the composite of the motor vehicle, pedestrian, and bicycle high injury networks."
+      },
+      {
+        "score": 8,
+        "id": "8af3a3b1fea14f7e87a18d457f0d91c0",
+        "title": "Dallas High Injury Network Map",
+        "type": "Web Map",
+        "owner": "maria.durcanska@dallascityhall.com_DallasGIS",
+        "url": null,
+        "snippet": "Web Map displaying the High Injury Network. "
+      },
+      {
+        "score": 7,
+        "id": "3d341f479f5e4d7db05fc583d24de976",
+        "title": "Houston Vision Zero High Injury Network 2022",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://services.arcgis.com/NummVBqZSIJKUeVR/arcgis/rest/services/COH_Vision_Zero_High_Injury_Network_2022_view/FeatureServer",
+        "snippet": "City of Houston Vision Zero High Injury Network 2022"
+      },
+      {
+        "score": 7,
+        "id": "b7776d846b99409aa94fc09819ec05dd",
+        "title": "Houston Vision Zero High Injury Network 2018",
+        "type": "Feature Service",
+        "owner": "cohgis_ago",
+        "url": "https://services.arcgis.com/NummVBqZSIJKUeVR/arcgis/rest/services/COH_Vision_Zero_High_Injury_Network_2018_view/FeatureServer",
+        "snippet": "City of Houston Vision Zero High Injury Network 2018"
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Harris County",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "1df3ac4c2a674839b63cabaf8fb21420",
+        "title": "High Injury Network Public Dashboard",
+        "type": "Feature Service",
+        "owner": "AEGIS",
+        "url": "https://services1.arcgis.com/OImLQdU7zMzQwfGD/arcgis/rest/services/High_Injury_Network_Public_Dashboard/FeatureServer",
+        "snippet": "High Injury Network corridors: Traffic deaths and serious injuries occurring on Houston streets in a 5-year timeframe between 2014-2018. Crash data extracted from the Texas Department of Transportation Crash Record Information System (TxDOT CRIS) and geocoded based on crash location (latitude and longitude). Streets segmented in 1/2-mile lengths and crash points within 50-ft of a street are spatially joined. Includes corridors with a minimum crash rate (severe crashes per 1/2-mile) of 4.5. Excludes most freeway/highway crashes. \n\nTxDOT CRIS: https://cris.dot.state.tx.us/public/Query/app/welcome\n"
+      },
+      {
+        "score": 11,
+        "id": "6872461bce594fdca1d957e267448b2a",
+        "title": "Vision Zero - Unincorporated Harris County ",
+        "type": "Web Map",
+        "owner": "AEGIS",
+        "url": "",
+        "snippet": "High Injury Network: Traffic deaths and serious injuries occurring on unincorporated Harris County streets in a 5-year timeframe between 2014-2018. Crash data extracted from the Texas Department of Transportation Crash Record Information System (TxDOT CRIS) and geocoded based on crash location (latitude and longitude). High Injury Network  in 1/2-mile segments are included on the map. Excludes most freeway/highway crashes. For methodology of High Injury Network, please review Harris County Vision Zero Action Plan: https://www.eng.hctx.net/Vision-Zero/Vision-Zero-Action-Plan\n TxDOT CRIS: https://cris.dot.state.tx.us/public/Query/app/welcome"
+      },
+      {
+        "score": 11,
+        "id": "96dc927c889c48dd8e9ac28acd2f17e7",
+        "title": "OCE Vision Zero Dashboard 2019 - 2024  MAP for Experience",
+        "type": "Dashboard",
+        "owner": "aprejean",
+        "url": "",
+        "snippet": "Vision Zero Dashboard displaying KSI crash data points and high injury network road segments.\nUsed in OCE Vision Zero \"Dashboard\" (ExB platform for desktop)\n"
+      },
+      {
+        "score": 11,
+        "id": "4c434d4b58fa454e8a35fa1df622861e",
+        "title": "OCE Vision Zero Dashboard Time Trends for Experience",
+        "type": "Dashboard",
+        "owner": "aprejean",
+        "url": "",
+        "snippet": "Vision Zero Dashboard displaying KSI crash data points and high injury network road segments.\nUsed in OCE Vision Zero \"Dashboard\" (ExB platform for desktop)\n"
+      },
+      {
+        "score": 11,
+        "id": "5189f00cf9e84ec3bce370883853b816",
+        "title": "Vision Zero Web Map for Dashboard",
+        "type": "Web Map",
+        "owner": "aprejean",
+        "url": "",
+        "snippet": "Web map displays KSI crash points and HIN road segments."
+      }
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Puget Sound Regional Council",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "678eb9d7bc0748938532abbcbdf297e7",
+        "title": "George Washington Regional Transportation Safety Plan Web Map",
+        "type": "Web Map",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": null,
+        "snippet": "Welcome to the\u00a0George Washington Regional\u00a0Transportation Safety Plan. This map illustrates several key findings, including the region's High Injury Network (HIN), jurisdictional pedestrian safety analysis, and other key data. For more information about the plan, please contact:\n\nNing Li, P.E.\nVDOT HSIP Planning Manager\nNing.Li@vdot.virginia.gov\n807-786-4269"
+      },
+      {
+        "score": 9,
+        "id": "9e88e02544e0444f8fc8dc273d854f18",
+        "title": "George Washington Regional Transportation Safety Plan Web Application",
+        "type": "Web Mapping Application",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": "https://vdot.maps.arcgis.com/apps/webappviewer/index.html?id=9e88e02544e0444f8fc8dc273d854f18",
+        "snippet": "Welcome to the\u00a0George Washington Regional\u00a0Transportation Safety Plan. This map illustrates several key findings, including the region's High Injury Network (HIN), jurisdictional pedestrian safety analysis, and other key data. For more information about the plan, please contact:\n\nNing Li, P.E.\nVDOT HSIP Planning Manager\nNing.Li@vdot.virginia.gov\n807-786-4269"
+      },
+      {
+        "score": 8,
+        "id": "dde4bcb9db084f27b1f214d69a68c0c9",
+        "title": "George Washington Regional  Transportation Safety Plan PDF",
+        "type": "PDF",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": null,
+        "snippet": "Welcome to the\u00a0George Washington Regional\u00a0Transportation Safety Plan. This map illustrates several key findings, including the region's High Injury Network (HIN), jurisdictional pedestrian safety analysis, and other key data. For more information about the plan, please contact:\n\nNing Li, P.E.\nVDOT HSIP Planning Manager\nNing.Li@vdot.virginia.gov\n807-786-4269"
+      },
+      {
+        "score": 7,
+        "id": "fcad283240224004a3e0b3ed528bd7f8",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "DCGISopendata",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/MoveDC/MapServer/17",
+        "snippet": "In 2022, DDOT conducted an analysis of all corridors in the District based on reported injury and fatality crash data from June of 2016 \u2013 July of 2021. The resulting corridors are mapped here as the High Injury Network (HIN)."
+      },
+      {
+        "score": 7,
+        "id": "f389adeb56b545138784e3f7bb5d482a",
+        "title": "US 40 EA Corridor Study - High Injury Network ",
+        "type": "Feature Service",
+        "owner": "kimvoros@altago.com_uplan",
+        "url": "https://services.arcgis.com/pA2nEVnB6tquxgOW/arcgis/rest/services/High_injury_Network/FeatureServer",
+        "snippet": "The WFRC High Injury Network (HIN) shows roadways with high concentrations of crashes. These roadways account for the majority of fatal and severe injury crashes in the region."
+      }
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Arlington County",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "f9b2f8512eea4b25a590d6fe903ef488",
+        "title": "Quick Builds",
+        "type": "Dashboard",
+        "owner": "mholden@arlingtonva.us_ArlGIS",
+        "url": "",
+        "snippet": "Locations of planned and built Quick Build Safety Projects in Arlington County"
+      },
+      {
+        "score": 7,
+        "id": "b9f890d968c847f6addd95b3bf28c436",
+        "title": "High Injury Network 2018",
+        "type": "Feature Service",
+        "owner": "brad.duplantis@rva.gov_cor",
+        "url": "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/High_Injury_Network_2018/FeatureServer",
+        "snippet": "High Injury Network 2018"
+      },
+      {
+        "score": 7,
+        "id": "2052af10bbc04cb88adf4fd87641bb65",
+        "title": "RRTPO Regional Safety Plan FS",
+        "type": "Feature Service",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": "https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/RRTPO_Regional_Safety_Plan_WFL1/FeatureServer",
+        "snippet": "Web map with results supporting the recommendations in the 2022 Richmond Regional Transportation Safety Plan."
+      },
+      {
+        "score": 7,
+        "id": "6b7c09756f9f48238ac484c76d8f6eae",
+        "title": "HIN_UPDATE_2023",
+        "type": "Feature Service",
+        "owner": "chad.phillips_cor",
+        "url": "https://services1.arcgis.com/k3vhq11XkBNeeOfM/arcgis/rest/services/HIN_UPDATE_2023/FeatureServer",
+        "snippet": "High Injury Network for the City of Richmond Virginia.  "
+      },
+      {
+        "score": 7,
+        "id": "d72bf9970cff40de8b12fb21dde255af",
+        "title": "RRTPO Regional Safety Plan Web Map",
+        "type": "Web Map",
+        "owner": "Tien.Simmons@VDOT3",
+        "url": "",
+        "snippet": "Web map with results supporting the recommendations in the 2022 Richmond Regional Transportation Safety Plan."
+      }
+    ]
+  },
+  {
+    "state": "IA",
+    "place": "Des Moines",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "45d8b54709c341f7819531fa2fcda4ed",
+        "title": "High_Injury_Network",
+        "type": "Feature Service",
+        "owner": "mcoenen",
+        "url": "https://services1.arcgis.com/6oz1ALkDiRZ7VlIc/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "High Injury Network developed for the Des Moines Area MPO Comprehensive Safety Action Plan (2025)"
+      },
+      {
+        "score": 8,
+        "id": "97350140bf734ba8bbf95d150eec78d0",
+        "title": "HIN-HRN Map",
+        "type": "Web Map",
+        "owner": "mcoenen",
+        "url": "",
+        "snippet": "Map showing the High Injury Network (HIN) and the High Risk Network (HRN) for the Des Moines Area MPO based on the work completed for the Comprehensive Safety Action Plan (2025)."
+      }
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Las Vegas",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "7bd3b6a3a6214389a4ad25879142f784",
+        "title": "Las Vegas",
+        "type": "Web Map",
+        "owner": "Rachel.Dunne",
+        "url": "",
+        "snippet": "RTC Safe Streets Las Vegas High Injury Network and crash map."
+      },
+      {
+        "score": 8,
+        "id": "aeb3aef248c74536846c307b5f975667",
+        "title": "North Las Vegas",
+        "type": "Web Map",
+        "owner": "Rachel.Dunne",
+        "url": "",
+        "snippet": "RTC Safe Streets Las Vegas High Injury Network and crash map."
+      },
+      {
+        "score": 8,
+        "id": "07edfe2dd3d441a7a34bda01144b51cc",
+        "title": "Las Vegas_PublicComment",
+        "type": "Web Map",
+        "owner": "Rachel.Dunne",
+        "url": "",
+        "snippet": "RTC Safe Streets Las Vegas High Injury Network and public comment map."
+      },
+      {
+        "score": 8,
+        "id": "47431c61f4414758a9f2543f1770a630",
+        "title": "North Las Vegas_PublicComment",
+        "type": "Web Map",
+        "owner": "Rachel.Dunne",
+        "url": "",
+        "snippet": "RTC Safe Streets Las Vegas High Injury Network and public comment map."
+      },
+      {
+        "score": 7,
+        "id": "f4c61152233240da90050e9d7937a553",
+        "title": "Southern Nevada",
+        "type": "Web Map",
+        "owner": "Rachel.Dunne",
+        "url": "",
+        "snippet": "RTC Safe Streets RTC High Injury Network and crash map."
+      }
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Zero Fatalities Nevada",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "f4c61152233240da90050e9d7937a553",
+        "title": "Southern Nevada",
+        "type": "Web Map",
+        "owner": "Rachel.Dunne",
+        "url": "",
+        "snippet": "RTC Safe Streets RTC High Injury Network and crash map."
+      },
+      {
+        "score": 8,
+        "id": "ebdc0a5d7aca47aeb33027dcd4f3ea25",
+        "title": "Boulder City Safer Streets Priority Network (SSPN)",
+        "type": "Group Layer",
+        "owner": "Rachel.Dunne",
+        "url": null,
+        "snippet": "Boulder City High Injury Network and HIN KSI Crashes symbolized layers."
+      },
+      {
+        "score": 8,
+        "id": "97a33d31f0c94a95a2f20051113c383b",
+        "title": "Mesquite Safer Streets Priority Network (SSPN)",
+        "type": "Group Layer",
+        "owner": "Rachel.Dunne",
+        "url": null,
+        "snippet": "Mesquite High Injury Network and HIN KSI Crashes symbolized layers."
+      }
+    ]
+  },
+  {
+    "state": "WI",
+    "place": "Madison",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "5620bef4b5da43308bc72b0273f42f6e",
+        "title": "City of Madison Vision Zero Related Projects",
+        "type": "Web Map",
+        "owner": "JoseN_TN",
+        "url": null,
+        "snippet": "This map contains information on the City of Madison Vision Zero Initiative."
+      },
+      {
+        "score": 9,
+        "id": "e07fdeba587f44c59f30496ad48e0c3c",
+        "title": "City of Madison Vision Zero Initiative",
+        "type": "Web Map",
+        "owner": "JoseN_TN",
+        "url": null,
+        "snippet": "This map contains information on the City of Madison Vision Zero Initiative."
+      },
+      {
+        "score": 9,
+        "id": "84864ef97aa444b3893cd8a7330eec42",
+        "title": "City of Madison Vision Zero Related Projects",
+        "type": "Web Mapping Application",
+        "owner": "JoseN_TN",
+        "url": "https://cityofmadison.maps.arcgis.com/apps/webappviewer/index.html?id=84864ef97aa444b3893cd8a7330eec42",
+        "snippet": "This application contains information on the City of Madison Vision Zero Initiative."
+      },
+      {
+        "score": 9,
+        "id": "154fe349be8e40c387a258c9d663bb28",
+        "title": "HIN_1Percent",
+        "type": "Feature Service",
+        "owner": "jhensley@vhb.com_VHB",
+        "url": "https://services1.arcgis.com/9lDFdeC4JIBgML6L/arcgis/rest/services/HIN_1Percent/FeatureServer",
+        "snippet": "High Injury Network developed by VHB for French Broad River Metropolitan Planning Organization (FBRMPO) and Land of Sky Rural Planning Organization (LOSRPO).\nThe purpose of this project is for the Consultant (VHB Engineering) to assist the French\nBroad River MPO and Land of Sky RPO with using data-driven and community-based\nprocesses to create a comprehensive safety action plan. The Multi-Jurisdictional\nComprehensive Safety Action Plan (hereafter referred to as the \u201cAction Plan\u201d). Counties\nthat will be included are Buncombe, Haywood, Henderson, Madison, and Transylvania."
+      },
+      {
+        "score": 8,
+        "id": "8dd24f6dc11542b986558b9daf47a237",
+        "title": "Madison County Tier 1 HIN",
+        "type": "Feature Service",
+        "owner": "alta_organization",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Madison_County_Tier_1_HIN/FeatureServer",
+        "snippet": "Top 20 segments from Madison County HIN"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Sonoma County",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "534b2614db3e489a947e8181825c636c",
+        "title": "Sonoma County Vision Zero High Injury Network and High Injury Intersections (DEPRECATED)",
+        "type": "Web Mapping Application",
+        "owner": "agarcia5_scta",
+        "url": "https://sonomacounty.maps.arcgis.com/apps/View/index.html?appid=534b2614db3e489a947e8181825c636c",
+        "snippet": "summary"
+      },
+      {
+        "score": 10,
+        "id": "7bba31bb6246412f88bf3f847bb5ebe6",
+        "title": "High Injury Network (All Modes)",
+        "type": "Feature Service",
+        "owner": "agarcia5_scta",
+        "url": "https://services1.arcgis.com/P5Mv5GY5S66M8Z1Q/arcgis/rest/services/High_Injury_Network__All_Modes_/FeatureServer",
+        "snippet": "The High Injury Network (HIN) identifies specific streets and corridors with a disproportionate number of severe traffic fatalities and injuries, allowing planners to prioritize targeted safety improvements to save lives. These streets and corridors are identified as the High Injury Network for all modes of travel from Sonoma County Vision Zero Action Plan, 2022."
+      },
+      {
+        "score": 10,
+        "id": "cdf7305d29d244cdbc4134a02609de8d",
+        "title": "Sonoma County Vision Zero High Injury Network and High Injury Intersections (NEW)",
+        "type": "Web Mapping Application",
+        "owner": "agarcia5_scta",
+        "url": "https://sonomacounty.maps.arcgis.com/apps/instant/basic/index.html?appid=cdf7305d29d244cdbc4134a02609de8d",
+        "snippet": ""
+      },
+      {
+        "score": 10,
+        "id": "08dcc9995a2345bc9884d3de9fa3558d",
+        "title": "temp SCTA VZ",
+        "type": "StoryMap",
+        "owner": "agarcia5_scta",
+        "url": "https://storymaps.arcgis.com/stories/08dcc9995a2345bc9884d3de9fa3558d",
+        "snippet": ""
+      },
+      {
+        "score": 9,
+        "id": "4c28c8f5ca54486d9bfacd8b157b066e",
+        "title": "Fresno County Transportation and Safety Data",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Fresno_Collisions_gdb/FeatureServer",
+        "snippet": "Spatial datasets for Fresno County covering road networks, bicycle and pedestrian infrastructure, parks, traffic collisions, and high injury safety corridors."
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Cupertino",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "5e1d651575f549c3987a381820fbf135",
+        "title": "Modesto SS4A Safety Action Plan StoryMap Elements",
+        "type": "Feature Service",
+        "owner": "robbylong_apd",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/StoryMap_Elements_v3_WFL1/FeatureServer",
+        "snippet": "This feature service supports the Modesto SS4A (Safe Streets and Roads for All) Safety Action Plan StoryMap and provides geospatial data layers related to transportation safety, infrastructure, land use, transit, and equity within and around Modesto, California. The service includes high injury network collision data, corridor prioritization scoring, short-term transportation improvement recommendations, street network and labeling data, city boundaries and buffers, transit and rail infrastructure, parks and land use information, and environmental and socioeconomic context layers. These datasets support transportation planning, safety analysis, project prioritization, multimodal connectivity, and equity-focused decision-making for the City of Modesto and surrounding areas."
+      },
+      {
+        "score": 7,
+        "id": "361ddd05fa1346669b6c080131ffbc25",
+        "title": "Pleasanton Transportation Safety and Collision Dashboard",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Pleasanton_Collisions_Dashboard_WFL1/FeatureServer",
+        "snippet": "A Pleasanton, California transportation safety service combining collision records, high injury network segments, bicycle and pedestrian focus layers, and supporting infrastructure such as bikeways, crosswalks, signals, bus stops, parks, and schools."
+      },
+      {
+        "score": 7,
+        "id": "9ea96acd62774435904546225c2c5b37",
+        "title": "High Injury Network",
+        "type": "Feature Service",
+        "owner": "hgrant@santabarbaraca.gov_santabarbara",
+        "url": "https://services3.arcgis.com/hMpg7vsYb74pEKjX/arcgis/rest/services/High_Injury_Network/FeatureServer",
+        "snippet": "Roadway safety layers for the City of Santa Barbara, including high priority intersections and high injury network corridors used for transportation planning and traffic operations for staff use."
+      },
+      {
+        "score": 7,
+        "id": "a1fb5f1eb42a4e139cc8c89b468865a7",
+        "title": "High-Injury Network (2018) ",
+        "type": "Feature Service",
+        "owner": "vladimir.gallegos_ladot",
+        "url": "https://services1.arcgis.com/tp9wqSVX1AitKgjd/arcgis/rest/services/hin_07112017/FeatureServer",
+        "snippet": "The High-Injury Network (HIN) spotlights streets with the highest incidence of severe and fatal injury collisions in the City of Los Angeles. The HIN is the guiding document for prioritizing our efforts and the framework for achieving Vision Zero."
+      },
+      {
+        "score": 7,
+        "id": "4c28c8f5ca54486d9bfacd8b157b066e",
+        "title": "Fresno County Transportation and Safety Data",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Fresno_Collisions_gdb/FeatureServer",
+        "snippet": "Spatial datasets for Fresno County covering road networks, bicycle and pedestrian infrastructure, parks, traffic collisions, and high injury safety corridors."
+      }
+    ]
+  },
+  {
+    "state": "NC",
+    "place": "Greensboro",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "2171386a4a8a4b9d89a373324a335972",
+        "title": "Top 20 Urban Corridors - Greensboro, NC",
+        "type": "Feature Service",
+        "owner": "kellydunn_apd",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Top_20_Urban_Corridors/FeatureServer",
+        "snippet": "Top 20 urban corridors by crash severity index from the Greensboro, NC SS4A Plan HIN. "
+      },
+      {
+        "score": 9,
+        "id": "6a05cebadc4b4fce9bd53999ca9e0de1",
+        "title": "Combined_HIN_95_pct_source",
+        "type": "Feature Service",
+        "owner": "kimvoros",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Combined_HIN_95_pct/FeatureServer",
+        "snippet": "This high injury network (HIN) combines the urban and rural HINs for the Greensboro MPO area. Both the urban and rural HINs account for 95% of all KSI collisions."
+      },
+      {
+        "score": 9,
+        "id": "d2350ea2b2bf4327b183e4919e99ed15",
+        "title": "Top 20 Rural Corridors - Greensboro, NC",
+        "type": "Feature Service",
+        "owner": "kellydunn_apd",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Top_20_Rural_Corridors/FeatureServer",
+        "snippet": "Top 20 rural corridors by crash severity index from the Greensboro, NC SS4A Plan HIN."
+      },
+      {
+        "score": 9,
+        "id": "fc0276aaf11d48cdba0fd888dd42a974",
+        "title": "Greensboro crashes with context",
+        "type": "Feature Service",
+        "owner": "kellydunn_apd",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Greensboro_crashes_with_context/FeatureServer",
+        "snippet": "All reported motor vehicle, bicycle, and pedestrian-involved crashes in Greensboro, NC from 2017 \u2013 2023, provided by NCDOT."
+      },
+      {
+        "score": 9,
+        "id": "71470da7afae457f8d57efcf4dbf3306",
+        "title": "Greensboro, NC Data Analysis",
+        "type": "Web Map",
+        "owner": "kellydunn_apd",
+        "url": "",
+        "snippet": "Data analysis for the Greensboro, NC MPO SS4A Action Plan. "
+      }
+    ]
+  },
+  {
+    "state": "HI",
+    "place": "O\u2018ahu / Honolulu",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "a347171f444d4fb59f2ba5a9274ed2f2",
+        "title": "SS4A High Injury Areas_WFL1",
+        "type": "Feature Service",
+        "owner": "penque_SEMCOG",
+        "url": "https://services1.arcgis.com/xUx8EjNc6egUPYWh/arcgis/rest/services/SS4A_High_Injury_Areas_WFL1/FeatureServer",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "HI",
+    "place": "O\u2018ahu MPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "a347171f444d4fb59f2ba5a9274ed2f2",
+        "title": "SS4A High Injury Areas_WFL1",
+        "type": "Feature Service",
+        "owner": "penque_SEMCOG",
+        "url": "https://services1.arcgis.com/xUx8EjNc6egUPYWh/arcgis/rest/services/SS4A_High_Injury_Areas_WFL1/FeatureServer",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "ME",
+    "place": "Greater Portland / PACTS",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "9d133c89a7944d589e55123aba0ee07f",
+        "title": "High-Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/View/index.html?appid=9d133c89a7944d589e55123aba0ee07f",
+        "snippet": "The High-Injury Network (HIN) is a Vision Zero planning tool that identifies streets in Austin with a relatively high number of serious injury and fatal crashes. "
+      },
+      {
+        "score": 7,
+        "id": "23eba83f37574a12b7ffaddc17d9d4f2",
+        "title": "Vision Zero High Injury Network 2018",
+        "type": "Web Map",
+        "owner": "Engineering5",
+        "url": null,
+        "snippet": "Full File of Harrisburg Vision Zero. This map is Page 1 and 7 on main Vision Zero story map. "
+      },
+      {
+        "score": 7,
+        "id": "0af9834f3e1443d88ab784e2d9146442",
+        "title": "High-Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/instant/sidebar/index.html?appid=0af9834f3e1443d88ab784e2d9146442",
+        "snippet": "The High-Injury Network (HIN) is a Vision Zero planning tool that identifies streets in Austin with a relatively high number of serious injury and fatal crashes. "
+      },
+      {
+        "score": 7,
+        "id": "1d946dd9c9db46119e8ac6af1b600571",
+        "title": "District Bike Plans Data Portal Review Layers: Amarillo, Lubbock and Odessa",
+        "type": "Feature Service",
+        "owner": "PTN_GIS",
+        "url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/District_Bike_Plans_Data_Review_Layers_AMA_LBB_ODA/FeatureServer",
+        "snippet": "Available Layers: Boundaries, Bike Facility Types, Bicycle Level of Traffic Stress (BLTS), Average Annual Daily Traffic (AADT), Speed Limits, Lane Counts, Bicycle Tourism Trail Network, bicycle and pedestrian count data, On-System Crashes, High-Injury Network, Local Bike Facilities, VPM Survey Results, Strava Data, Bicycle, CDC Health Data, American Community Survey (ACS) Data, Education Facilities, and Safe Routes to School."
+      }
+    ]
+  },
+  {
+    "state": "ME",
+    "place": "KACTS / Southern Maine",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "9d133c89a7944d589e55123aba0ee07f",
+        "title": "High-Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/View/index.html?appid=9d133c89a7944d589e55123aba0ee07f",
+        "snippet": "The High-Injury Network (HIN) is a Vision Zero planning tool that identifies streets in Austin with a relatively high number of serious injury and fatal crashes. "
+      },
+      {
+        "score": 7,
+        "id": "23eba83f37574a12b7ffaddc17d9d4f2",
+        "title": "Vision Zero High Injury Network 2018",
+        "type": "Web Map",
+        "owner": "Engineering5",
+        "url": null,
+        "snippet": "Full File of Harrisburg Vision Zero. This map is Page 1 and 7 on main Vision Zero story map. "
+      },
+      {
+        "score": 7,
+        "id": "0af9834f3e1443d88ab784e2d9146442",
+        "title": "High-Injury Network",
+        "type": "Web Mapping Application",
+        "owner": "ATD_Publisher",
+        "url": "https://austin.maps.arcgis.com/apps/instant/sidebar/index.html?appid=0af9834f3e1443d88ab784e2d9146442",
+        "snippet": "The High-Injury Network (HIN) is a Vision Zero planning tool that identifies streets in Austin with a relatively high number of serious injury and fatal crashes. "
+      },
+      {
+        "score": 7,
+        "id": "1d946dd9c9db46119e8ac6af1b600571",
+        "title": "District Bike Plans Data Portal Review Layers: Amarillo, Lubbock and Odessa",
+        "type": "Feature Service",
+        "owner": "PTN_GIS",
+        "url": "https://services.arcgis.com/KTcxiTD9dsQw4r7Z/arcgis/rest/services/District_Bike_Plans_Data_Review_Layers_AMA_LBB_ODA/FeatureServer",
+        "snippet": "Available Layers: Boundaries, Bike Facility Types, Bicycle Level of Traffic Stress (BLTS), Average Annual Daily Traffic (AADT), Speed Limits, Lane Counts, Bicycle Tourism Trail Network, bicycle and pedestrian count data, On-System Crashes, High-Injury Network, Local Bike Facilities, VPM Survey Results, Strava Data, Bicycle, CDC Health Data, American Community Survey (ACS) Data, Education Facilities, and Safe Routes to School."
+      }
+    ]
+  },
+  {
+    "state": "RI",
+    "place": "Newport",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "14d00d33dbb2463b9a3b4af04b610d7c",
+        "title": "HIN_HRN_WFL1",
+        "type": "Feature Service",
+        "owner": "greyson.smith@aecom.com_aecom",
+        "url": "https://services5.arcgis.com/OCY4MgI6bGqUzBPm/arcgis/rest/services/HIN_HRN_WFL1/FeatureServer",
+        "snippet": "HIN and HRN"
+      },
+      {
+        "score": 7,
+        "id": "1292c965bdb64a80ad4b6bde7dc38021",
+        "title": "SS4A Safety Analyses_WFL1",
+        "type": "Feature Service",
+        "owner": "greyson.smith@aecom.com_aecom",
+        "url": "https://services5.arcgis.com/OCY4MgI6bGqUzBPm/arcgis/rest/services/SS4A_Safety_Analyses_WFL1/FeatureServer",
+        "snippet": "Safety Analysis for Story Map Upload"
+      }
+    ]
+  },
+  {
+    "state": "SC",
+    "place": "Lexington County",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 10,
+        "id": "b10f4198bd594da68add68e8e028d59b",
+        "title": "HighInjury_PWStoryMap",
+        "type": "Feature Service",
+        "owner": "ctran5",
+        "url": "https://services3.arcgis.com/qEdqk8yTfEErF0fw/arcgis/rest/services/HighInjury_PWStoryMap/FeatureServer",
+        "snippet": "Map of high injury network and fatal crashes for PW story map"
+      }
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Spearfish",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "7905e6c98fb44462845c1662a6b20682",
+        "title": "Spearfish HIN",
+        "type": "Web Map",
+        "owner": "JMyers@srfconsulting.com_SRFConsulting",
+        "url": "",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Cheyenne MPO",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 8,
+        "id": "362e3372f7e64f398b17f81e6791b454",
+        "title": "Cheyenne MPO HIN Network_WFL1",
+        "type": "Feature Service",
+        "owner": "Ge.Shi@fhueng.com",
+        "url": "https://services1.arcgis.com/e5t4ywWgRBNUuDeU/arcgis/rest/services/Cheyenne_MPO_HIN_Network_WFL1/FeatureServer",
+        "snippet": "High Injury Network for public review"
+      },
+      {
+        "score": 8,
+        "id": "3cdda049f6df45d99c2f8f9d07b1d060",
+        "title": "Cheyenne MPO HIN Network",
+        "type": "Web Map",
+        "owner": "Ge.Shi@fhueng.com",
+        "url": "",
+        "snippet": "High Injury Network for public review"
+      },
+      {
+        "score": 8,
+        "id": "60f85502dd324b8f8776166fce23a8ff",
+        "title": "Cheyenne MPO HIN Network",
+        "type": "Web Mapping Application",
+        "owner": "Ge.Shi@fhueng.com",
+        "url": "https://clcgisc.maps.arcgis.com/apps/instant/sidebar/index.html?appid=60f85502dd324b8f8776166fce23a8ff",
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Teton County",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "b922293bc3fa4068b61659f4ea755c02",
+        "title": "Teton County High Injury Network",
+        "type": "Web Map",
+        "owner": "kimvoros",
+        "url": "",
+        "snippet": "High Injury Networks for Teton County, WY"
+      },
+      {
+        "score": 11,
+        "id": "d6b70518c4e3426dbcffa6203206ae54",
+        "title": "WYDOT HIN",
+        "type": "Feature Service",
+        "owner": "kimvoros",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/State_and_Federal_HIN/FeatureServer",
+        "snippet": "High Injury Network of state and federally-owned roads"
+      },
+      {
+        "score": 11,
+        "id": "6827b7064942436eaef308cea985df22",
+        "title": "Teton County Safety Analysis",
+        "type": "Web Map",
+        "owner": "kimvoros",
+        "url": "",
+        "snippet": "High Injury Networks, Crash Profiles, and Mobility Overlays for Teton County, WY"
+      },
+      {
+        "score": 10,
+        "id": "175ae957c8d648bbbd6b48a6b698d2aa",
+        "title": "Town and County HIN",
+        "type": "Feature Service",
+        "owner": "kimvoros",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Local_and_County_HIN/FeatureServer",
+        "snippet": "High Injury Network of local and county-owned roads"
+      }
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "TARCOG / North Alabama",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "31e941a3f4b84af5886adc08d93c1d18",
+        "title": "TARCOG HIN and Countermeasure Mapping ",
+        "type": "Web Map",
+        "owner": "alta_organization",
+        "url": "",
+        "snippet": "This map illustrates the High Injury Network (HIN) and countermeasure matching for the TARCOG Comprehensive Safety Action Plan. The countermeasure matching is provided for both ALDOT and county roads in the TARCOG region. Countermeasures are shown by road ownership (ALDOT vs. local/county) and by their potential to be quick-win type projects. Countermeasures are shown by their total economic benefit and economic benefit per mile"
+      }
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Gadsden",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "31e941a3f4b84af5886adc08d93c1d18",
+        "title": "TARCOG HIN and Countermeasure Mapping ",
+        "type": "Web Map",
+        "owner": "alta_organization",
+        "url": "",
+        "snippet": "This map illustrates the High Injury Network (HIN) and countermeasure matching for the TARCOG Comprehensive Safety Action Plan. The countermeasure matching is provided for both ALDOT and county roads in the TARCOG region. Countermeasures are shown by road ownership (ALDOT vs. local/county) and by their potential to be quick-win type projects. Countermeasures are shown by their total economic benefit and economic benefit per mile"
+      }
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Fairhope",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "31e941a3f4b84af5886adc08d93c1d18",
+        "title": "TARCOG HIN and Countermeasure Mapping ",
+        "type": "Web Map",
+        "owner": "alta_organization",
+        "url": "",
+        "snippet": "This map illustrates the High Injury Network (HIN) and countermeasure matching for the TARCOG Comprehensive Safety Action Plan. The countermeasure matching is provided for both ALDOT and county roads in the TARCOG region. Countermeasures are shown by road ownership (ALDOT vs. local/county) and by their potential to be quick-win type projects. Countermeasures are shown by their total economic benefit and economic benefit per mile"
+      }
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Huntsville",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 7,
+        "id": "588f8dab27454c9fb45fa39ee359fd67",
+        "title": "Updated HIN Data 01302024",
+        "type": "Feature Service",
+        "owner": "alta_organization",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/Updated_HIN_Data_01302024/FeatureServer",
+        "snippet": ""
+      },
+      {
+        "score": 7,
+        "id": "31e941a3f4b84af5886adc08d93c1d18",
+        "title": "TARCOG HIN and Countermeasure Mapping ",
+        "type": "Web Map",
+        "owner": "alta_organization",
+        "url": "",
+        "snippet": "This map illustrates the High Injury Network (HIN) and countermeasure matching for the TARCOG Comprehensive Safety Action Plan. The countermeasure matching is provided for both ALDOT and county roads in the TARCOG region. Countermeasures are shown by road ownership (ALDOT vs. local/county) and by their potential to be quick-win type projects. Countermeasures are shown by their total economic benefit and economic benefit per mile"
+      }
+    ]
+  },
+  {
+    "state": "MD",
+    "place": "Montgomery County",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 11,
+        "id": "11e9df2134844e5cb0365db2b5bf8369",
+        "title": "High Injury Network Montgomery County, MD",
+        "type": "Web Map",
+        "owner": "hollaw02_mcgov_gis",
+        "url": "",
+        "snippet": "Visualization of the Montgomery County High Injury Network created for the Vision Zero 2030 Action Plan. The HIN contains 3% of the roadway network and 41% of serious and fatal crashes."
+      },
+      {
+        "score": 11,
+        "id": "96f883269599428e97af7b89412ae356",
+        "title": "High Injury Network Montgomery County, MD",
+        "type": "Web Mapping Application",
+        "owner": "hollaw02_mcgov_gis",
+        "url": "https://mcgov-gis.maps.arcgis.com/apps/instant/nearby/index.html?appid=96f883269599428e97af7b89412ae356",
+        "snippet": "Application for searching for nearby High Injury Network (HIN) corridors."
+      },
+      {
+        "score": 11,
+        "id": "41be5ec11b044d3b85f25e934efa0eb3",
+        "title": "2017 Vision Zero High Injury Network",
+        "type": "Feature Service",
+        "owner": "hollaw02_mcgov_gis",
+        "url": "https://services.arcgis.com/hdlG36cOubTzNDBb/arcgis/rest/services/Vision_Zero_High_Injury_Network/FeatureServer",
+        "snippet": "Montgomery County Vision Zero Two-Year Action Plan's High Injury Network (HIN). Learn more at https://www.montgomerycountymd.gov/visionzero"
+      },
+      {
+        "score": 10,
+        "id": "2d5df22cf2354f009d9e4a75db9569dc",
+        "title": "Shady Grove Pedestrian & Bicycle Safety Improvement Study",
+        "type": "StoryMap",
+        "owner": "MCALLC01_mcgov_gis",
+        "url": "https://storymaps.arcgis.com/stories/2d5df22cf2354f009d9e4a75db9569dc",
+        "snippet": "This project would address bicycle and pedestrian safety along Shady Grove Road from Darnestown Road to Midcounty Highway. "
+      },
+      {
+        "score": 7,
+        "id": "78a004c596a8484a82db7563420ea557",
+        "title": "DDOT_2015_HIN",
+        "type": "Feature Service",
+        "owner": "OSafarian@ddot.dc.gov_DCGIS",
+        "url": "https://services.arcgis.com/neT9SoYxizqTHZPH/arcgis/rest/services/DDOT_2015_HIN/FeatureServer",
+        "snippet": "This data set was created to act as a basis for public and private institutions to improve their policy and decision making; promote economic development; and enhance the quality of life for residents and businesses."
+      }
+    ]
+  },
+  {
+    "state": "MD",
+    "place": "Prince George's County",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 13,
+        "id": "a6da789bbe8a47a3afca6b767a08aa52",
+        "title": "Combined High Injury Network",
+        "type": "Feature Service",
+        "owner": "AKhalid@co.pg.md.us_PrinceGeorges",
+        "url": "https://services.arcgis.com/kSZiBgsXsUF788NB/arcgis/rest/services/combined_hin_clean/FeatureServer",
+        "snippet": "This layer combines the bike and pedestrian high injury network of all roadways in Prince George's County, and of county maintained roadways only. Each 1 mile segment of the HIN is where serious and fatal bike and pedestrian crashes tend to occur using data from 2015-2018 "
+      },
+      {
+        "score": 13,
+        "id": "18e0674ee25945ffabdc2a4f0b9af539",
+        "title": "All Roadway HIN",
+        "type": "Feature Service",
+        "owner": "AKhalid@co.pg.md.us_PrinceGeorges",
+        "url": "https://services.arcgis.com/kSZiBgsXsUF788NB/arcgis/rest/services/All_Roadway_HIN/FeatureServer",
+        "snippet": "This is a high injury network for all roadways in Prince George's County. It is 20 1 mile road segments with the highest pedestrian and bike crash occurrences."
+      },
+      {
+        "score": 7,
+        "id": "78a004c596a8484a82db7563420ea557",
+        "title": "DDOT_2015_HIN",
+        "type": "Feature Service",
+        "owner": "OSafarian@ddot.dc.gov_DCGIS",
+        "url": "https://services.arcgis.com/neT9SoYxizqTHZPH/arcgis/rest/services/DDOT_2015_HIN/FeatureServer",
+        "snippet": "This data set was created to act as a basis for public and private institutions to improve their policy and decision making; promote economic development; and enhance the quality of life for residents and businesses."
+      },
+      {
+        "score": 7,
+        "id": "356248e90bf845b890338ae5a4084f87",
+        "title": "HIN and Approved Speed Corridors",
+        "type": "Web Map",
+        "owner": "hollaw02_mcgov_gis",
+        "url": "",
+        "snippet": "Map showing High Injury Network corridors and whether the corridor is approved, could be approved, or ineligible for automated speed enforcement based on current Maryland state law."
+      }
+    ]
+  },
+  {
+    "state": "NE",
+    "place": "Sidney",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "candidates": [
+      {
+        "score": 9,
+        "id": "eebf1f992f0c4378ac5e37305203c014",
+        "title": "Website Sidney HIN _ TM_30_WTL1",
+        "type": "Map Service",
+        "owner": "sumyer",
+        "url": "https://tiles.arcgis.com/tiles/ekp6zcmQrlPGio0z/arcgis/rest/services/Website_Sidney_HIN___TM_30_WTL1/MapServer",
+        "snippet": ""
+      },
+      {
+        "score": 9,
+        "id": "440ce2445a5849ab9aa37d08ef6c8244",
+        "title": "Website Sidney HIN - TM_30",
+        "type": "Web Map",
+        "owner": "sumyer",
+        "url": null,
+        "snippet": null
+      }
+    ]
+  }
+]

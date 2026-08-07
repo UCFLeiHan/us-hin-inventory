@@ -1,0 +1,1322 @@
+[
+  {
+    "state": "CA",
+    "place": "San Francisco",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "361ddd05fa1346669b6c080131ffbc25",
+        "title": "Pleasanton Transportation Safety and Collision Dashboard",
+        "type": "Feature Service",
+        "owner": "AAPatel_TJKM",
+        "url": "https://services7.arcgis.com/acUiOt0qxC8BlCCx/arcgis/rest/services/Pleasanton_Collisions_Dashboard_WFL1/FeatureServer",
+        "snippet": "A Pleasanton, California transportation safety service combining collision records, high injury network segments, bicycle and pedestrian focus layers, and supporting infrastructure such as bikeways, crosswalks, signals, bus stops, parks, and schools.",
+        "description": "<b>Overview</b><p>This feature service brings together collision records, roadway safety prioritization layers, and related transportation infrastructure for the City of Pleasanton area. It supports collision analysis, safety planning, and dashboard visualization across crash history, high injury network segments, bicycle and pedestrian focus areas, and supporting assets such as bikeways, crosswalks, traffic signals, bus stops, parks, schools, and city boundaries.</p><b>Feature Layers</b><ul><li><b>Collisions</b> and <b>Collisions Heat Locations</b> provide point-based crash records with details on date, time, location, severity, injury outcomes, collision factors, involved users, and roadway conditions.</li><li><b>HIN Focus Segments</b>, <b>Bicycle Focus Segments</b>, and <b>Pedestrian Focus Segments</b> summarize safety performance along street segments and rank locations by collision exposure and multimodal risk indicators.</li><li><b>SpeedSurveySegments</b>, <b>Bike_LTS</b>, <b>CrosswalkRecs_LTS</b>, and <b>PermLeftLocation</b> support roadway design and safety review through speed survey, bicycle level of traffic stress, crossing recommendations, and traffic signal inventory information.</li><li><b>Bikeway</b>, <b>Bike_Facilties_Existing</b>, and <b>Sidewalk_Missing</b> represent transportation network conditions and active transportation improvements, including bikeways, existing bicycle facilities, and roadway segments lacking sidewalk coverage.</li><li><b>Crosswalk</b>, <b>RecRapidFlashingBeacon</b>, <b>Traffic Signals</b>, <b>Traffic Signals with active definition query</b>, and <b>All_Signal</b> document intersection and signal control assets, pedestrian crossing treatments, and related traffic control features.</li><li><b>Bus Stops</b>, <b>Bus_Stops_Buffer</b>, and related buffer layers identify transit access locations and surrounding service areas.</li><li><b>Park_Buffer</b>, <b>Parks / Open Space</b>, <b>School</b>, and <b>Schools_Buffer</b> provide community destination layers commonly used in safety and accessibility analysis near parks and schools.</li><li><b>Pleasanton City Limit</b> supplies the municipal boundary used to frame local analysis and mapping.</li></ul><b>Geographic Coverage</b><p>The service covers Pleasanton, California, and the surrounding local transportation network within the city planning and safety analysis context.</p><b>Use Cases</b><ul><li>Collision dashboarding and crash trend review</li><li>High injury network and multimodal safety prioritization</li><li>Identification of pedestrian and bicycle improvement locations</li><li>Intersection, crossing, and traffic signal planning</li><li>Transit, park, and school access and exposure analysis</li><li>Street network and active transportation asset mapping</li></ul><b>Data Themes</b><ul><li>Traffic collisions and injury severity</li><li>Multimodal safety screening</li><li>Bicycle and pedestrian facilities</li><li>Traffic control devices</li><li>Transit and community destinations</li><li>Municipal boundary and roadway context</li></ul>"
+      },
+      {
+        "id": "7465a3b79e8b4b07a87bd5558dab6c2f",
+        "title": "HIN",
+        "type": "Feature Service",
+        "owner": "gis@sfmta.com",
+        "url": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/HIN/FeatureServer",
+        "snippet": "",
+        "description": ""
+      },
+      {
+        "id": "d90746df8bfd44cfad9291b4451245d6",
+        "title": "Vision Zero Network",
+        "type": "Feature Service",
+        "owner": "livablestreets",
+        "url": "https://services.sfmta.com/arcgis/rest/services/Multimodal/multimodal/FeatureServer/3",
+        "snippet": null,
+        "description": "| A. METHODOLOGY |The 2017 Vision Zero High Injury Network is derived from 2013-2015 severe and fatal injury data from Zuckerberg San Francisco General (ZSFG), San Francisco Police Department/Crossroads Software Traffic Collision Database (SFPD), and the Office of the Medical Examiner (OME). ZSFG patient records and SFPD victim records were probabilistically linked through the Transportation Injury Surveillance System (TISS \u2013 contact Leilani.Schwarcz@sfdph.orgfor more information) using LinkSolv Software. Injury severity for linked SFPD/ZSFG records was reclassified based on injury outcome as determined by ZSFG medical personnel (net 883 police reported severe injuries) consistent with the Vision Zero Severe Injury Protocol (2017) while unlinked SFPD victim records were not changed (104 police reported severe injuries). Severe injuries captured by ZSFG but not reported to SFPD were also included in this analysis (411 unreported/unlinked severe injury patient records). Fatality data came from OME records that meet San Francisco\u2019s Vision Zero Fatality Protocol (96 fatalities).Only transportation-related injuries resulting in a severe injury or fatality were used in this analysis. Each street centerline segment block was converted into ~0.25 mile overlapping corridorized sections using ArcPy. These sections were intersected with the severe/fatal injury data. Only severe/fatal injuries with the same primary street as the corridorized section were counted for that section. The count of severe/fatal injuries was then normalized by the sections mileage to derive the number of severe/fatal injuries per mile. A threshold of \u22657 severe/fatal injuries per mile was used as the threshold to determine if a corridorized segment qualified for inclusion into the network. Sections of the 2015 Vision Zero High Injury Network that had \u22656 severe/fatal injuries or a fatality in the last 4 year (2013-2016) were included in the updated network as well.2017 VZ High Injury Network Injury Capture by Mode (2013-2015):PedestrianSevere/Fatal Injuries: 77.1% - 404/524 PedestrianAll Injuries: 63.0% - 1675/2659CyclistSevere/Fatal Injuries: 71.1% - 248/349CyclistAll Injuries: 62.8% - 1319/2101VehicleSevere/Fatal Injuries: 74.5% - 450/604:VehicleAll Injuries: 59.5% - 4536/7628All Modes Severe/Fatal Injuries: 74.6% - 1102/1477All Modes All Injuries: 60.8% - 7530/12388| B. UPDATE FREQUENCY |This dataset will be updated in 2019/20 using 2016-2018 injury when available from SFPD, ZSFG, and OME. This update schedule is tentative and pending approval from the SFDPH/SFMTA. Please contact Devan Morris (devan.morris@sfdph.org) for more information.| C. OTHER CRITICAL INFO |The network represents a snapshot in time (2013-2015) where severe and fatal injuries are most concentrated. It may not reflect current conditions or changes to the city\u2019s transportation system. Although prior incidents are often indicative of future incidents the Vision Zero High Injury Network is not a prediction (probability) of future risk. The High Injury Network approach is in contrast to risk-based approaches, which focus on locations determined to be more dangerous with increased risk or danger often calculated by dividing the number of injuries or collisions by vehicle volumes to estimate risk of injury per vehicle. The High Injury Network instead informs agencies of the streets where injuries, particularly severe and fatal, are concentrated in San Francisco based on injury counts; it is not an assessment of whether a street or particular location is dangerous. The 2017 Vision Zero Network is derived from only the worst injury outcomes (severe/fatal injuries) and may not cover locations with high numbers of less severe injury collisions. Hospital and emergency medical service records from which unreported injury and reclassified injury collisions are derived are protected by the Health Insurance Portability and Accountability Act and have strict confidentiality and privacy requirements. As of June 2017 SFPDH is working in conjunction with SFPDH\u2019s Office of Compliance and Privacy Affairs, ZSFG and the SFMTA to determine at what level of aggregation SFDPH can share the data to be compliant with HIPAA. Location specific counts of severe/fatal injuries have been intentionally excluded from this dataset and a full dataset is pending review.A complete methodology is available here: link forthcoming.| D. ATTRIBUTES |OBJECTID: Unique record identifier;geom: PostGIS/ArcGIS geometry identifier;cnn_sgmt_pkey: This attribute is the same as Centerline Network Number Unique ID (CNN) found in other road network feature classes throughout the city;street_name: Street name excluding prefix and suffix;street_type: Street suffix;street_layer: SFDPW street classification;full_street_name: Full street name including suffix;class_code: Class code used for symbolizing;gis_length_miles: Street length representing duel carriage ways as one street segment instead of two;duel_car_way_yn: Street is represented as a duel carriage way;duel_car_way_id: Unique ID assigned for each side of a duel carriage way;corrected_length_miles: Street length representing duel carriage ways as one street segment instead of two;f_node_cnn_intrsctn_fkey: Unique intersection ID at start of street segment;t_node_cnn_intrsctn_fkey: Unique intersection ID at end of street segment;shape_length: Object length created by ArcGIS;geom_Length: Object length created by ArcGIS;prior_network: identifies if street segment was on the 2015 Vision Zero High Injury Network or is new;duel_car_way_id: Unique ID assigned for each side of a duel carriage way;corrected_length_miles: Street length representing duel carriage ways as one street segment instead of two;f_node_cnn_intrsctn_fkey: Unique intersection ID at start of street segment;t_node_cnn_intrsctn_fkey: Unique intersection ID at end of street segment;shape_length: Object length created by ArcGIS;geom_Length: Object length created by ArcGIS;prior_network: identifies if street segment was on the 2015 Vision Zero High Injury Network or is new"
+      },
+      {
+        "id": "c7e72b821f1a4eb9b509c7b34410e4ba",
+        "title": "VisionZeroQuickBuildProjectCorridors",
+        "type": "Feature Service",
+        "owner": "brian.liang@sfmta.com",
+        "url": "https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/VisionZeroQuickBuildProjectCorridors/FeatureServer",
+        "snippet": "This map document displays the Vision Zero Quick-Build project corridors. \n\nCorridors were created using the City Streets featureclass, which contains street segments, each with a uniqie identifier known as the CNN (centerline network number).",
+        "description": "This map document displays the Vision Zero Quick-Build Program project corridors. \n\nCorridors were created using the City Streets featureclass, which contains street segments, each with a uniqie identifier known as the CNN (centerline network number)."
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Los Angeles",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "CA",
+    "place": "SCAG California HIN Guidance",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "CO",
+    "place": "Denver",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "MetroPlan Orlando",
+    "missing": []
+  },
+  {
+    "state": "FL",
+    "place": "Tampa",
+    "missing": [
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Miami-Dade County",
+    "missing": [
+      "official",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Jacksonville",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Pinellas County / Forward Pinellas",
+    "missing": [
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Sarasota-Manatee MPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Palm Beach County / Palm Beach TPA",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Volusia-Flagler / River to Sea TPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "FL",
+    "place": "Broward County",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "83a1faedba584a35999c7cd269c38bae",
+        "title": "Find_Locations_in_Find_Locations_in_Broward_County_Public_Schools_Broward_County_Public_Schools",
+        "type": "Feature Service",
+        "owner": "brownm_BMPO",
+        "url": "https://services1.arcgis.com/vEO7zMZKFkKFr1Do/arcgis/rest/services/Find_Locations_in_Find_Locations_in_Broward_County_Public_Schools_Broward_County_Public_Schools/FeatureServer",
+        "snippet": "Feature layer generated from Find Existing Locations",
+        "description": "Feature layer generated from running the Find Existing Locations solutions for  Find_Locations_in_Broward_County_Public_Schools_Broward_County_Public_Schools.<div><i><u>Expression</u>  Find_Locations_in_Broward_County_Public_Schools_Broward_County_Public_Schools intersects Buffer_of_Non_motorized_High_Injury_Network </i></div>"
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Brevard County / Space Coast TPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "IL",
+    "place": "Illinois VRU HIN",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "KY",
+    "place": "Louisville HIN",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "KY",
+    "place": "Louisville Metro",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "LA",
+    "place": "New Orleans",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MA",
+    "place": "Boston Region MPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "3a9ac2c9b6bd4af18150a793e46d0c61",
+        "title": "VZDashboard_Intersection_PriorityNetwork_Regional",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Intersection_PriorityNetwork_Regional/FeatureServer",
+        "snippet": "This layer shows priority intersections at the regional level from Boston Region MPO's Vision Zero Priority Network. ",
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This layer shows priority intersections at the regional level </span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:inherit; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>from Boston Region MPO's Vision Zero Priority Network</span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>. It is included in the \u2018High-Injury Network\u2019 tab of the \u2018Understand Crash Patterns\u2019 page in the </span></span><a target='_blank' href='https://experience.arcgis.com/experience/19a74f37055b4fb9aad8269153ba82b0' rel='nofollow ugc noopener noreferrer'>VZDashboard_Experience Builder</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> Dashboard. It is used to visualize high-injury corridors that have the greatest potentil for safety improvements across the region.&nbsp;</span></span></p><p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>The analysis is documented in the </span></span><a target='_blank' href='https://www.ctps.org/data/html/plans/Vision-Zero/Vision_Zero_Appendices_Files/VisionZeroAppCHigh-InjuryNetworkMethodology.pdf' rel='nofollow ugc noopener noreferrer'>Boston Region Vision Zero Action Plan - High-Injury Network Methodology</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> report.</span></span></p>"
+      },
+      {
+        "id": "08bbc1e252354c978a8bf349b4c750dc",
+        "title": "VZDashboard_Intersection_PriorityNetwork_Municipal",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Intersection_PriorityNetwork_Municipal/FeatureServer",
+        "snippet": "This layer shows priority intersections at the municipal level from Boston Region MPO's Vision Zero Priority Network. ",
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This layer shows priority intersections at the municipal level </span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:inherit; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>from Boston Region MPO's Vision Zero Priority Network</span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>. It is included in the \u2018High-Injury Network\u2019 tab of the \u2018Understand Crash Patterns\u2019 page in the </span></span><a target='_blank' href='https://experience.arcgis.com/experience/19a74f37055b4fb9aad8269153ba82b0' rel='nofollow ugc noopener noreferrer'>VZDashboard_Experience Builder</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> Dashboard. It is used to visualize high-injury corridors that have the greatest potentil for safety improvements within each municipality.&nbsp;</span></span></p><p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>The analysis is documented in the </span></span><a target='_blank' href='https://www.ctps.org/data/html/plans/Vision-Zero/Vision_Zero_Appendices_Files/VisionZeroAppCHigh-InjuryNetworkMethodology.pdf' rel='nofollow ugc noopener noreferrer'>Boston Region Vision Zero Action Plan - High-Injury Network Methodology</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> report.</span></span></p>"
+      },
+      {
+        "id": "c97fa236be9b491ab1ba591783c6c8cd",
+        "title": "VZDashboard_Segment_PriorityNetwork_Regional",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Segment_PriorityNetwork_Regional/FeatureServer",
+        "snippet": "This layer shows priority segments at the regional level from Boston Region MPO's Vision Zero Priority Network. ",
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This layer shows priority segments at the regional level </span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:inherit; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>from Boston Region MPO's Vision Zero Priority Network</span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>. It is included in the \u2018High-Injury Network\u2019 tab of the \u2018Understand Crash Patterns\u2019 page in the </span></span><a target='_blank' href='https://experience.arcgis.com/experience/19a74f37055b4fb9aad8269153ba82b0' rel='nofollow ugc noopener noreferrer'>VZDashboard_Experience Builder</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> Dashboard. It is used to visualize high-injury corridors that have the greatest potentil for safety improvements across the region.&nbsp;</span></span></p><p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>The analysis is documented in the </span></span><a target='_blank' href='https://www.ctps.org/data/html/plans/Vision-Zero/Vision_Zero_Appendices_Files/VisionZeroAppCHigh-InjuryNetworkMethodology.pdf' rel='nofollow ugc noopener noreferrer'>Boston Region Vision Zero Action Plan - High-Injury Network Methodology</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> report.</span></span></p>"
+      },
+      {
+        "id": "e17019ae0c854026a7203060d95a3f1b",
+        "title": "VZDashboard_Segment_PriorityNetwork_Municipal",
+        "type": "Feature Service",
+        "owner": "Boston_Region_MPO",
+        "url": "https://services1.arcgis.com/jIRgb54Jq9V3BUeD/arcgis/rest/services/VZDashboard_Segment_PriorityNetwork_Municipal/FeatureServer",
+        "snippet": "This layer shows priority segments at the municipal level from Boston Region MPO's Vision Zero Priority Network. ",
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>This layer shows priority segments at the municipal level </span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:inherit; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>from Boston Region MPO's Vision Zero Priority Network</span></span><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>. It is included in the \u2018High-Injury Network\u2019 tab of the \u2018Understand Crash Patterns\u2019 page in the </span></span><a target='_blank' href='https://experience.arcgis.com/experience/19a74f37055b4fb9aad8269153ba82b0' rel='nofollow ugc noopener noreferrer'>VZDashboard_Experience Builder</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> Dashboard. It is used to visualize high-injury corridors that have the greatest potentil for safety improvements within each municipality.&nbsp;</span></span></p><p><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>The analysis is documented in the </span></span><a target='_blank' href='https://www.ctps.org/data/html/plans/Vision-Zero/Vision_Zero_Appendices_Files/VisionZeroAppCHigh-InjuryNetworkMethodology.pdf' rel='nofollow ugc noopener noreferrer'>Boston Region Vision Zero Action Plan - High-Injury Network Methodology</a><span style='background-color:rgb(255,255,255); color:rgb(0,0,0); font-family:&quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'><span style='border:0px solid currentcolor; box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; line-height:1.5; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'> report.</span></span></p>"
+      }
+    ]
+  },
+  {
+    "state": "MI",
+    "place": "SEMCOG",
+    "missing": [
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "MN",
+    "place": "MnDOT VRU HIN",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "NJ",
+    "place": "DVRPC NJ Regional HIN",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "NJ",
+    "place": "Hudson County HIN Appendix",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "NY",
+    "place": "New York City",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "NC",
+    "place": "Charlotte",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "OK",
+    "place": "Oklahoma City",
+    "missing": [
+      "official"
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Portland",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [
+      {
+        "id": "c48af44d00694e43a93d3b83c78c100b",
+        "title": "Rural & Island Critical Safety Location Dashboard",
+        "type": "Dashboard",
+        "owner": "LucySinclair1",
+        "url": "",
+        "snippet": "A dashboard of the Critical Safety Locations outlined in the Vision Zero Plan for rural and island communities in the Greater Portland region, that includes explanation of the High Injury Network, High Risk Network, equity, and community concern layers that informed these locations.",
+        "description": "A dashboard of the Critical Safety Locations outlined in the Vision Zero Action Plan for Rural and Island Communities in the Greater Portland Region, that includes explanation of the High Injury Network, High Risk Network, equity, and community concern layers that informed these locations. Last updated by Lucy Sinclair 8/6/24."
+      },
+      {
+        "id": "6342a391a05747a79041d396fa9c81ef",
+        "title": "Urban & Suburban Critical Safety Location Dashboard",
+        "type": "Dashboard",
+        "owner": "LucySinclair1",
+        "url": "",
+        "snippet": "A dashboard of the Critical Safety Locations outlined in the Vision Zero Plan for urban and suburban communities in the Greater Portland region, that includes explanation of the High Injury Network, High Risk Network, equity, and community concern layers that informed these locations.",
+        "description": "\u00a0A dashboard of the Critical Safety Locations outlined in the PACTS Vision Zero Action Plan, that includes explanation of the High Injury Network, High Risk Network, equity, and community concern layers that informed these locations. Last updated by Lucy Sinclair 5/24/23."
+      }
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "OR",
+    "place": "Tigard",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "PA",
+    "place": "Philadelphia",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "PA",
+    "place": "Pittsburgh",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "TN",
+    "place": "Nashville",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": [
+      {
+        "id": "c095dec5ec304dd1b3492933ba9976ad",
+        "title": "Vision Zero High Injury Network",
+        "type": "Feature Service",
+        "owner": "NashvilleOpenData",
+        "url": "https://services2.arcgis.com/HdTo6HJqh92wn4D8/arcgis/rest/services/Vision_Zero_High_Injury_Network_view/FeatureServer",
+        "snippet": "Vision Zero High Injury Network",
+        "description": "<span style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>This layer is the high injury network for all modes in Nashville. Please refer to the High Injury Network technical memo for methodology.\u00a0</span><div style='font-family:&quot;Avenir Next W01&quot;, &quot;Avenir Next W00&quot;, &quot;Avenir Next&quot;, Avenir, &quot;Helvetica Neue&quot;, sans-serif; font-size:16px;'>Data is from 2021<br /></div>"
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Austin",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "4502c655c37a4d7195a452056f71b261",
+        "title": "ASMP_High_Injury_Network_adopted",
+        "type": "Feature Service",
+        "owner": "ATD_Publisher",
+        "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/ASMP_High_Injury_Network/FeatureServer",
+        "snippet": "This is the Combined High-Injury Network layer in the adopted Austin Strategic Mobility Plan and includes the individual mode specific networks",
+        "description": "A detailed crash analysis of crashes from 2013 to 2017 was used to identify the Combined High-Injury Network, which includes just 8% of the city\u2019s street network but contains nearly 70% of all serious injury or fatal crashes for all modes. The High-Injury Network will be used by the City as a planning tool to identify locations where engineering, education or enforcement interventions should be prioritized to have the most impact in improving traffic safety. Please note that just because certain streets are not on the High-Injury Network does not mean they are ineligible for safety projects and programs; the High-Injury Network is simply one prioritization tool that the City will use."
+      },
+      {
+        "id": "7a230493d72e41f994bedb742f0716be",
+        "title": "High Injury Networks",
+        "type": "Feature Service",
+        "owner": "ATD_Publisher",
+        "url": "https://services.arcgis.com/0L95CJ0VTaxqcmED/arcgis/rest/services/HIN_final_allmodes/FeatureServer",
+        "snippet": "Includes the following layers:\n- Austin's Combined High Injury Network (all modes)\n- Bicycle High Injury Network\n- Pedestrian High Injury Network\n- Motorcycle High Injury Network\n- Motor Vehicle Network",
+        "description": "<span><p style='line-height:1.2;margin-top:0pt;margin-bottom:0pt;'><font size='3'><span style='font-family: Arial; color: rgb(0, 0, 0); background-color: transparent; font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;'>The High Injury Network (HIN) identifies streets in Austin with a relatively high number of serious injury and fatal crashes. The HIN will be used by the City as a data-informed planning tool to identify locations where engineering, education, or enforcement interventions should be prioritized to have the most impact in improving safety at high crash locations. </span><span style='background-color: transparent; color: rgb(0, 0, 0); font-family: Arial; white-space: pre-wrap;'>The HIN framework will be used in combination with analyses of systemic factors that focus on the risk characteristics of streets, irrespective of crash history, in the prioritization and implementation of safety countermeasures across the city. The HIN will be periodically updated to reflect the latest crash trends.</span></font></p><p style='line-height:1.2;margin-top:0pt;margin-bottom:0pt;'><span style='font-family: Arial; color: rgb(0, 0, 0); background-color: transparent; font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;'><font size='3'> </font></span></p><p style='line-height:1.2;margin-top:0pt;margin-bottom:0pt;'><span style='font-family: Arial; color: rgb(0, 0, 0); background-color: transparent; font-weight: 700; font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;'><font size='3'>Methodology</font></span></p><p style='line-height:1.2;margin-top:0pt;margin-bottom:0pt;'><font size='3'><span style='font-family: Arial; color: rgb(0, 0, 0); background-color: transparent; font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;'>ATD\u2019s Vision Zero team developed separate modal High Injury Networks for motorcycles, bicycles and pedestrians looking at moderate, severe, and fatal injury crashes. A separate motor vehicle HIN was developed by looking exclusively at severe and fatal injuries.</span><span style='font-family: Arial; color: rgb(0, 0, 0); background-color: transparent; font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline; white-space: pre-wrap;'> These separate modal networks were then combined into a single, multimodal High Injury Network. </span><span style='background-color: transparent; color: rgb(0, 0, 0); font-family: Arial; white-space: pre-wrap;'>Austin\u2019s Combined HIN includes just 8% of the city\u2019s street network but contains nearly 70% of all serious injury or fatal crashes for all modes (2013-2017). </span></font></p><p style='line-height:1.2;margin-top:0pt;margin-bottom:0pt;'><span style='white-space: pre-wrap; color: rgb(0, 0, 0); font-family: Arial; background-color: transparent;'><font size='3'><br /></font></span></p><p style='line-height:1.2;margin-top:0pt;margin-bottom:0pt;'><span style='white-space: pre-wrap; color: rgb(0, 0, 0); font-family: Arial; background-color: transparent;'><font size='3'>Note that crashes occurring on access-controlled highways, such as those occurring on Interstate 35, are not included in the HIN. Including these crashes in the HIN would dramatically skew results given their frequency, which is mainly a function of increased exposure due to the high vehicle miles travelled on highways. Crashes occurring on access-controlled highways require specific countermeasures that are not always applicable to crashes occurring on city streets.</font></span></p><div><span style='background-color: transparent; font-variant-numeric: normal; font-variant-east-asian: normal; vertical-align: baseline;'><font color='#000000' face='Arial'><span style='font-size: 13.3333px; white-space: pre-wrap;'><br /></span></font></span></div></span>"
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Houston",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "UT",
+    "place": "Mountainland Association of Governments",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "VA",
+    "place": "Arlington",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": [
+      {
+        "id": "f9b2f8512eea4b25a590d6fe903ef488",
+        "title": "Quick Builds",
+        "type": "Dashboard",
+        "owner": "mholden@arlingtonva.us_ArlGIS",
+        "url": "",
+        "snippet": "Locations of planned and built Quick Build Safety Projects in Arlington County",
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(29,29,29); font-family:Roboto, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Arlington County\u2019s&nbsp;</span></span><a style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(0, 102, 204); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration:none; text-indent:0px; text-transform:none; word-spacing:0px;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero' rel='nofollow ugc noopener noreferrer'>Vision Zero transportation safety program</a><span style='background-color:rgb(255,255,255); color:rgb(29,29,29); font-family:Roboto, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>&nbsp;aims to eliminate traffic fatalities and serious injuries. \"Quick-build\" small-scale safety improvement projects are a part of the Vision Zero program effort. </span></span><strong>Quick-build safety projects may be constructed using either: \"tactical\" materials (flex posts, bollards, pavement markings) or permanent materials (concrete, asphalt, beacons, etc.).&nbsp;</strong><span style='background-color:rgb(255,255,255); color:inherit; font-family:inherit; font-size:1em;'><span style='box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Quick-build safety projects are funded by a mix of state and local sources through the Arlington County Capital Improvement Plan (typically via the Vision Zero Street Safety Improvements fund).&nbsp;</span></span></p><h2 style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:2em; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:normal; letter-spacing:normal; margin:40px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'><span style='border-left:10px solid rgb(180, 86, 0); box-sizing:border-box; display:inline-block; padding-left:15px;'>Identifying Projects</span></h2><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Arlington identifies quick-build safety projects through:&nbsp;</p><ul><li><i><strong>Crash Analysis:&nbsp;</strong></i>Staff review safety data through <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Maps-and-Safety-Data#section-7' rel='nofollow ugc noopener noreferrer'>annual crash analysis</a>, <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Maps-and-Safety-Data#section-6' rel='nofollow ugc noopener noreferrer'>critical crash</a> reviews, <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Maps-and-Safety-Data#section-5' rel='nofollow ugc noopener noreferrer'>crash action spot</a> reviews, <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Systemic-Safety-Improvements' rel='nofollow ugc noopener noreferrer'>systemic safety</a> reviews, and other ad-hoc analysis efforts.</li><li><i><strong>High-Injury Network Safety Audits:</strong></i> Staff perform <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/High-Injury-Network-Corridor-Safety-Audits' rel='nofollow ugc noopener noreferrer'>walking/biking safety audits</a> of corridors that have been identified for having a higher concentration of injury crashes.</li><li><i><strong>Community-Reported Crash Analysis:</strong></i>&nbsp;Projects may be prompted following investigations of safety reports from transportation staff, Arlington Public Schools, Arlington Police, civic/advocacy groups, or community members.</li></ul><h2 style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:2em; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:normal; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'><span style='border-left:10px solid rgb(180, 86, 0); box-sizing:border-box; display:inline-block; padding-left:15px;'>Prioritizing Projects&nbsp;</span></h2><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Quick-build projects built with tactical materials (flex posts, bollards, pavement markings) do not require prioritization because of their low cost. Quick-build construction projects, which involve higher cost materials and installations, undergo the following prioritization process.</p><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Once a quick-build construction project candidate is identified, staff assess and rank it's feasibility alongside other candidate projects based on several prioritization criteria (including crash history or risk, proximity to a school, location within an equity emphasis area, and the complexity of the construction). Next, staff order land survey to confirm whether the project is feasible within the quick-build timeframe and budget (typically under $250,000 and within 1-3 years from conception). Last, prioritized/selected projects are communicated to the community via the website and civic messaging channels and then enter the construction pipeline. (Note, projects involving&nbsp;<a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Tools-and-Guidelines/Multimodal-Safety-Engineering-Toolbox-Web-Format/Rectangular-Rapid-Flashing-Beacons-RRFBs' rel='nofollow ugc noopener noreferrer'>Rectangular Rapid Flashing Beacons (RRFBs)</a> may be identified/prioritized using the&nbsp;RRFB-specific prioritization process.)&nbsp;</p><p><a target='_blank' href='https://arlgis.maps.arcgis.com/home/item.html?id=9ef0a0021815471d8b154308eacce877' rel='nofollow ugc noopener noreferrer'>Base Map: Quick Builds - Overview</a></p>"
+      },
+      {
+        "id": "90b127319b27422ca93c419fd989fb45",
+        "title": "CoA SS4A Safety Action Plan - Crash Dashboard",
+        "type": "Dashboard",
+        "owner": "joyce.palmer@arlingtontx.gov_arlingtontx",
+        "url": "",
+        "snippet": "This application was developed as part of the Arlington SS4A Safety Action Plan. It references the crash data and high injury network linework developed during the project. It contains a variety of interactive filters for viewing the project GIS data. ",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Richmond",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "WA",
+    "place": "Seattle",
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "DC",
+    "place": "District of Columbia",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "AZ",
+    "place": "NACOG / Northern Arizona",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "AZ",
+    "place": "MetroPlan Flagstaff",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "AR",
+    "place": "Northwest Arkansas Regional Planning Commission",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "GA",
+    "place": "Atlanta Regional Commission",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "IL",
+    "place": "Illinois DOT VRU HIN",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "IL",
+    "place": "Tri-County Regional Planning Commission",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "IN",
+    "place": "Indianapolis",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": [
+      {
+        "id": "deb8b046887047f193e202a6eb308494",
+        "title": "Indianapolis High Injury Network 2026",
+        "type": "Feature Service",
+        "owner": "Jennifer.Dunn",
+        "url": "https://services5.arcgis.com/qVN2o0aio8BMbwcJ/arcgis/rest/services/HIN_Update_2026/FeatureServer",
+        "snippet": "Updated High Injury Network data for Indianapolis, supporting the 2026 Safety Action Plan by identifying roadway segments with elevated injury and fatality risks for vehicles, pedestrians, and cyclists.",
+        "description": "<p><strong>Overview</strong></p><p>This feature service provides updated data for the High Injury Network (HIN) in Indianapolis, related to the 2026 Safety Action Plan. The HIN represents key roadway segments with elevated injury and fatality rates involving vehicles, pedestrians, and cyclists.</p><p><strong>Feature Layers</strong></p><ul><li><strong>HIN_Update_2026:</strong> This layer depicts road segments prioritized based on the severity and frequency of traffic-related injuries and fatalities. It includes attributes describing roadway segment identifiers, length in miles, and various safety scores calculated per segment. The data also breaks down counts of injuries and fatalities by road users including pedestrians, cyclists, and vehicle occupants to support targeted safety interventions.</li></ul><p><strong>Geographic Coverage</strong></p><p>The dataset covers the Indianapolis metropolitan area, reflecting analysis conducted by the Indianapolis Metropolitan Planning Organization (IMPO) within their jurisdiction.</p><p><strong>Data Use and Applications</strong></p><ul><li>Supports transportation safety planning and priority setting for infrastructure improvements.</li><li>Allows identification of high-risk roadway corridors for pedestrians, cyclists, and motor vehicle users.</li><li>Informs policy and funding decisions aiming to reduce traffic injuries and fatalities in Indianapolis.</li></ul><p><strong>Legal and Accessibility Notes</strong></p><p>The data is provided by the Indianapolis Metropolitan Planning Organization and includes a comprehensive license statement ensuring non-discrimination in accessibility in compliance with Title VI of the Civil Rights Act. The data is intended for planning and analytical purposes and reflects collaborations with state and federal transportation agencies.</p><p>For further questions please contact <a href='mailto:data@indympo.gov' rel='nofollow ugc'>data@indympo.gov</a></p><p>&nbsp;</p>"
+      }
+    ]
+  },
+  {
+    "state": "KS",
+    "place": "Kansas DOT VRU HIN",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "MN",
+    "place": "Minnesota DOT VRU HIN",
+    "missing": [
+      "report"
+    ]
+  },
+  {
+    "state": "NH",
+    "place": "New Hampshire DOT VRU",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "NM",
+    "place": "New Mexico DOT VRU HIN",
+    "missing": [
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "OH",
+    "place": "MORPC / Central Ohio",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "OH",
+    "place": "Columbus",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": [
+      {
+        "id": "8bfffc7992974b1997a3fa12e554883d",
+        "title": "Intersect_of_High_Injury_Network_and_ColumbusCommunities",
+        "type": "Feature Service",
+        "owner": "Transportation.Lab_GISAG",
+        "url": "https://services1.arcgis.com/wb4Og4gH5mvzQAIV/arcgis/rest/services/Intersect_of_High_Injury_Network_and_ColumbusCommunities/FeatureServer",
+        "snippet": "Feature layer generated from Overlay layers",
+        "description": "Feature layer generated from running the Overlay layers solution."
+      }
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Miami Valley Regional Planning Commission",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "TX",
+    "place": "Dallas",
+    "missing": [
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "TX",
+    "place": "Harris County",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": [
+      {
+        "id": "15157efc624f41f8b2b9a8444c6a15d2",
+        "title": "Thoroughfare Constraints in Harris County V2_WFL1",
+        "type": "Feature Service",
+        "owner": "bvan_dccm",
+        "url": "https://services.arcgis.com/QiFO0pStAs0GCOKW/arcgis/rest/services/Thoroughfare_Constraints_in_Harris_County_V2_WFL1/FeatureServer",
+        "snippet": "Harris County Major Thoroughfare Preliminary Analysis that considers environmental factors, annual average daily traffic, and demographic considerations.",
+        "description": ""
+      },
+      {
+        "id": "6af1020b64e54038af352f42e577895b",
+        "title": "HAR 113 Update_WFL1",
+        "type": "Feature Service",
+        "owner": "Bryan_Schmitz",
+        "url": "https://services7.arcgis.com/YiBXcOvdRAUMEyBT/arcgis/rest/services/HAR_113_Update_WFL1/FeatureServer",
+        "snippet": "HAR 113 Update",
+        "description": ""
+      },
+      {
+        "id": "90925105e8a84625a90bf0403e0c3ef4",
+        "title": "Near Northwest Management District",
+        "type": "Feature Service",
+        "owner": "bryanschmitz",
+        "url": "https://services7.arcgis.com/YiBXcOvdRAUMEyBT/arcgis/rest/services/Near_Northwest_Management_District/FeatureServer",
+        "snippet": "Proprietary Base Layers for NWMD Intersection study Web Map. ",
+        "description": null
+      }
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Puget Sound Regional Council",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "VA",
+    "place": "Arlington County",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": [
+      {
+        "id": "f9b2f8512eea4b25a590d6fe903ef488",
+        "title": "Quick Builds",
+        "type": "Dashboard",
+        "owner": "mholden@arlingtonva.us_ArlGIS",
+        "url": "",
+        "snippet": "Locations of planned and built Quick Build Safety Projects in Arlington County",
+        "description": "<p><span style='background-color:rgb(255,255,255); color:rgb(29,29,29); font-family:Roboto, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Arlington County\u2019s&nbsp;</span></span><a style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(0, 102, 204); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration:none; text-indent:0px; text-transform:none; word-spacing:0px;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero' rel='nofollow ugc noopener noreferrer'>Vision Zero transportation safety program</a><span style='background-color:rgb(255,255,255); color:rgb(29,29,29); font-family:Roboto, sans-serif; font-size:16px;'><span style='display:inline !important; float:none; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>&nbsp;aims to eliminate traffic fatalities and serious injuries. \"Quick-build\" small-scale safety improvement projects are a part of the Vision Zero program effort. </span></span><strong>Quick-build safety projects may be constructed using either: \"tactical\" materials (flex posts, bollards, pavement markings) or permanent materials (concrete, asphalt, beacons, etc.).&nbsp;</strong><span style='background-color:rgb(255,255,255); color:inherit; font-family:inherit; font-size:1em;'><span style='box-sizing:border-box; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Quick-build safety projects are funded by a mix of state and local sources through the Arlington County Capital Improvement Plan (typically via the Vision Zero Street Safety Improvements fund).&nbsp;</span></span></p><h2 style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:2em; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:normal; letter-spacing:normal; margin:40px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'><span style='border-left:10px solid rgb(180, 86, 0); box-sizing:border-box; display:inline-block; padding-left:15px;'>Identifying Projects</span></h2><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Arlington identifies quick-build safety projects through:&nbsp;</p><ul><li><i><strong>Crash Analysis:&nbsp;</strong></i>Staff review safety data through <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Maps-and-Safety-Data#section-7' rel='nofollow ugc noopener noreferrer'>annual crash analysis</a>, <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Maps-and-Safety-Data#section-6' rel='nofollow ugc noopener noreferrer'>critical crash</a> reviews, <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Maps-and-Safety-Data#section-5' rel='nofollow ugc noopener noreferrer'>crash action spot</a> reviews, <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Systemic-Safety-Improvements' rel='nofollow ugc noopener noreferrer'>systemic safety</a> reviews, and other ad-hoc analysis efforts.</li><li><i><strong>High-Injury Network Safety Audits:</strong></i> Staff perform <a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/High-Injury-Network-Corridor-Safety-Audits' rel='nofollow ugc noopener noreferrer'>walking/biking safety audits</a> of corridors that have been identified for having a higher concentration of injury crashes.</li><li><i><strong>Community-Reported Crash Analysis:</strong></i>&nbsp;Projects may be prompted following investigations of safety reports from transportation staff, Arlington Public Schools, Arlington Police, civic/advocacy groups, or community members.</li></ul><h2 style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:2em; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:normal; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'><span style='border-left:10px solid rgb(180, 86, 0); box-sizing:border-box; display:inline-block; padding-left:15px;'>Prioritizing Projects&nbsp;</span></h2><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Quick-build projects built with tactical materials (flex posts, bollards, pavement markings) do not require prioritization because of their low cost. Quick-build construction projects, which involve higher cost materials and installations, undergo the following prioritization process.</p><p style='background-color:rgb(255, 255, 255); box-sizing:border-box; color:rgb(29, 29, 29); font-family:Roboto, sans-serif; font-size:16px; font-style:normal; font-variant-caps:normal; font-variant-ligatures:normal; font-weight:400; letter-spacing:normal; margin:0px 0px 20px; text-align:start; text-decoration-color:initial; text-decoration-style:initial; text-indent:0px; text-transform:none; word-spacing:0px;'>Once a quick-build construction project candidate is identified, staff assess and rank it's feasibility alongside other candidate projects based on several prioritization criteria (including crash history or risk, proximity to a school, location within an equity emphasis area, and the complexity of the construction). Next, staff order land survey to confirm whether the project is feasible within the quick-build timeframe and budget (typically under $250,000 and within 1-3 years from conception). Last, prioritized/selected projects are communicated to the community via the website and civic messaging channels and then enter the construction pipeline. (Note, projects involving&nbsp;<a style='box-sizing:border-box; color:rgb(0, 102, 204); text-decoration:none;' target='_blank' href='https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/Tools-and-Guidelines/Multimodal-Safety-Engineering-Toolbox-Web-Format/Rectangular-Rapid-Flashing-Beacons-RRFBs' rel='nofollow ugc noopener noreferrer'>Rectangular Rapid Flashing Beacons (RRFBs)</a> may be identified/prioritized using the&nbsp;RRFB-specific prioritization process.)&nbsp;</p><p><a target='_blank' href='https://arlgis.maps.arcgis.com/home/item.html?id=9ef0a0021815471d8b154308eacce877' rel='nofollow ugc noopener noreferrer'>Base Map: Quick Builds - Overview</a></p>"
+      }
+    ]
+  },
+  {
+    "state": "CT",
+    "place": "Naugatuck Valley COG",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "IA",
+    "place": "Des Moines",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MO",
+    "place": "Kansas City",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "NV",
+    "place": "Las Vegas",
+    "missing": [
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": [
+      {
+        "id": "98007405246c465dafeb39af45f935e7",
+        "title": "High Injury Networks 20250909",
+        "type": "Feature Service",
+        "owner": "Rachel.Dunne",
+        "url": "https://services2.arcgis.com/sFujhckYoxsqnpfe/arcgis/rest/services/High_Injury_Networks_20250909/FeatureServer",
+        "snippet": "High Injury Networks (HIN) in RTC service area 09/09/2025",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Zero Fatalities Nevada",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "WI",
+    "place": "Madison",
+    "missing": [
+      "report",
+      "dashboard"
+    ],
+    "dashboard_candidates": []
+  },
+  {
+    "state": "CA",
+    "place": "Sonoma County",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "CA",
+    "place": "Cupertino",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "NC",
+    "place": "Greensboro",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "71470da7afae457f8d57efcf4dbf3306",
+        "title": "Greensboro, NC Data Analysis",
+        "type": "Web Map",
+        "owner": "kellydunn_apd",
+        "url": "",
+        "snippet": "Data analysis for the Greensboro, NC MPO SS4A Action Plan. ",
+        "description": "<p>This web map compiles all analysis deliverables for Task 2 of the Greensboro, NC MPO SS4A Action Plan.&nbsp;</p><p>It contains the following layer groups:</p><p><strong>Prioritization</strong>: This analysis shows the results of the modal prioritization analysis, including priority projects broken out by local or NCDOT ownership.</p><p><strong>Economic Benefit per Mile of Countermeasures</strong>: This analysis shows the results of the countermeasure feasibility analysis, estimating the economic benefit of crashes avoided as a result of recommended countermeasures.&nbsp;</p><p><strong>Pedestrian and Bicycle Facility Network:</strong> Pedestrian and bicycle facilities, as provided by GUAMPO and derived from Ecopia.&nbsp;</p><p><strong>Street Classifications for Modal Priorities: </strong>This analysis includes the street typologies (regional connector, regional corridor, local connector, local corridor) and place typologies used as the basis for determining the modal priorities.&nbsp;</p><p><strong>Modal Priorities: </strong>This group includes each mode (automobile, freight, transit, biking, and walking) and the mode's priority ranking for the network links.</p><p><strong>Connected Vehicle Speed Data</strong>: This analysis incorporates observed speeds from connected vehicles provided by Streetlight Data (2022-2023), and was produced in Task 2.3.&nbsp;</p><p><strong>Crashes: </strong>Crash points from crashes occurring from 2017 - 2023.&nbsp;</p><p><strong>HIN and Top Corridors: </strong>The High Injury Network identifies the corridors responsible for the majority of injury-causing crashes and is based on crash data. It was produced in Task 2.6.&nbsp;</p><p><strong>NC Safety Projects:</strong> Section and intersection projects, provided by NCDOT</p><p><strong>HSIP Locations: </strong>HSIP project locations, provided by NCDOT</p><p><strong>Social Vulnerability Analysis:</strong> Identifies socially vulnerable communities, as analyzed in task 2.2.&nbsp;</p><p><strong>Risk Factor Analysis:</strong> This analysis scores each segment of the road network according to risk for pedestrians, bicycles, and vehicles, and was produced in Task 2.5.&nbsp;</p><p><strong>Cross-Sectional Database:</strong> This analysis includes one feature for every lane or bike/pedestrian feature on each roadway segment, allowing for an analysis of cross sections. It was produced in Task 2.4.&nbsp;</p><p><strong>Crosswalk spacing</strong>: This analysis identifies the spacing between crosswalks throughout the network.&nbsp;</p><p><strong>Basemap features:</strong> roads, interstates, and municipal boundaries</p>"
+      },
+      {
+        "id": "e633c14c87694d93a60929d815e35af3",
+        "title": "Greensboro, NC Data Analysis",
+        "type": "Web Mapping Application",
+        "owner": "kellydunn_apd",
+        "url": "https://apd.maps.arcgis.com/apps/instant/sidebar/index.html?appid=e633c14c87694d93a60929d815e35af3",
+        "snippet": "Data analysis for the Greensboro SS4A Action Plan. ",
+        "description": "<p>This web map compiles all analysis deliverables for Task 2 of the Greensboro, NC MPO SS4A Action Plan.&nbsp;</p><p>It contains the following layer groups:<br /><strong>Connected Vehicle Speed Data</strong>: This analysis incorporates observed speeds from connected vehicles provided by Streetlight Data (2022-2023), and was produced in Task 2.3.&nbsp;</p><p><strong>Crashes: </strong>Crash points from crashes occurring from 2017 - 2023.&nbsp;</p><p><strong>HIN and Top Corridors: </strong>The High Injury Network identifies the corridors responsible for the majority of injury-causing crashes and is based on crash data. It was produced in Task 2.6.&nbsp;</p><p><strong>Existing &amp; Future Projects</strong>: Includes NC Safety Projects: (Section and intersection projects, provided by NCDOT), HSIP Locations (HSIP project locations, provided by NCDOT) and STIP project locations (NCDOT)</p><p><strong>Social Vulnerability Analysis:</strong> Identifies socially vulnerable communities, as analyzed in task 2.2.&nbsp;</p><p><strong>Risk Factor Analysis:</strong> This analysis scores each segment of the road network according to risk for pedestrians, bicycles, and vehicles, and was produced in Task 2.5.&nbsp;</p><p><strong>Cross-Sectional Database:</strong> This analysis includes one feature for every lane or bike/pedestrian feature on each roadway segment, allowing for an analysis of cross sections. It was produced in Task 2.4.&nbsp;</p><p><strong>Crosswalk spacing</strong>: This analysis identifies the spacing between crosswalks throughout the network.&nbsp;</p><p><strong>Basemap features:</strong> roads, interstates, and municipal boundaries</p>"
+      },
+      {
+        "id": "8b634638303f42b1b2d4ded829c1fbd4",
+        "title": "Hosted View Layer Combined_HIN_95_pct_souce - For Editing",
+        "type": "Feature Service",
+        "owner": "kimvoros",
+        "url": "https://services2.arcgis.com/8uN5i97bMkq2Mzrt/arcgis/rest/services/VIEW_LAYER_Combined_HIN_95_pct_source_view/FeatureServer",
+        "snippet": "This high injury network (HIN) combines the urban and rural HINs for the Greensboro MPO area. Both the urban and rural HINs account for 95% of all KSI collisions.",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "state": "ID",
+    "place": "COMPASS / Treasure Valley",
+    "missing": [
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "DE",
+    "place": "Dover/Kent County MPO",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "DE",
+    "place": "New Castle County / WILMAPCO",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "AK",
+    "place": "Anchorage",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "HI",
+    "place": "O\u2018ahu / Honolulu",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "HI",
+    "place": "O\u2018ahu MPO",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "ME",
+    "place": "Greater Portland / PACTS",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "ME",
+    "place": "KACTS / Southern Maine",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MS",
+    "place": "Mississippi Gulf Coast MPO",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MS",
+    "place": "Central Mississippi PDD",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MS",
+    "place": "CHCRPA",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MT",
+    "place": "Billings",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "fe4a43f30a3b4e65b53b3e917bbf092a",
+        "title": "Community_Streets_WFL1",
+        "type": "Feature Service",
+        "owner": "138832_geospatialDenver",
+        "url": "https://services1.arcgis.com/zdB7qR0BtYrg0Xpl/arcgis/rest/services/Community_Streets_WFL1/FeatureServer",
+        "snippet": "This map shows public art installations in the right-of-way installed through Denver Department of Transportation & Infrastructure (DOTI)'s Community Streets Program in 2025. \n\n\nThe Community Streets Program provides technical assistance and permit support to community members who are interested in installing temporary artwork in the public right-of-way on intersections or above the curb installations.\n\nMission: We believe art in public spaces transforms how we engage and use public spaces as it fosters safer and more vibrant streets, expands conversations on equity, and builds stronger, more connected communities by celebrating diverse cultures.\nVision: By using art as a tool for social change and community building to strengthen unity and resilience, we envision a future where Denver's neighborhoods come alive with community-driven artwork that sparks creativity, safety, and connection.\nGuiding Principles: Placemaking, Place-Keeping, Culture of Safety\n\nThe GIS visualization tool offers a storytelling platform, documentation process, and a guiding framework for future initiatives and collaborations.\n\n",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Missoula",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MT",
+    "place": "Montana DOT VRU",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "ND",
+    "place": "Grand Forks-East Grand Forks MPO",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "RI",
+    "place": "Rhode Island Statewide SS4A",
+    "missing": [
+      "official",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "RI",
+    "place": "Newport",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "SC",
+    "place": "Lexington County",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "SC",
+    "place": "Moncks Corner",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "SD",
+    "place": "Rapid City",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "SD",
+    "place": "SECOG / Sioux Falls Region",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "SD",
+    "place": "Sturgis",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "SD",
+    "place": "Spearfish",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "VT",
+    "place": "Chittenden County / CCRPC",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "WV",
+    "place": "West Virginia DOT VRU",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "WV",
+    "place": "HEPMPO / Hagerstown-Eastern Panhandle",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "WV",
+    "place": "New Martinsville",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "WY",
+    "place": "Cheyenne MPO",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "WY",
+    "place": "Teton County",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "WY",
+    "place": "Crook County",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "AL",
+    "place": "TARCOG / North Alabama",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "AL",
+    "place": "Gadsden",
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ],
+    "gis_candidates": []
+  },
+  {
+    "state": "AL",
+    "place": "Fairhope",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "AL",
+    "place": "Huntsville",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MD",
+    "place": "Montgomery County",
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "MD",
+    "place": "Prince George's County",
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": [
+      {
+        "id": "a6da789bbe8a47a3afca6b767a08aa52",
+        "title": "Combined High Injury Network",
+        "type": "Feature Service",
+        "owner": "AKhalid@co.pg.md.us_PrinceGeorges",
+        "url": "https://services.arcgis.com/kSZiBgsXsUF788NB/arcgis/rest/services/combined_hin_clean/FeatureServer",
+        "snippet": "This layer combines the bike and pedestrian high injury network of all roadways in Prince George's County, and of county maintained roadways only. Each 1 mile segment of the HIN is where serious and fatal bike and pedestrian crashes tend to occur using data from 2015-2018 ",
+        "description": ""
+      },
+      {
+        "id": "43606827061c4c02b4dcbdf48ea4b3c4",
+        "title": "Riverdale Park SS4A Crash Analysis _Exploratory__WFL1",
+        "type": "Feature Service",
+        "owner": "jnpmaps_mercerplanning",
+        "url": "https://services6.arcgis.com/SwTJC9LUwnBhkrBv/arcgis/rest/services/Riverdale_Park_SS4A_Crash_Analysis__Exploratory__WFL1/FeatureServer",
+        "snippet": "Riverdale Park MD SS4A Crash Analysis. 2020-2024 MD crash data.",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "state": "NE",
+    "place": "Sidney",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  },
+  {
+    "state": "NE",
+    "place": "Scottsbluff",
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ],
+    "dashboard_candidates": [],
+    "gis_candidates": []
+  }
+]

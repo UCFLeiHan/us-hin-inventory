@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>HIN 核查清单 | HIN Review Checklist</title>
+    <meta name="description" content="Bilingual checklist for reviewing public HIN websites, reports, dashboards, and GIS data links." />
+    <link rel="stylesheet" href="./audit.css?v=20260806-shared-language" />
+  </head>
+  <body>
+    <main class="audit-app">
+      <header class="audit-header">
+        <div>
+          <p>High Injury Network Inventory</p>
+          <h1 data-i18n="title">HIN 核查清单</h1>
+        </div>
+        <div class="header-actions">
+          <div class="language-toggle" aria-label="Language">
+            <button id="langZh" class="active" type="button">中文</button>
+            <button id="langEn" type="button">EN</button>
+          </div>
+          <a class="button primary" href="./index.html" data-i18n="backMap">返回地图</a>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="核查筛选">
+        <label>
+          <span data-i18n="search">搜索</span>
+          <input id="searchInput" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="州、城市、URL、标题、备注关键词" />
+        </label>
+        <label>
+          <span data-i18n="state">州</span>
+          <select id="stateFilter"></select>
+        </label>
+        <label>
+          <span data-i18n="category">链接类别</span>
+          <select id="categoryFilter">
+            <option value="all" data-i18n="all">全部</option>
+            <option value="official" data-i18n="official">官网</option>
+            <option value="report" data-i18n="report">报告</option>
+            <option value="dashboard" data-i18n="dashboard">仪表盘</option>
+            <option value="gis" data-i18n="gis">GIS</option>
+          </select>
+        </label>
+        <label class="check-filter">
+          <input id="uncheckedOnly" type="checkbox" />
+          <span data-i18n="uncheckedOnly">只看未核查</span>
+        </label>
+      </section>
+
+      <section class="summary-grid" aria-label="审计概览">
+        <div><strong id="caseCount">0</strong><span data-i18n="cases">案例</span></div>
+        <div><strong id="linkCount">0</strong><span data-i18n="links">链接</span></div>
+        <div><strong id="reviewCount">0</strong><span data-i18n="needsReview">需复核</span></div>
+        <div><strong id="checkedCount">0</strong><span data-i18n="checked">已核查</span></div>
+      </section>
+
+      <section class="result-head">
+        <div>
+          <h2 id="resultTitle">全部案例</h2>
+          <p id="resultMeta"></p>
+        </div>
+        <div class="result-actions">
+          <label class="button import-button">
+            <span data-i18n="import">导入记录</span>
+            <input id="importManual" type="file" accept="application/json" />
+          </label>
+          <button id="exportManual" class="button primary" type="button" data-i18n="export">导出记录</button>
+          <button id="clearManualChecks" class="button" type="button" data-i18n="clear">清除标记</button>
+        </div>
+      </section>
+
+      <section id="caseList" class="case-list" aria-live="polite"></section>
+    </main>
+
+    <script src="./audit-data.js"></script>
+    <script src="./manual-reviewed.js"></script>
+    <script src="./audit-app.js?v=20260806-shared-language"></script>
+  </body>
+</html>

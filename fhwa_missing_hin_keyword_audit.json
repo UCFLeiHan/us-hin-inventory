@@ -1,0 +1,594 @@
+[
+  {
+    "state": "AZ",
+    "community": "Tempe",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.tempe.gov/government/engineering-and-transportation/transportation/vision-zero",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.tempe.gov/home/showpublisheddocument/74455/636947332208930000",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Alameda",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.alamedaca.gov/Departments/Planning-Building-and-Transportation/Transportation/Vision-Zero",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.alamedaca.gov/files/assets/public/departments/alameda/transportation/vision-zero/alamedavisionzeroactionplanfinal.pdf",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Berkeley",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.cityofberkeley.info/visionzero.aspx",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://www.cityofberkeley.info/uploadedFiles/Public_Works/Level_3_-_Transportation/Berkeley_Vision_Zero_Action_Plan_Approved_03102020.pdf",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Contra Costa County",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://ccta.ca.gov/planning/countywide-vision-zero/",
+        "label": "Contra Costa County",
+        "excerpt": "n analysis (2008 – 2017) Contra Costa local plan review Vision Zero best practices review Countywide safety priority locations (2008 – 2017 high-injury network adopted 2021) Countywide Bicycle and Pedestrian Plan (including Project List) Resource Library for Local Agencies List of Vision Zero Database Variables Learn More We’d love to he"
+      },
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.contracosta.ca.gov/DocumentCenter/View/74273/Vision-Zero-Final-Report-February-2022-PDF?bidId=",
+        "label": "2022",
+        "excerpt": "Highway Patrol CIP Capital Improvement Plan DUI Driving Under the Influence EMS Emergency Medical Services EPC Equity Priority Communities HIN High Injury Network ICP Integrated Connectivity Project ITS Intelligent Transportation Systems KSI Killed or Severely Injured LPI Leading Pedestrian Interval LRSP Local Roadway S"
+      },
+      {
+        "pattern": "fatal_serious_corridor",
+        "url": "https://www.contracosta.ca.gov/DocumentCenter/View/74273/Vision-Zero-Final-Report-February-2022-PDF?bidId=",
+        "label": "2022",
+        "excerpt": "portation safety. Partnerships for the County’s consideration include: • Hiring community partners as Street Safety Ambassadors to canvas corridors with severe traffic fatalities or where communities are experiencing the most traffic stops or tickets for traffic violations. Hiring community members as Street Safety Ambassadors would"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "CA",
+    "community": "Daly City",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.dalycity.org/DocumentCenter/View/3369/Vision-Zero-Action-Plan-2020-PDF",
+        "label": "2020",
+        "excerpt": "amework on how the City plans on achieving the vision zero goal. 17. Key Words Vision Zero, Toward Zero Deaths, Safe System Approach, High Injury Network (HIN), Crash Data Analysis, Killed or seriously injured (KSI), Strategic Highway Safety Plan (SHSP) 18. Distribution Statement No restrictions. 19. Security Classif. (of this"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "CA",
+    "community": "Fremont",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.fremont.gov/2594/Fremont-Vision-Zero",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://fremont.gov/DocumentCenter/View/29505/Vision-Zero-2020-Final?bidId=",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://fremont.gov/DocumentCenter/View/48202/FremontVZ_FinalPlan_2021-05-28",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Long Beach",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.longbeach.gov/globalassets/go-active-lb/programs/safe-streets-lb-action-plan---07-07-20v2",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Monterey",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://monterey.org/city_hall/public_works/engineering/traffic_engineering/vision_zero_monterey.php",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://files.monterey.org/Document%20Center/Public%20Works/Engineering/Traffic%20Engineering/Vision%20Zero%20Monterey/VZ_MTY_Adopted_11-07.pdf",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Sacramento",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": []
+  },
+  {
+    "state": "CA",
+    "community": "Salinas",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.cityofsalinas.org/Your-Government/Find-a-Department/Public-Works/Traffic-and-Transportation-Engineering/Vision-Zero-Reducing-Serious-Injuries-and-Fatalities-on-Salinas-Streets",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://cityofsalinas.org/sites/default/files/departments_files/public_works_files/_salinas_vision_zero_action_plan_technical_appendix_final_print_set.pdf",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "San Diego",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": []
+  },
+  {
+    "state": "CA",
+    "community": "San Jose",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.sanjoseca.gov/your-government/departments/transportation/safety/vision-zero",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.sanjoseca.gov/home/showpublisheddocument/51859/637165770732770000",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Santa Barbara",
+    "status": "possible_hin_equivalent",
+    "evidence": [
+      {
+        "pattern": "priority_corridor",
+        "url": "https://santabarbaraca.gov/VisionZero",
+        "label": "Santa Barbara",
+        "excerpt": "at We've Done Since 2018 With Vision Zero The Public Works and Police Departments created a preliminary list of actions in 2018 for the top priority corridors based on identified safety concerns included in the Santa Barbara Vision Zero Strategy that was adopted by City Council in… January 8, 2025 Slow Your Roll to Stay Safe on State! W"
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://www.santabarbaraca.gov/civicax/filebank/blobdload.aspx?BlobID=222251",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Sunnyvale",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://sunnyvale.ca.gov/civicax/filebank/blobdload.aspx?blobid=26613",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "CA",
+    "community": "Watsonville",
+    "status": "possible_hin_equivalent",
+    "evidence": [
+      {
+        "pattern": "priority_corridor",
+        "url": "https://www.watsonville.gov/DocumentCenter/View/16152/Vision-Zero-Action-Plan-2021?bidId=",
+        "label": "2021",
+        "excerpt": "PD, DPW Mid-Term 18 Establish regular data review: a. Monitor data to evaluate success of programs and projects b. Monitor data to identify priority corridors, select future programs and projects c. Monitor to identify demographic inequities Evaluation Equity WVZTF WPD, DPW Mid-Term ACTION ITEMS 13 ACTION ITEMS Action Item 6 E’s Source"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "CO",
+    "community": "Boulder",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://bouldercolorado.gov/media/1057/download?inline",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "FL",
+    "community": "Ft. Lauderdale",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.fortlauderdale.gov/home/showpublisheddocument?id=34296",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "GA",
+    "community": "Macon-Bibb County",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://psrb.maconbibb.us/vision-zero/",
+        "error": "HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nMoved Permanently"
+      },
+      {
+        "url": "https://go.boarddocs.com/ga/maconbibb/Board.nsf/files/BVATB6730437/$file/11-3-2020%20-%202020%20PSRB%20Vision%20Zero%20Action%20Plan%20Resolution%20with%20exhibit.pdf",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "HI",
+    "community": "Hawai’i Island",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.hawaiicounty.gov/our-county/vision-zero",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "HI",
+    "community": "Maui MPO",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://mauimpo.org/visionzeromaui",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://mauimpo.org/sites/mauimpo.org/files/document/pdf/Maui%20Vision%20Zero%20Draft%20Action%20Plan_033021_combined.pdf",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "IL",
+    "community": "Chicago",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_crash_network",
+        "url": "https://www.chicago.gov/city/en/sites/complete-streets-chicago/home/traffic-safety.html",
+        "label": "Chicago",
+        "excerpt": "ust with our efforts to maintain roads and keep people moving, but with our values and an abiding commitment to justice for all Chicagoans. High Crash Corridors Framework Plan - Guidance for CDOT to implement effective and feasible safety improvement projects on each of the corridors moving forward. Vision Zero West Side High Crash Area P"
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://secureservercdn.net/198.71.233.109/8gq.ef1.myftpupload.com/wp-content/uploads/2016/05/17_0612-VZ-Action-Plan_FOR-WEB.pdf",
+        "error": "HTTP Error 406: Not Acceptable"
+      }
+    ]
+  },
+  {
+    "state": "MA",
+    "community": "Cambridge",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": []
+  },
+  {
+    "state": "MA",
+    "community": "Somerville",
+    "status": "possible_hin_equivalent",
+    "evidence": [
+      {
+        "pattern": "priority_corridor",
+        "url": "https://www.somervillema.gov/departments/programs/vision-zero-somerville",
+        "label": "Somerville",
+        "excerpt": "current construction season including forecasted expenditure for installing these facilities. Multi-year planning for constructing the full Priority Network by the end of 2030. Pedestrian and transit infrastructure detailed in the Vision Zero Action Plan and ADA Title II Transition Plan. Annual Reports: 2026 2025 Traffic Calming Map T"
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://www.somervillema.gov/sites/default/files/vision-zero-action-plan.pdf",
+        "error": "Invalid object in /Pages"
+      }
+    ]
+  },
+  {
+    "state": "MD",
+    "community": "Rockville",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.rockvillemd.gov/projects/vision-zero/",
+        "label": "Rockville",
+        "excerpt": "e Mayor and Council detailing the progress made for action items in the Vision Zero Action Plan. Vision Zero Progress Dashboard Vision Zero High Injury Network September 2025 Progress Report September 2025 Presentation September 2025 Presentation Video to Mayor and Council March 2026 Progress Report March 2026 Presentation Slides March 2"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "MI",
+    "community": "Ann Arbor",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.a2gov.org/departments/engineering/Documents/Ann%20Arbor%20Moving%20Together_Final%20Plan_June%202021.pdf",
+        "error": "Invalid object in /Pages"
+      }
+    ]
+  },
+  {
+    "state": "MO",
+    "community": "Columbia",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.como.gov/public-works/como-to-zero/",
+        "label": "Columbia",
+        "excerpt": "ad users, like pedestrians and bicyclists, resulting in safer streets for vehicle drivers and passengers, too. CoMo to Zero Action Plan and High-Injury Network Update This project is in process and is being funded by the opens in a new window U.S. Department of Transportation ‘s Safe Streets and Roads for All (SS4A) grant program. The Ci"
+      },
+      {
+        "pattern": "fatal_serious_corridor",
+        "url": "https://www.como.gov/public-works/como-to-zero/",
+        "label": "Columbia",
+        "excerpt": "S. Department of Transportation ‘s opens in a new window Safe Streets and Roads for All (SS4A) grant program. Due to a history of fatal and serious injury crashes along the Business Loop corridor, the City has hired a consultant to coordinate a safety audit of the roadway. The RSA process will involve public engagement, evaluation, analysis and a formal report that will he"
+      },
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.como.gov/archive/2021/05/City-of-Columbia-Vision-Zero-Action-Plan-2017-2020.pdf",
+        "label": "2017",
+        "excerpt": "am which will analyze the types of vehicles involved in collisions, demographics and other data as needed. The team will work to create a High Injury Network map to prioritize resources to areas of the h ighest need, overlaid with high-risk communities. Performance Measure: Formation of the team and subsequent High Injury Network m"
+      },
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.como.gov/public-works/como-to-zero/",
+        "label": "2018",
+        "excerpt": "ad users, like pedestrians and bicyclists, resulting in safer streets for vehicle drivers and passengers, too. CoMo to Zero Action Plan and High-Injury Network Update This project is in process and is being funded by the opens in a new window U.S. Department of Transportation ‘s Safe Streets and Roads for All (SS4A) grant program. The Ci"
+      },
+      {
+        "pattern": "fatal_serious_corridor",
+        "url": "https://www.como.gov/public-works/como-to-zero/",
+        "label": "2018",
+        "excerpt": "S. Department of Transportation ‘s opens in a new window Safe Streets and Roads for All (SS4A) grant program. Due to a history of fatal and serious injury crashes along the Business Loop corridor, the City has hired a consultant to coordinate a safety audit of the roadway. The RSA process will involve public engagement, evaluation, analysis and a formal report that will he"
+      },
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.como.gov/public-works/como-to-zero/",
+        "label": "2019",
+        "excerpt": "ad users, like pedestrians and bicyclists, resulting in safer streets for vehicle drivers and passengers, too. CoMo to Zero Action Plan and High-Injury Network Update This project is in process and is being funded by the opens in a new window U.S. Department of Transportation ‘s Safe Streets and Roads for All (SS4A) grant program. The Ci"
+      },
+      {
+        "pattern": "fatal_serious_corridor",
+        "url": "https://www.como.gov/public-works/como-to-zero/",
+        "label": "2019",
+        "excerpt": "S. Department of Transportation ‘s opens in a new window Safe Streets and Roads for All (SS4A) grant program. Due to a history of fatal and serious injury crashes along the Business Loop corridor, the City has hired a consultant to coordinate a safety audit of the roadway. The RSA process will involve public engagement, evaluation, analysis and a formal report that will he"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "NC",
+    "community": "Chapel Hill",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://www.townofchapelhill.org/residents/transportation/bicycle-and-pedestrian/road-to-zero",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.townofchapelhill.org/home/showdocument?id=47124",
+        "error": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
+    "state": "NC",
+    "community": "Durham",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.durhamnc.gov/2995/Vision-Zero",
+        "label": "Durham",
+        "excerpt": "6-80b1-ece7fdcaf92f .tabButton\"); tabButtons.forEach(function (tabButton) { tabButton.addEventListener(\"click\", adjustTab); }); High Injury Network The High Injury Network (HIN) is a form of crash analysis used to identify a subset of corridors where a majority of traffic deaths and serious injuries occur. The HIN contains 10"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "NJ",
+    "community": "Hoboken",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_crash_network",
+        "url": "https://www.vzhoboken.com/",
+        "label": "Hoboken",
+        "excerpt": "ollbarWidth}px`) } #comp-k94klgca1{visibility:hidden !important;} top of page HOME ABOUT Why Hoboken? Vision Zero Action Plan Hoboken's High Crash Network Project Updates ACTION Safe Streets Safe Speed Safe and Smaller Vehicles Safe Behaviors Post-Crash Investigation & Care Data Driven Decisions GET INVOLVED Be An Ambassador Upcomin"
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://www.vzhoboken.com/_files/ugd/365b92_f8391d8e75ba43c8accfc70e7c995ced.pdf",
+        "error": "Cannot find Root object in pdf"
+      }
+    ]
+  },
+  {
+    "state": "NJ",
+    "community": "Jersey City",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://jerseycitynj.gov/residentresources/transportation/visionzero",
+        "error": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://p1cdn4static.civiclive.com/UserFiles/Servers/Server_6189660/File/Community/Transportation/Vision%20Zero/Vision%20Zero_RP.pdf",
+        "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+      }
+    ]
+  },
+  {
+    "state": "NV",
+    "community": "Truckee Meadows",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://secureservercdn.net/166.62.114.250/qgo.bd7.myftpupload.com/wp-content/uploads/2020/10/VisionZeroActionPlan_TM-FINAL-.pdf",
+        "error": "HTTP Error 406: Not Acceptable"
+      }
+    ]
+  },
+  {
+    "state": "OR",
+    "community": "Eugene",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_crash_network",
+        "url": "https://www.eugene-or.gov/4270/Vision-Zero",
+        "label": "Eugene",
+        "excerpt": "} Where are crashes occurring? The 2026 Vision Zero Action Plan Update identifies Eugene’s most dangerous streets and intersections. The High Crash Network is a compilation of the top 15 most dangerous streets for each travel mode, using data from 2014-2022. The Vision Zero Action Plan also includes a breakdown of this data by mode,"
+      },
+      {
+        "pattern": "high_crash_network",
+        "url": "https://www.eugene-or.gov/DocumentCenter/View/52323/Vision-Zero-Action-Plan",
+        "label": "2018",
+        "excerpt": "s and life-changing injuries 16 Strategies 17 Locations of deaths and life-changing injuries 20 Where We Need to Focus 21 The Vision Zero High Crash Network 21 Communities of Concern 29 Actions to prevent deaths and life-changing injuries 30 Taking Action 31 Street Design 32 Impairment 34 Dangerous Behaviors 35 Engagement and Account"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "state": "PA",
+    "community": "Harrisburg",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": [
+      {
+        "url": "https://visionzerohbg.com/wp-content/uploads/2019/07/Vision-Zero-Action-Plan_press.pdf",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "TX",
+    "community": "San Antonio",
+    "status": "no_keyword_match",
+    "evidence": [],
+    "errors": []
+  },
+  {
+    "state": "VA",
+    "community": "Alexandria",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://www.alexandriava.gov/VisionZero",
+        "label": "Alexandria",
+        "excerpt": "k. Citywide Crash Analysis In 2022, a citywide analysis was completed to assess crash trends over time. 2022 Citywide Crash Analysis Report High-Injury Network A High Injury Network (HIN) is a collection of corridors where high numbers of people have been killed or severely injured in traffic crashes. Alexandria High Injury Network Map N"
+      },
+      {
+        "pattern": "high_crash_network",
+        "url": "https://www.alexandriava.gov/VisionZero",
+        "label": "Alexandria",
+        "excerpt": "on red” (NTOR) restrictions in early 2023 for select streets turning onto Patrick Street and Henry Street. Both streets were identified as high crash corridors in the Vision Zero Action Plan . NTOR strategies have been effective nationwide at reducing crashes, especially ones involving pedestrians. NTOR changes are proposed for the follo"
+      },
+      {
+        "pattern": "fatal_serious_corridor",
+        "url": "https://www.alexandriava.gov/VisionZero",
+        "label": "Alexandria",
+        "excerpt": "ed to assess crash trends over time. 2022 Citywide Crash Analysis Report High-Injury Network A High Injury Network (HIN) is a collection of corridors where high numbers of people have been killed or severely injured in traffic crashes. Alexandria High Injury Network Map News and Major Updates Receive important updates by subscribing to Alexandria eNews . October 2025: October Crash"
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://www.alexandriava.gov/uploadedFiles/tes/info/Vision%20Zero%20Action%20Plan%20Final_12012017.pdf",
+        "error": "HTTP Error 404: Not Found"
+      }
+    ]
+  },
+  {
+    "state": "WA",
+    "community": "Bellevue",
+    "status": "strong_hin",
+    "evidence": [
+      {
+        "pattern": "high_injury_network",
+        "url": "https://bellevuewa.gov/city-government/departments/transportation/safety-and-maintenance/traffic-safety/vision-zero",
+        "label": "Bellevue",
+        "excerpt": "over a 10-year period. For information about progress on other efforts, visit the Progress Reporting page . Vision Zero Collision Dashboard High Injury Network Most of Bellevue’s fatal and serious-injury collisions occur on a relatively small number of city streets, known as the High Injury Network (HIN). Following a comprehensive review"
+      },
+      {
+        "pattern": "high_injury_network",
+        "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2022/2021_VZAP_Final_Signed.pdf",
+        "label": "2021",
+        "excerpt": "ty Manager’s Office, Community Development (Support) 2 Implement countermeasure project(s) to improve safety on High Injury Network (HIN) corridors. SS1, SS2 Secure FHWA technical support and complete a Road Safety Assessment (RSA) for at least one of Bellevue’s HIN corridors (2021). Following RSA completion,"
+      }
+    ],
+    "errors": [
+      {
+        "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2021/vision-zero-strategic-plan-120120.pdf",
+        "error": "Cannot find Root object in pdf"
+      },
+      {
+        "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2022/2022_VZAP_Final_Signed.pdf",
+        "error": "Invalid object in /Pages"
+      }
+    ]
+  }
+]

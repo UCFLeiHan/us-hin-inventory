@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>美国 HIN 公开地图 | U.S. HIN Inventory</title>
+    <meta
+      name="description"
+      content="Interactive bilingual inventory of public High Injury Network methodology, GIS layers, dashboards, and reports in the United States."
+    />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <link rel="stylesheet" href="./styles.css?v=20260806-count-colors" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  </head>
+  <body>
+    <main class="map-app">
+      <div id="map" role="img" aria-label="美国各州 HIN 公开情况地图"></div>
+
+      <section class="map-search-panel" aria-label="地图筛选">
+        <div class="brand-row">
+          <div>
+            <h1 data-i18n="title">美国 HIN 公开地图</h1>
+          </div>
+          <div class="brand-actions">
+            <a href="./audit.html" data-i18n="auditLink">核查清单</a>
+            <button id="resetMapButton" type="button" data-i18n="reset">返回全国</button>
+          </div>
+        </div>
+        <p class="intro-copy" data-i18n="intro">
+          HIN 用于识别交通死亡和重伤事故高度集中的道路，是 Vision Zero 和 SS4A 规划中的常用工具，但具体方法因地区而异。更多详情见
+          <a href="https://visionzeronetwork.org/hin-for-the-win/" target="_blank" rel="noreferrer" data-i18n="openVisionZeroNetwork">Vision Zero Network</a>.
+        </p>
+
+        <label class="search-box">
+          <span data-i18n="searchLabel">搜索</span>
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="州、城市、MPO、DOT、链接关键词"
+            data-i18n-placeholder="searchPlaceholder"
+          />
+        </label>
+
+        <div class="filter-grid">
+          <label class="filter-official">
+            <span data-i18n="officialFilter">官方网站</span>
+            <select id="officialFilter">
+              <option value="all" data-i18n="all">全部</option>
+              <option value="with" data-i18n="with">有</option>
+              <option value="without" data-i18n="without">未确认</option>
+            </select>
+          </label>
+          <label class="filter-report">
+            <span data-i18n="reportFilter">技术报告</span>
+            <select id="methodFilter">
+              <option value="all" data-i18n="all">全部</option>
+              <option value="with" data-i18n="with">有</option>
+              <option value="without" data-i18n="without">未确认</option>
+            </select>
+          </label>
+          <label class="filter-dashboard">
+            <span data-i18n="dashboardFilter">Dashboard</span>
+            <select id="dashboardFilter">
+              <option value="all" data-i18n="all">全部</option>
+              <option value="with" data-i18n="with">有</option>
+              <option value="without" data-i18n="without">未确认</option>
+            </select>
+          </label>
+          <label class="filter-gis">
+            <span data-i18n="gisFilter">GIS 数据</span>
+            <select id="gisFilter">
+              <option value="all" data-i18n="all">全部</option>
+              <option value="with" data-i18n="with">有</option>
+              <option value="without" data-i18n="without">未确认</option>
+            </select>
+          </label>
+        </div>
+
+        <p id="filterSummary" class="filter-summary">显示全部案例</p>
+        <div class="compact-metrics" aria-label="公开情况统计">
+          <div><strong id="metricStates">0</strong><span data-i18n="metricStates">州/DC</span></div>
+          <div><strong id="metricResources">0</strong><span data-i18n="metricCases">案例</span></div>
+          <div><strong id="metricGis">0</strong><span data-i18n="metricGis">有 GIS</span></div>
+          <div><strong id="metricMethod">0</strong><span data-i18n="metricReports">有报告</span></div>
+        </div>
+        <div class="panel-footer-actions">
+          <div class="export-actions">
+            <button id="exportFilteredCsv" type="button" data-i18n="exportFiltered">导出当前 CSV</button>
+            <button id="exportAllCsv" type="button" data-i18n="exportAll">导出全部 CSV</button>
+          </div>
+          <div class="language-toggle" aria-label="Language">
+            <button id="langZh" class="active" type="button">中文</button>
+            <button id="langEn" type="button">EN</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="map-drawer" aria-live="polite">
+        <div class="drawer-head">
+          <div>
+            <h2 id="detailTitle">全国概览</h2>
+            <p id="detailSubtitle">点击州或点位查看公开来源。</p>
+          </div>
+        </div>
+        <div id="detailContent" class="detail-content"></div>
+      </aside>
+    </main>
+    <script src="./app.js?v=20260806-count-colors"></script>
+  </body>
+</html>

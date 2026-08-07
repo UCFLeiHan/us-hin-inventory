@@ -1,0 +1,1805 @@
+[
+  {
+    "state": "CA",
+    "place": "San Francisco",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://www.visionzerosf.org/maps-data/"
+    ],
+    "report": [
+      "https://www.visionzerosf.org/wp-content/uploads/2023/03/2022_Vision_Zero_Network_Update_Methodology.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Los Angeles",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://geohub.lacity.org/datasets/4ba1b8fa8d8946348b29261045298a88_0/about"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "SCAG California HIN Guidance",
+    "method": "Yes",
+    "gis": "No",
+    "official": [
+      "https://scag.ca.gov/sites/main/files/file-attachments/cal-guidance-hin-090221.pdf?1633549750="
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "CO",
+    "place": "Denver",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.denvergov.org/Government/Citywide-Programs-and-Initiatives/Vision-Zero"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "MetroPlan Orlando",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://metroplanorlando.gov/safety/monitoring-and-progress/"
+    ],
+    "report": [
+      "https://metroplanorlando.gov/wp-content/uploads/VZCF_ActionPlan_Adopted_Sept_2025_Update.pdf"
+    ],
+    "dashboard": [
+      "https://metroplan.maps.arcgis.com/apps/dashboards/7796ac634d714baab9f84793e09edc73"
+    ],
+    "gisLinks": [
+      "https://services3.arcgis.com/0gEhw9JctymdZD3f/arcgis/rest/services/Individual_HIN_Web_Layer_2024_06_07/FeatureServer/0"
+    ],
+    "missing": []
+  },
+  {
+    "state": "FL",
+    "place": "Tampa",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://www.tampa.gov/visionzero/action-plan"
+    ],
+    "report": [
+      "https://visionzeronetwork.org/wp-content/uploads/2023/04/Tampa_Vision_Zero_Action_Plan_2021.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [
+      "https://city-tampa.opendata.arcgis.com/datasets/tampa%3A%3Ahigh-injury-network/about",
+      "https://arcgis.tampagov.net/arcgis/rest/services/OpenData/Transportation/MapServer/10"
+    ],
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Miami-Dade County",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [],
+    "report": [
+      "https://www.miamidade.gov/transit/library/2024-vision-zero-action-plan.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [
+      "https://visionzeromdc.miamidade.gov/",
+      "https://visionzeromdc.miamidade.gov/datasets/high-injury-network-feature-layer/about"
+    ],
+    "missing": [
+      "official",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Jacksonville",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.jacksonville.gov/departments/planning-department/transportation-planning/ped-bike-planning/vision-zero-action-plan-%28vzap%29"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Pinellas County / Forward Pinellas",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://forwardpinellas.org/safestreets/the-action-plan/"
+    ],
+    "report": [
+      "https://forwardpinellas.org/safestreets/wp-content/uploads/2023/02/action_plan_V7_2-3-23_508_Compliant-2.pdf"
+    ],
+    "dashboard": [
+      "https://www.arcgis.com/apps/dashboards/fe4fac1d8d0f43d4aee557368426e6fd"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Sarasota-Manatee MPO",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.mympo.org/destination-zero/safety-data"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Palm Beach County / Palm Beach TPA",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://palmbeachmpo.org/wp-content/uploads/2025/07/2025-TPA-VZAP-Update.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Volusia-Flagler / River to Sea TPO",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.r2ctpo.org/public-involvement/vision-zero/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Broward County",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://broward-safety-action-plan-browardmpo.hub.arcgis.com/pages/the-action-plan"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Brevard County / Space Coast TPO",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.spacecoasttpo.com/what-we-do/planning/vision-zero/where-crashes-happen"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Illinois VRU HIN",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.arcgis.com/home/search.html?q=Illinois%20VRU%20High-Injury%20Network"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "KY",
+    "place": "Louisville HIN",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://louisvilleky.gov/sites/default/files/2024-01/high-injury-network_methodology_vzl_jan_2024.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "KY",
+    "place": "Louisville Metro",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://gis.lojic.org/maps/rest/services/LojicSolutions/OpenDataTransportation/MapServer/14"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "LA",
+    "place": "New Orleans",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://nola.gov/nola/media/Resilience/Summary_Excerpt-from-CNO-SS4A_PAC-Meeting-4.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MA",
+    "place": "Boston Region MPO",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://www.ctps.org/data/html/plans/Vision-Zero/Vision_Zero_Appendices_Files/VisionZeroAppCHigh-InjuryNetworkMethodology.html"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MI",
+    "place": "SEMCOG",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://maps.semcog.org/highinjurynetwork/"
+    ],
+    "report": [
+      "https://www.semcog.org/wp-content/uploads/2025/07/SafetyPlanFinal.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [
+      "https://gis.semcog.org/server/rest/services/Hosted/High_Injury_Network/FeatureServer"
+    ],
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "MN",
+    "place": "MnDOT VRU HIN",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.arcgis.com/home/search.html?q=MnDOT%20VRU%20High%20Injury%20Network%202016%202021"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "NJ",
+    "place": "DVRPC NJ Regional HIN",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://arcgis.dvrpc.org/portal/rest/services/transportation/crash_nj_rhin/FeatureServer"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "NJ",
+    "place": "Hudson County HIN Appendix",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://gis.hcnj.us/Images/visionzero/appendix-c.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NY",
+    "place": "New York City",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://vzv.nyc/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NC",
+    "place": "Charlotte",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://services.arcgis.com/9Nl857LBlQVyzq54/arcgis/rest/services/High_Injury_Network_/FeatureServer/0",
+      "https://www.arcgis.com/home/item.html?id=1d08d922776141cca4701dac4b850afb"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "OK",
+    "place": "Oklahoma City",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [],
+    "report": [
+      "https://www.okc.gov/files/assets/city/v/1/planning/documents/bikewalkokc/vision-zero-action-plan-update_1_08-13-2025.pdf"
+    ],
+    "dashboard": [
+      "https://experience.arcgis.com/experience/013b236e59ec40fab0c4b4e3ca42dbe2"
+    ],
+    "gisLinks": [
+      "https://services5.arcgis.com/2mOVdIcRtNH2JsSF/arcgis/rest/services/OKC_High_Injury_Network/FeatureServer"
+    ],
+    "missing": [
+      "official"
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Portland",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://www.portland.gov/transportation/vision-zero"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Tigard",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://visionzeronetwork.org/recognize-three-new-communities-stepping-up-their-vision-zero-work/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "PA",
+    "place": "Philadelphia",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://visionzerophl.com/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://opendataphilly.org/datasets/vision-zero-high-injury-network/"
+    ],
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "PA",
+    "place": "Pittsburgh",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.arcgis.com/home/search.html?q=Pittsburgh%20High%20Injury%20Network"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "TN",
+    "place": "Nashville",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://experience.arcgis.com/experience/74363e0dbb3e43138bc7d451a90817ef/page/High-Injury-Network"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Austin",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.austintexas.gov/transportation-public-works/programs/vision-zero",
+      "https://visionzero.austin.gov/viewer/map"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Houston",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.houstontx.gov/visionzero/",
+      "https://www.arcgis.com/home/item.html?id=d01d5b98c6ae4ad794e6745bbd706eec&sublayer=22"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "UT",
+    "place": "Mountainland Association of Governments",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://services2.arcgis.com/EiGeaCDLpVDPqdJ5/arcgis/rest/services/Final_Smoothed_HIN_Merged_Dissolved/FeatureServer"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Arlington",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_High_Injury_Network_lines/FeatureServer/0"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Richmond",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.arcgis.com/home/search.html?q=Richmond%20High%20Injury%20Network%202023"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Seattle",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://catalog.data.gov/dataset/vision-zero-high-injury-network-score",
+      "https://data-seattlecitygis.opendata.arcgis.com/maps/3c5f8c8c540f4fc6953be8beb39b4108"
+    ],
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "DC",
+    "place": "District of Columbia",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://visionzero.dc.gov/pages/overview"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://opendata.dc.gov/datasets/high-injury-network-1/about"
+    ],
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "AZ",
+    "place": "NACOG / Northern Arizona",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://nacog.org/regional-transportation-safety-plan/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AZ",
+    "place": "MetroPlan Flagstaff",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.metroplanflg.org/safetyplan/rtsp2024"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AR",
+    "place": "Northwest Arkansas Regional Planning Commission",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.nwarpc.org/transportation/vision-zero-plan/"
+    ],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/5333eabeee244383b2ec4c70af467f17",
+      "https://experience.arcgis.com/experience/3066d0ab1ba24128a0325bf5207c22cb"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "GA",
+    "place": "Atlanta Regional Commission",
+    "method": "Partial",
+    "gis": "Yes",
+    "official": [
+      "https://atlantaregional.org/what-we-do/transportation-planning/regional-safety-strategy/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://gisdata.fultoncountyga.gov/maps/GARC%3A%3Aarc-regional-high-injury-network-1/about"
+    ],
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Illinois DOT VRU HIN",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://idot.illinois.gov/content/dam/soi/en/web/idot/documents/transportation-system/manuals-guides-and-handbooks/safety/il-dot-vru-2023-11142023-final-spreads.pdf"
+    ],
+    "dashboard": [
+      "https://experience.arcgis.com/experience/aae015c0f183478b86bd2522b767ddb4"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Tri-County Regional Planning Commission",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://tricountyrpc.org/transportation/safety/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "IN",
+    "place": "Indianapolis",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.indy.gov/topic/vision-zero"
+    ],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/80605eb91fec4650851f6b2515b8849d"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "KS",
+    "place": "Kansas DOT VRU HIN",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://bikewalkkc.org/wp-content/uploads/2024/01/Kansas-Vulnerable-Road-User-Safety-Assessment-Technical-Report-2023.pdf"
+    ],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/d2f84d52c22b44d983c3907dcaf76f4b",
+      "https://www.arcgis.com/apps/dashboards/377f383ec1cf449cbad16bb860508d78"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MN",
+    "place": "Minnesota DOT VRU HIN",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://www.dot.state.mn.us/trafficeng/safety/vrusa.html"
+    ],
+    "report": [],
+    "dashboard": [
+      "https://experience.arcgis.com/experience/5d9ae0a5b2e04c298a391ac718ccac92"
+    ],
+    "gisLinks": [
+      "https://www.arcgis.com/home/item.html?id=e9ef1ebabc60474e9280a5e595d84068"
+    ],
+    "missing": [
+      "report"
+    ]
+  },
+  {
+    "state": "NH",
+    "place": "New Hampshire DOT VRU",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.dot.nh.gov/sites/g/files/ehbemt811/files/inline-documents/vru-assessment-final-rpt-11102023.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NM",
+    "place": "New Mexico DOT VRU HIN",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://newmexicodotshsp.com/"
+    ],
+    "report": [
+      "https://newmexicodotshsp.com/wp-content/uploads/2023/11/NMDOT-VRU-Safety-AssessmentAppendices_20231106_Final-Submittal.pdf"
+    ],
+    "dashboard": [
+      "https://experience.arcgis.com/experience/629675caab04433aa6835221137cc8aa"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "MORPC / Central Ohio",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.morpc.org/programs-services/transportation-safety/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Columbus",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://experience.arcgis.com/experience/30de8d3c67a7476a8761ac77f3f08809"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Miami Valley Regional Planning Commission",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.mvrpc.org/sites/default/files/appendix_b_high_injury_network_analysis.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Dallas",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://dallascityhall.com/departments/transportation/Pages/visionzerodata.aspx"
+    ],
+    "report": [
+      "https://dallascityhall.com/departments/transportation/Documents/FINAL-Vision%20Zero%20Action%20Plan%20%28high%20res%29.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.arcgis.com/home/item.html?id=8af3a3b1fea14f7e87a18d457f0d91c0"
+    ],
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Harris County",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://oce.harriscountytx.gov/Divisions/Community-Planning-Transportation/Planning-Programs/Vision-Zero"
+    ],
+    "report": [],
+    "dashboard": [
+      "https://www.arcgis.com/apps/dashboards/cd46a4d03d984f9a92e26cee3ed09287"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Puget Sound Regional Council",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.psrc.org/our-work/regional-safety-action-plan"
+    ],
+    "report": [],
+    "dashboard": [
+      "https://psrc-rsap3.showcase.infocommunity.org/explore-the-plan/"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Arlington County",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero/About/High-Injury-Network"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://gisdata-arlgis.opendata.arcgis.com/datasets/ArlGIS%3A%3Ahigh-injury-network-lines/about"
+    ],
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CT",
+    "place": "Naugatuck Valley COG",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://nvcogct.gov/wp-content/uploads/2026/01/NVision-Zero-DRAFT-Language.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "IA",
+    "place": "Des Moines",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://www.dsm.city/departments/engineering/traffic_transportation/high_injury_network.php"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MO",
+    "place": "Kansas City",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://highways.dot.gov/media/57396",
+      "https://www.kcmo.gov/city-hall/departments/public-works/vision-zero-mobility/high-injury-network",
+      "https://reports.mysidewalk.com/febe9fb0fb"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Las Vegas",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.lasvegasnevada.gov/Residents/Parking-Transportation/Transportation-Engineering/VZ-Overview"
+    ],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/ead113dbe309465dbc43602381d0b298"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Zero Fatalities Nevada",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://zerofatalitiesnv.com/tools-and-resources/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WI",
+    "place": "Madison",
+    "method": "Yes",
+    "gis": "Yes",
+    "official": [
+      "https://www.cityofmadison.com/transportation/initiatives/vision-zero/vision-zero-projects"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [
+      "https://www.arcgis.com/home/item.html?id=84864ef97aa444b3893cd8a7330eec42"
+    ],
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Sonoma County",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://scta.ca.gov/wp-content/uploads/2022/03/Sonoma-Vision-Zero-Action-Plan_Final-1.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Cupertino",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://www.cupertino.gov/Your-City/Departments/Public-Works/Transportation-Mobility/Transportation-Plans-Studies/Vision-Zero-Action-Plan-and-Collision-Dashboard"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NC",
+    "place": "Greensboro",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://www.greensboro-nc.gov/departments/transportation/safety-programs/vision-zero-greensboro"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "ID",
+    "place": "COMPASS / Treasure Valley",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://compassidaho.org/safety/"
+    ],
+    "report": [
+      "https://compassidaho.org/wp-content/uploads/RSAPTechnicalMemorandum3_RSAPExistingSafetyConditions.pdf",
+      "https://compassidaho.org/wp-content/uploads/COMPASS_HighInjuryNetwork.pdf"
+    ],
+    "dashboard": [
+      "https://www.arcgis.com/apps/dashboards/aa2067339363456a9fcec94b0d9875fd"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "DE",
+    "place": "Dover/Kent County MPO",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://doverkentmpo.delaware.gov/files/2025/06/Kent-County-Safety-Action-Plan-FINAL-June-2025.pdf"
+    ],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/220339e971244c85bf33de30f48855c9"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "DE",
+    "place": "New Castle County / WILMAPCO",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://wilmapco.org/plans_and_reports/SS4A_NCC.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AK",
+    "place": "Anchorage",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://www.muni.org/Departments/traffic/Pages/visionzero.aspx",
+      "https://www.kittelson.com/work/anchorage-action-plan-and-implementation/"
+    ],
+    "report": [
+      "https://www.muni.org/Departments/traffic/Documents/VisionZero/2%20anchorage_vz_report_action_plan_122618.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "HI",
+    "place": "O‘ahu / Honolulu",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.honolulu.gov/dts/wp-content/uploads/sites/45/2024/08/Oahu-Vision-Zero-Action-Plan.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "HI",
+    "place": "O‘ahu MPO",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://oahumpo.org/?wpfb_dl=3393"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "ME",
+    "place": "Greater Portland / PACTS",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://gpcog.org/DocumentCenter/View/2881/Vision-Zero-Greater-Portland-Screen-Reader-Version"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "ME",
+    "place": "KACTS / Southern Maine",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://smpdc.org/vertical/Sites/%7B14E8B741-214C-42E2-BE74-5AA9EE0A3EFD%7D/uploads/KACTS_Regional_Safety_Action_Plan_-_Final_Report_%28September_2024%29.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MS",
+    "place": "Mississippi Gulf Coast MPO",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://grpc.com/wp-content/uploads/2022/09/Vision-Zero-Action-Plan-MS-Gulf-Coast.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MS",
+    "place": "Central Mississippi PDD",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://cmpdd.org/transportation/plans-studies/safety-action-plan/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MS",
+    "place": "CHCRPA",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://chcrpa.org/comprehensive-safety-action-plan/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Billings",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://www.billingsmtpublicworks.gov/m/newsflash/Home/Detail/44"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Missoula",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://thelcpc.org/wp-content/uploads/2023/02/SS4A-2022-Implementation-Grant-Award-Fact-Sheets.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Montana DOT VRU",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.mdt.mt.gov/fs/2025chsp/vru/assets/VulnerableRoadUserSafetyAssessment_2026-01-08_22-01-57.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "ND",
+    "place": "Grand Forks-East Grand Forks MPO",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://clients.bolton-menk.com/wp-content/uploads/2025/07/FINAL_The-Forks-SS4A-Plan_071825_Without-Appendices-1.pdf",
+      "https://clients.bolton-menk.com/wp-content/uploads/2025/07/Appendix-D-HIN-Memo.pdf"
+    ],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/4721c592a6af49a2b5e2c43f33c81e66"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "RI",
+    "place": "Rhode Island Statewide SS4A",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://planning.ri.gov/sites/g/files/xkgbur826/files/2026-05/2.c%20Safe%20Streets%20and%20Roads%20for%20All%20Safety%20Action%20Plan.pdf"
+    ],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/214208ea039942f987af10815383a818"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "RI",
+    "place": "Newport",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.newportri.gov/CityOfNewport/media/City-Hall/Departments/Plan%20-%20Eco%20Dev/Newport_SAP_508_Compliant-6-25-25.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "SC",
+    "place": "Lexington County",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/e99fa098e91f4d8e8a45789e08c08121"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "SC",
+    "place": "Moncks Corner",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://monckscornersc.gov/current-projects/safety-action-plan"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Rapid City",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://rcsafestreets.com/documents/Final_RC_CSAP_20251202.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "SECOG / Sioux Falls Region",
+    "method": "Yes",
+    "gis": "No",
+    "official": [
+      "https://engage.hei.mysocialpinpoint.com/download_file/232/523"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Sturgis",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.sturgis-sd.gov/media/Departments/Public%20Works/sturgis-ss4a-20260710.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Spearfish",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/b4787d2990b4445dba2e634b2419f841"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "VT",
+    "place": "Chittenden County / CCRPC",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.ccrpcvt.org/wp-content/uploads/2026/02/2026-02-02-Draft-Safety-Action-Plan-1.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WV",
+    "place": "West Virginia DOT VRU",
+    "method": "Yes",
+    "gis": "No",
+    "official": [
+      "https://www.burgessniple.com/projects/vulnerable-road-user-assessment/"
+    ],
+    "report": [
+      "https://transportation.wv.gov/highways/traffic/SiteAssets/Pages/default/WV%20VRU%20Assessment.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WV",
+    "place": "HEPMPO / Hagerstown-Eastern Panhandle",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://hepmpo.com/our-work/special-studies/"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WV",
+    "place": "New Martinsville",
+    "method": "Partial",
+    "gis": "No",
+    "official": [
+      "https://wtov9.com/news/local/new-martinsville-secures-12m-for-pedestrian-safety-improvements-new-martinsville-pedestrian-safety-federal-funding-sidewalks-ada-compliance-route-2-traffic-deaths-safe-streets-program"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Cheyenne MPO",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://www.plancheyenne.org/safe-streets-4-all/"
+    ],
+    "report": [
+      "https://www.plancheyenne.org/wp-content/uploads/2026/05/2026_05_06-DRAFT-Cheyenne-MPO-Safety-Action-Plan.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Teton County",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/ad22e47f0ab2480ea3cd6a390c39d6a5"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Crook County",
+    "method": "Yes",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://cms2.revize.com/revize/crookscountynew/departments/road_and_bridge/docs/2026/Crook%20County%20SS4A_Safety%20Action%20Plan_2026-04-15.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "TARCOG / North Alabama",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [],
+    "report": [
+      "https://tarcog.us/wp-content/uploads/Replacement-TARCOG-Final-Plan_v2-4.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Gadsden",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [],
+    "report": [],
+    "dashboard": [
+      "https://storymaps.arcgis.com/stories/5646fcf924524125972ca387bbf745e9"
+    ],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "report",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Fairhope",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://www.fairhopeal.gov/community/safe-streets-and-roads-for-all"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Huntsville",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://www.transportation.gov/sites/dot.gov/files/2024-09/SS4A_FY24_Implementation_Grant_Project_Summaries.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MD",
+    "place": "Montgomery County",
+    "method": "Yes",
+    "gis": "Partial",
+    "official": [
+      "https://montgomeryplanning.org/planning/transportation/vision-zero/"
+    ],
+    "report": [
+      "https://zerodeathsmd.gov/wp-content/uploads/2023/02/MontgomeryCounty_-Vision-Zero-2030-Action-Plan.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "MD",
+    "place": "Prince George's County",
+    "method": "Partial",
+    "gis": "Partial",
+    "official": [
+      "https://visionzero-princegeorges.hub.arcgis.com/pages/safety-improvements"
+    ],
+    "report": [],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "report",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NE",
+    "place": "Sidney",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://static1.squarespace.com/static/6615b590235f9a1f07a1f622/t/6901292b59c91c72ba11e3f6/1761683755900/1.%2BSS4A%2BAction%2BPlan%2B%E2%80%94%2BSidney%2BNE.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  },
+  {
+    "state": "NE",
+    "place": "Scottsbluff",
+    "method": "Partial",
+    "gis": "No",
+    "official": [],
+    "report": [
+      "https://static1.squarespace.com/static/6615b590235f9a1f07a1f622/t/6a15cd4c2d6662149be8eb63/1779813708247/0.%2BPublic%2BPlan%2BDraft%2BScottsbluff%2BSS4A%2B5_22_26.pdf"
+    ],
+    "dashboard": [],
+    "gisLinks": [],
+    "missing": [
+      "official",
+      "dashboard",
+      "gisLinks"
+    ]
+  }
+]

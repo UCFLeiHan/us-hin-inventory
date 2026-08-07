@@ -1,0 +1,1282 @@
+{
+  "source": "https://highways.dot.gov/safety/zero-deaths/vision-zero",
+  "generatedAt": "2026-08-04T04:45:53.747Z",
+  "fhwaRows": 68,
+  "localCases": 115,
+  "fhwaMatchedLocal": 47,
+  "fhwaMissingLocal": 21,
+  "fhwaAudit": [
+    {
+      "state": "AK",
+      "community": "Anchorage",
+      "links": [
+        {
+          "label": "Anchorage",
+          "url": "https://www.muni.org/departments/ocpd/planning/amats/pages/visionzero.aspx"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.muni.org/departments/ocpd/planning/amats/documents/vision_zero/2018/2%20anchorage_vz_report_action_plan_122618.pdf"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.muni.org/departments/ocpd/planning/amats/documents/vision_zero/2019/anchorage_vz_annual_report%20dec%202019.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Anchorage"
+      }
+    },
+    {
+      "state": "AZ",
+      "community": "Tempe",
+      "links": [
+        {
+          "label": "Tempe",
+          "url": "https://www.tempe.gov/government/engineering-and-transportation/transportation/vision-zero"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.tempe.gov/home/showpublisheddocument/74455/636947332208930000"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Alameda",
+      "links": [
+        {
+          "label": "Alameda",
+          "url": "https://www.alamedaca.gov/Departments/Planning-Building-and-Transportation/Transportation/Vision-Zero"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.alamedaca.gov/files/assets/public/departments/alameda/transportation/vision-zero/alamedavisionzeroactionplanfinal.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Alameda"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Berkeley",
+      "links": [
+        {
+          "label": "Berkeley",
+          "url": "https://www.cityofberkeley.info/visionzero.aspx"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.cityofberkeley.info/uploadedFiles/Public_Works/Level_3_-_Transportation/Berkeley_Vision_Zero_Action_Plan_Approved_03102020.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Berkeley"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Contra Costa County",
+      "links": [
+        {
+          "label": "Contra Costa County",
+          "url": "https://highways.dot.gov/safety/zero-deaths/=https://ccta.net/planning/countywide-vision-zero/"
+        },
+        {
+          "label": "2022",
+          "url": "https://www.contracosta.ca.gov/DocumentCenter/View/74273/Vision-Zero-Report---reduced-file-size-PDF?bidId="
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Contra Costa County"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Daly City",
+      "links": [
+        {
+          "label": "2020",
+          "url": "https://www.dalycity.org/DocumentCenter/View/3369/Vision-Zero-Action-Plan-2020-PDF"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Daly City"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Fremont",
+      "links": [
+        {
+          "label": "Fremont",
+          "url": "https://www.fremont.gov/2594/Fremont-Vision-Zero"
+        },
+        {
+          "label": "2016",
+          "url": "https://fremont.gov/DocumentCenter/View/29505/Vision-Zero-2020-Final?bidId="
+        },
+        {
+          "label": "2021",
+          "url": "https://fremont.gov/DocumentCenter/View/48202/FremontVZ_FinalPlan_2021-05-28"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Long Beach",
+      "links": [
+        {
+          "label": "Long Beach",
+          "url": "https://www.longbeach.gov/goactivelb/programs/safe-streets-lb/"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.longbeach.gov/globalassets/go-active-lb/programs/safe-streets-lb-action-plan---07-07-20v2"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Los Angeles",
+      "links": [
+        {
+          "label": "Los Angeles",
+          "url": "https://ladotlivablestreets.org/programs/vision-zero#:~:text=Vision%20Zero%20is%20Los%20Angeles's,are%20children%20and%20older%20adults."
+        },
+        {
+          "label": "2017",
+          "url": "https://viewer.joomag.com/vision-zero-los-angeles/0915902001459876247?short&amp;"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Los Angeles"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Los Angeles County",
+      "links": [
+        {
+          "label": "Los Angeles County",
+          "url": "https://pw.lacounty.gov/visionzero/"
+        },
+        {
+          "label": "2019",
+          "url": "https://pw.lacounty.gov/visionzero/docs/SCAG-LACounty-VZ-Action-Plan-ver-D-hiRes-single-11-25-2019-rev.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Los Angeles"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Monterey",
+      "links": [
+        {
+          "label": "Monterey",
+          "url": "https://monterey.org/city_hall/public_works/engineering/traffic_engineering/vision_zero_monterey.php"
+        },
+        {
+          "label": "2017",
+          "url": "https://files.monterey.org/Document%20Center/Public%20Works/Engineering/Traffic%20Engineering/Vision%20Zero%20Monterey/VZ_MTY_Adopted_11-07.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Sacramento",
+      "links": [
+        {
+          "label": "Sacramento",
+          "url": "https://www.cityofsacramento.org/public-works/transportation/programs-and-services/vision-zero"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.cityofsacramento.org/-/media/Corporate/Files/Public-Works/Transportation/VisionZero/Vision-Zero-Action-Plan-Adopted-August-2018.pdf?la=en"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Sacramento"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Salinas",
+      "links": [
+        {
+          "label": "Salinas",
+          "url": "https://www.cityofsalinas.org/Your-Government/Find-a-Department/Public-Works/Traffic-and-Transportation-Engineering/Vision-Zero-Reducing-Serious-Injuries-and-Fatalities-on-Salinas-Streets"
+        },
+        {
+          "label": "2020",
+          "url": "https://cityofsalinas.org/sites/default/files/departments_files/public_works_files/_salinas_vision_zero_action_plan_technical_appendix_final_print_set.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "San Diego",
+      "links": [
+        {
+          "label": "San Diego",
+          "url": "https://www.sandiego.gov/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.sandiego.gov/sites/default/files/vision-zero-strategic-plan-2020-2025.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "San Francisco",
+      "links": [
+        {
+          "label": "San Francisco",
+          "url": "https://www.visionzerosf.org/"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.visionzerosf.org/wp-content/uploads/2019/04/VZAS_040419_web.pdf"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.visionzerosf.org/wp-content/uploads/2021/11/VZSF_AS_111021_spreads-FINAL.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "San Francisco"
+      }
+    },
+    {
+      "state": "CA",
+      "community": "San Jose",
+      "links": [
+        {
+          "label": "San Jose",
+          "url": "https://www.sanjoseca.gov/your-government/departments/transportation/safety/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.sanjoseca.gov/home/showpublisheddocument/51859/637165770732770000"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Santa Barbara",
+      "links": [
+        {
+          "label": "Santa Barbara",
+          "url": "https://visionzero.santabarbaraca.gov/"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.santabarbaraca.gov/civicax/filebank/blobdload.aspx?BlobID=222251"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Sunnyvale",
+      "links": [
+        {
+          "label": "2019",
+          "url": "https://sunnyvale.ca.gov/civicax/filebank/blobdload.aspx?blobid=26613"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CA",
+      "community": "Watsonville",
+      "links": [
+        {
+          "label": "Watsonville",
+          "url": "https://www.cityofwatsonville.org/1612/Vision-Zero"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.cityofwatsonville.org/DocumentCenter/View/16152/Vision-Zero-Action-Plan-2021?bidId="
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CO",
+      "community": "Boulder",
+      "links": [
+        {
+          "label": "Boulder",
+          "url": "https://bouldercolorado.gov/services/vision-zero"
+        },
+        {
+          "label": "2019",
+          "url": "https://bouldercolorado.gov/media/1057/download?inline"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "CO",
+      "community": "Denver",
+      "links": [
+        {
+          "label": "Denver",
+          "url": "https://www.denvergov.org/Government/Citywide-Programs-and-Initiatives/Vision-Zero"
+        },
+        {
+          "label": "2017",
+          "url": "https://www.denvergov.org/files/assets/public/vision-zero/documents/denver-vision-zero-action-plan.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Denver"
+      }
+    },
+    {
+      "state": "CO",
+      "community": "Denver Regional Council of Governments",
+      "links": [
+        {
+          "label": "Denver Regional Council of Governments",
+          "url": "https://drcog.org/planning-great-region/transportation-planning/traffic-safety/regional-vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://drcog.org/sites/default/files/Taking_Action_on_Regional_Vision_Zero_ADOPTED_061620.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Denver"
+      }
+    },
+    {
+      "state": "DC",
+      "community": "Washington, D.C.",
+      "links": [
+        {
+          "label": "Washington, D.C.",
+          "url": "https://www.dcvisionzero.com/"
+        },
+        {
+          "label": "2015",
+          "url": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/page_content/attachments/VZActionPlan_forWebsite_FINAL-UPDATED_Part1.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "District of Columbia"
+      }
+    },
+    {
+      "state": "FL",
+      "community": "Ft. Lauderdale",
+      "links": [
+        {
+          "label": "2018",
+          "url": "https://www.fortlauderdale.gov/home/showpublisheddocument?id=34296"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "FL",
+      "community": "Hillsborough County MPO",
+      "links": [
+        {
+          "label": "Hillsborough County MPO",
+          "url": "https://planhillsborough.org/vision-zero/#:~:text=What%20is%20Vision%20Zero%20all,combined%20with%20unforgiving%20roadway%20designs."
+        },
+        {
+          "label": "2017",
+          "url": "https://planhillsborough.org/wp-content/uploads/2017/08/VZ_ActionPlan_Final_Dec2017-smaller.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Tampa"
+      }
+    },
+    {
+      "state": "FL",
+      "community": "Orlando",
+      "links": [
+        {
+          "label": "Orlando",
+          "url": "https://www.orlando.gov/Initiatives/Vision-Zero"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.orlando.gov/files/sharedassets/public/initiatives/vision-zero/vision-zero-action-plan-orlando-2021.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "MetroPlan Orlando"
+      }
+    },
+    {
+      "state": "FL",
+      "community": "Palm Beach Transportation Planning Agency",
+      "links": [
+        {
+          "label": "Palm Beach Transportation Planning Agency",
+          "url": "https://www.palmbeachtpa.org/safety"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.palmbeachtpa.org/static/sitefiles/2019_Palm_Beach_TPA_Vision_Zero_Action_Plan_FINAL.pdf"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.palmbeachtpa.org/static/sitefiles/Safety/252640.007_Report_Draft_v5.1.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Palm Beach County / Palm Beach TPA"
+      }
+    },
+    {
+      "state": "FL",
+      "community": "Space Coast Transportation Planning Organization (SCTPO)",
+      "links": [
+        {
+          "label": "Space Coast Transportation Planning Organization (SCTPO)",
+          "url": "https://www.spacecoasttpo.com/what-we-do/planning/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.spacecoasttpo.com/home/showpublisheddocument/466/637600083359670000"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Brevard County / Space Coast TPO"
+      }
+    },
+    {
+      "state": "FL",
+      "community": "Tampa",
+      "links": [
+        {
+          "label": "Tampa",
+          "url": "https://www.tampa.gov/visionzero"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.tampa.gov/document/vision-zero-action-plan-93816"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Tampa"
+      }
+    },
+    {
+      "state": "GA",
+      "community": "Atlanta",
+      "links": [
+        {
+          "label": "Atlanta",
+          "url": "https://atldot.atlantaga.gov/programs/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.atlantaga.gov/home/showdocument?id=53707&amp;t=637770233984978581"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Atlanta Regional Commission"
+      }
+    },
+    {
+      "state": "GA",
+      "community": "Macon-Bibb County",
+      "links": [
+        {
+          "label": "Macon-Bibb County",
+          "url": "https://psrb.maconbibb.us/vision-zero/"
+        },
+        {
+          "label": "2020",
+          "url": "ttps://go.boarddocs.com/ga/maconbibb/Board.nsf/files/BVATB6730437/$file/11-3-2020%20-%202020%20PSRB%20Vision%20Zero%20Action%20Plan%20Resolution%20with%20exhibit.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "HI",
+      "community": "Hawai’i Island",
+      "links": [
+        {
+          "label": "Hawai’i Island",
+          "url": "https://www.hawaiicounty.gov/our-county/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://heyzine.com/flip-book/e77b6ed2ea.html#page/18"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "HI",
+      "community": "Maui MPO",
+      "links": [
+        {
+          "label": "Maui MPO",
+          "url": "https://mauimpo.org/visionzeromaui"
+        },
+        {
+          "label": "2021",
+          "url": "https://mauimpo.org/sites/mauimpo.org/files/document/pdf/Maui%20Vision%20Zero%20Draft%20Action%20Plan_033021_combined.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "IL",
+      "community": "Chicago",
+      "links": [
+        {
+          "label": "Chicago",
+          "url": "https://www.chicago.gov/city/en/depts/cdot/supp_info/vision-zero-chicago.html"
+        },
+        {
+          "label": "2017",
+          "url": "https://secureservercdn.net/198.71.233.109/8gq.ef1.myftpupload.com/wp-content/uploads/2016/05/17_0612-VZ-Action-Plan_FOR-WEB.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Chicago"
+      }
+    },
+    {
+      "state": "MA",
+      "community": "Boston",
+      "links": [
+        {
+          "label": "Boston",
+          "url": "https://www.boston.gov/transportation/vision-zero"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.boston.gov/sites/default/files/file/document_files/2018/03/updated_visionzero_actionplan.pdf"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.boston.gov/sites/default/files/file/document_files/2019/02/vision_zero_2018_report.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Boston Region MPO"
+      }
+    },
+    {
+      "state": "MA",
+      "community": "Cambridge",
+      "links": [
+        {
+          "label": "Cambridge",
+          "url": "https://www.cambridgema.gov/StreetsAndTransportation/PoliciesOrdinancesAndPlans/VisionZero"
+        },
+        {
+          "label": "2017",
+          "url": "https://www.cambridgema.gov/-/media/Files/Traffic/visionzerodocuments/VisionZero_ActionPlan.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "MA",
+      "community": "Somerville",
+      "links": [
+        {
+          "label": "Somerville",
+          "url": "https://www.somervillema.gov/departments/programs/vision-zero-somerville"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.somervillema.gov/sites/default/files/vision-zero-action-plan.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "MD",
+      "community": "Montgomery County",
+      "links": [
+        {
+          "label": "Montgomery County",
+          "url": "https://www.montgomerycountymd.gov/visionzero/"
+        },
+        {
+          "label": "2017",
+          "url": "https://www.montgomerycountymd.gov/visionzero/action.html"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.montgomerycountymd.gov/visionzero/Resources/Files/FY22-23_Vision_Zero_Workplan.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Montgomery County"
+      }
+    },
+    {
+      "state": "MD",
+      "community": "Prince George’s County",
+      "links": [
+        {
+          "label": "Prince George’s County",
+          "url": "https://visionzero-princegeorges.hub.arcgis.com/"
+        },
+        {
+          "label": "2020",
+          "url": "https://princegeorges.maps.arcgis.com/sharing/rest/content/items/7e9260c819f34b8181858ba27b1f45c2/data"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Prince George's County"
+      }
+    },
+    {
+      "state": "MD",
+      "community": "Rockville",
+      "links": [
+        {
+          "label": "Rockville",
+          "url": "https://www.rockvillemd.gov/2312/Vision-Zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.rockvillemd.gov/DocumentCenter/View/38801/Vision-Zero-Action-Plan"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Rockville"
+      }
+    },
+    {
+      "state": "MI",
+      "community": "Ann Arbor",
+      "links": [
+        {
+          "label": "Ann Arbor",
+          "url": "https://www.a2gov.org/departments/engineering/Pages/Ann-Arbor-Moving-Together-Towards-Vision-Zero.aspx"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.a2gov.org/departments/engineering/Documents/Ann%20Arbor%20Moving%20Together_Final%20Plan_June%202021.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "MN",
+      "community": "Minneapolis",
+      "links": [
+        {
+          "label": "Minneapolis",
+          "url": "https://www.minneapolismn.gov/government/programs-initiatives/visionzero/"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.minneapolismn.gov/media/-www-content-assets/documents/VZ-Action-Plan-2020-22.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Minnesota DOT VRU HIN"
+      }
+    },
+    {
+      "state": "MO",
+      "community": "Columbia",
+      "links": [
+        {
+          "label": "Columbia",
+          "url": "https://www.como.gov/public-works/vision-zero/#:~:text=Vision%20Zero%20is%20a%20transportation,we%20pay%20for%20modern%20mobility."
+        },
+        {
+          "label": "2017",
+          "url": "https://www.como.gov/wp-content/uploads/2021/05/City-of-Columbia-Vision-Zero-Action-Plan-2017-2020.pdf"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.como.gov/public-works/vision-zero/#:~:text=Vision%20Zero%20is%20a%20transportation,we%20pay%20for%20modern%20mobility."
+        },
+        {
+          "label": "2019",
+          "url": "https://www.como.gov/public-works/vision-zero/#:~:text=Vision%20Zero%20is%20a%20transportation,we%20pay%20for%20modern%20mobility."
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Columbia"
+      }
+    },
+    {
+      "state": "NC",
+      "community": "Chapel Hill",
+      "links": [
+        {
+          "label": "Chapel Hill",
+          "url": "https://www.townofchapelhill.org/residents/transportation/bicycle-and-pedestrian/road-to-zero"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.townofchapelhill.org/home/showdocument?id=47124"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "NC",
+      "community": "Charlotte",
+      "links": [
+        {
+          "label": "Charlotte",
+          "url": "https://charlottenc.gov/VisionZero/Pages/VisionZero.aspx"
+        },
+        {
+          "label": "2019",
+          "url": "https://charlottenc.gov/VisionZero/Documents/Vision%20Zero%20Action%20Plan.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Charlotte"
+      }
+    },
+    {
+      "state": "NC",
+      "community": "Durham",
+      "links": [
+        {
+          "label": "Durham",
+          "url": "https://www.durhamnc.gov/2995/Vision-Zero"
+        },
+        {
+          "label": "2019",
+          "url": "https://durhamnc.gov/DocumentCenter/View/16268/Durham-Vision-Zero-Brochure-?bidId="
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Durham"
+      }
+    },
+    {
+      "state": "NC",
+      "community": "Greensboro",
+      "links": [
+        {
+          "label": "Greensboro",
+          "url": "https://www.greensboro-nc.gov/departments/transportation/safety-programs/vision-zero-greensboro"
+        },
+        {
+          "label": "2019",
+          "url": "https://user-kcmpnye.cld.bz/Vision-Zero-Greensboro-Two-Year-Action-Plan"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Greensboro"
+      }
+    },
+    {
+      "state": "NJ",
+      "community": "Hoboken",
+      "links": [
+        {
+          "label": "Hoboken",
+          "url": "https://www.vzhoboken.com/"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.vzhoboken.com/_files/ugd/365b92_f8391d8e75ba43c8accfc70e7c995ced.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Hoboken"
+      }
+    },
+    {
+      "state": "NJ",
+      "community": "Jersey City",
+      "links": [
+        {
+          "label": "Jersey City",
+          "url": "https://jerseycitynj.gov/residentresources/transportation/visionzero"
+        },
+        {
+          "label": "2019",
+          "url": "https://p1cdn4static.civiclive.com/UserFiles/Servers/Server_6189660/File/Community/Transportation/Vision%20Zero/Vision%20Zero_RP.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Jersey City"
+      }
+    },
+    {
+      "state": "NM",
+      "community": "Albuquerque",
+      "links": [
+        {
+          "label": "Albuquerque",
+          "url": "https://www.cabq.gov/vision-zero"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.cabq.gov/vision-zero/documents/abq-vzactionplan-2021-final.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "New Mexico DOT VRU HIN"
+      }
+    },
+    {
+      "state": "NV",
+      "community": "Truckee Meadows",
+      "links": [
+        {
+          "label": "Truckee Meadows",
+          "url": "https://visionzerotruckeemeadows.com/about/"
+        },
+        {
+          "label": "2019",
+          "url": "https://secureservercdn.net/166.62.114.250/qgo.bd7.myftpupload.com/wp-content/uploads/2020/10/VisionZeroActionPlan_TM-FINAL-.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "NY",
+      "community": "New York City",
+      "links": [
+        {
+          "label": "New York City",
+          "url": "https://www1.nyc.gov/content/visionzero/pages/"
+        },
+        {
+          "label": "2014",
+          "url": "http://www.nyc.gov/html/visionzero/pdf/nyc-vision-zero-action-plan.pdf"
+        },
+        {
+          "label": "2019",
+          "url": "https://www1.nyc.gov/html/dot/downloads/pdf/vz-2019-update-city-hall.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "New York City"
+      }
+    },
+    {
+      "state": "OH",
+      "community": "Columbus",
+      "links": [
+        {
+          "label": "Columbus",
+          "url": "https://www.columbus.gov/vzactionplan/"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.columbus.gov/WorkArea/DownloadAsset.aspx?id=2147519284"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Columbus"
+      }
+    },
+    {
+      "state": "OR",
+      "community": "Eugene",
+      "links": [
+        {
+          "label": "Eugene",
+          "url": "https://www.eugene-or.gov/4270/Vision-Zero"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.eugene-or.gov/DocumentCenter/View/52323/Vision-Zero-Action-Plan"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Eugene"
+      }
+    },
+    {
+      "state": "OR",
+      "community": "Metro (Portland MPO)",
+      "links": [
+        {
+          "label": "Metro (Portland MPO)",
+          "url": "https://www.oregonmetro.gov/regional-transportation-safety-plan"
+        },
+        {
+          "label": "2018",
+          "url": "https://www.oregonmetro.gov/sites/default/files/2019/01/29/2018-Regional-Transportation-Safety-Strategy_FINAL.pdf"
+        }
+      ],
+      "match": {
+        "status": "alias",
+        "group": "Portland"
+      }
+    },
+    {
+      "state": "OR",
+      "community": "Portland",
+      "links": [
+        {
+          "label": "Portland",
+          "url": "https://www.portland.gov/transportation/vision-zero"
+        },
+        {
+          "label": "2016",
+          "url": "https://www.portland.gov/sites/default/files/2020-04/vision-zero-action-plan.pdf"
+        },
+        {
+          "label": "2019",
+          "url": "https://www.portland.gov/sites/default/files/2020-05/portland-vision-zero-2-year-update.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Portland"
+      }
+    },
+    {
+      "state": "PA",
+      "community": "Harrisburg",
+      "links": [
+        {
+          "label": "Harrisburg",
+          "url": "https://visionzerohbg.com/"
+        },
+        {
+          "label": "2019",
+          "url": "https://visionzerohbg.com/wp-content/uploads/2019/07/Vision-Zero-Action-Plan_press.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Harrisburg"
+      }
+    },
+    {
+      "state": "PA",
+      "community": "Philadelphia",
+      "links": [
+        {
+          "label": "Philadelphia",
+          "url": "http://visionzerophl.com/"
+        },
+        {
+          "label": "2017",
+          "url": "http://visionzerophl.com/uploads/attachments/cj8a9vbdj074ojnd66ah3mxxi-2017-vz-action-plan-final.pdf"
+        },
+        {
+          "label": "2020",
+          "url": "http://visionzerophl.com/uploads/attachments/ckhnt3jvf042cx4d6x9nperbc-visionzeroactionplan2025-2020-11-17-print-compressed.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Philadelphia"
+      }
+    },
+    {
+      "state": "TN",
+      "community": "Nashville",
+      "links": [
+        {
+          "label": "Nashville",
+          "url": "https://www.nashville.gov/departments/transportation/plans-and-programs/vision-zero"
+        },
+        {
+          "label": "2022",
+          "url": "https://www.nashville.gov/sites/default/files/2022-03/NashvilleVZ_ActionPlan_FINAL.pdf?ct=1646248859"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Nashville"
+      }
+    },
+    {
+      "state": "TX",
+      "community": "Austin",
+      "links": [
+        {
+          "label": "Austin",
+          "url": "https://www.austintexas.gov/department/vision-zero"
+        },
+        {
+          "label": "2016",
+          "url": "https://www.austintexas.gov/sites/default/files/files/Imagine_Austin/VisionZero/ActionPlan_5.19.16adoption.pdf"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.austintexas.gov/sites/default/files/images/Transportation/Vision%20Zero%202021%20Update%20report.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Austin"
+      }
+    },
+    {
+      "state": "TX",
+      "community": "Houston",
+      "links": [
+        {
+          "label": "Houston",
+          "url": "https://houstontx.gov/visionzero/"
+        },
+        {
+          "label": "2020",
+          "url": "https://houstontx.gov/visionzero/pdf/VZAP_Final%20Report.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Houston"
+      }
+    },
+    {
+      "state": "TX",
+      "community": "San Antonio",
+      "links": [
+        {
+          "label": "San Antonio",
+          "url": "https://www.visionzerosa.com/default.aspx"
+        },
+        {
+          "label": "2016",
+          "url": "https://highways.dot.gov/safety/zero-deaths/=https://www.visionzerosa.com/Portals/38/Images/Resources/Vision-Zero-Action-Plan.pdf"
+        }
+      ],
+      "match": {
+        "status": "not_in_hin_inventory",
+        "group": ""
+      }
+    },
+    {
+      "state": "VA",
+      "community": "Alexandria",
+      "links": [
+        {
+          "label": "Alexandria",
+          "url": "https://www.alexandriava.gov/VisionZero"
+        },
+        {
+          "label": "2017",
+          "url": "https://www.alexandriava.gov/uploadedFiles/tes/info/Vision%20Zero%20Action%20Plan%20Final_12012017.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Alexandria"
+      }
+    },
+    {
+      "state": "VA",
+      "community": "Arlington County",
+      "links": [
+        {
+          "label": "Arlington County",
+          "url": "https://www.arlingtonva.us/Government/Programs/Transportation/Vision-Zero"
+        },
+        {
+          "label": "2021",
+          "url": "https://www.arlingtonva.us/files/sharedassets/public/Transportation/Documents/Action-Plan_revised_draft_v3.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Arlington"
+      }
+    },
+    {
+      "state": "VA",
+      "community": "Richmond",
+      "links": [
+        {
+          "label": "Richmond",
+          "url": "http://www.richmondgov.com/public-works/vision-zero"
+        },
+        {
+          "label": "2017",
+          "url": "http://www.richmondgov.com/sites/default/files/2021-05/VisionZero-RichmondActionPlan.pdf"
+        },
+        {
+          "label": "2020",
+          "url": "https://rva.gov/sites/default/files/2021-05/VisionZero-RichmondActionPlan.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Richmond"
+      }
+    },
+    {
+      "state": "WA",
+      "community": "Bellevue",
+      "links": [
+        {
+          "label": "Bellevue",
+          "url": "https://bellevuewa.gov/city-government/departments/transportation/safety-and-maintenance/traffic-safety/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2021/vision-zero-strategic-plan-120120.pdf"
+        },
+        {
+          "label": "2021",
+          "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2022/2021_VZAP_Final_Signed.pdf"
+        },
+        {
+          "label": "2022",
+          "url": "https://bellevuewa.gov/sites/default/files/media/pdf_document/2022/2022_VZAP_Final_Signed.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Bellevue"
+      }
+    },
+    {
+      "state": "WA",
+      "community": "Seattle",
+      "links": [
+        {
+          "label": "Seattle",
+          "url": "http://www.seattle.gov/transportation/projects-and-programs/safety-first/vision-zero"
+        },
+        {
+          "label": "2015",
+          "url": "https://www.seattle.gov/Documents/Departments/SDOT/SRTS/SRTSActionPlan.pdf#:~:text=As%20one%20of%20the%20key%20steps%20toward%20Vision,and%20increasing%20biking%20and%20walking%20in%20school%20communities."
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Seattle"
+      }
+    },
+    {
+      "state": "WI",
+      "community": "Madison",
+      "links": [
+        {
+          "label": "Madison",
+          "url": "https://www.cityofmadison.com/transportation/initiatives/vision-zero"
+        },
+        {
+          "label": "2020",
+          "url": "https://www.cityofmadison.com/transportation/documents/Vision%20Zero/Vision%20Zero%20Madison%20Action%20Plan.pdf"
+        }
+      ],
+      "match": {
+        "status": "direct",
+        "group": "Madison"
+      }
+    }
+  ]
+}

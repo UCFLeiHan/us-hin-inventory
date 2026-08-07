@@ -1,0 +1,1277 @@
+[
+  {
+    "state": "CA",
+    "place": "San Francisco",
+    "official": 2,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Los Angeles",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "SCAG California HIN Guidance",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "CO",
+    "place": "Denver",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "MetroPlan Orlando",
+    "official": 1,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": []
+  },
+  {
+    "state": "FL",
+    "place": "Tampa",
+    "official": 1,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Miami-Dade County",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "official",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Jacksonville",
+    "official": 3,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Pinellas County / Forward Pinellas",
+    "official": 1,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": []
+  },
+  {
+    "state": "FL",
+    "place": "Sarasota-Manatee MPO",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Palm Beach County / Palm Beach TPA",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Volusia-Flagler / River to Sea TPO",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Broward County",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "FL",
+    "place": "Brevard County / Space Coast TPO",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Illinois VRU HIN",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "KY",
+    "place": "Louisville HIN",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "KY",
+    "place": "Louisville Metro",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "LA",
+    "place": "New Orleans",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MA",
+    "place": "Boston Region MPO",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "MI",
+    "place": "SEMCOG",
+    "official": 2,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "MN",
+    "place": "MnDOT VRU HIN",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "NJ",
+    "place": "DVRPC NJ Regional HIN",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "NJ",
+    "place": "Hudson County HIN Appendix",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "NY",
+    "place": "New York City",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "NC",
+    "place": "Charlotte",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "OK",
+    "place": "Oklahoma City",
+    "official": 0,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": [
+      "official"
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Portland",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "OR",
+    "place": "Tigard",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "PA",
+    "place": "Philadelphia",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "PA",
+    "place": "Pittsburgh",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "TN",
+    "place": "Nashville",
+    "official": 0,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Austin",
+    "official": 3,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Houston",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 3,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "UT",
+    "place": "Mountainland Association of Governments",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Arlington",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Richmond",
+    "official": 0,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Seattle",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "DC",
+    "place": "District of Columbia",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "AZ",
+    "place": "NACOG / Northern Arizona",
+    "official": 2,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "AZ",
+    "place": "MetroPlan Flagstaff",
+    "official": 2,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "AR",
+    "place": "Northwest Arkansas Regional Planning Commission",
+    "official": 1,
+    "report": 0,
+    "dashboard": 2,
+    "gis": 1,
+    "missing": [
+      "report"
+    ]
+  },
+  {
+    "state": "GA",
+    "place": "Atlanta Regional Commission",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Illinois DOT VRU HIN",
+    "official": 0,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 2,
+    "missing": [
+      "official"
+    ]
+  },
+  {
+    "state": "IL",
+    "place": "Tri-County Regional Planning Commission",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "IN",
+    "place": "Indianapolis",
+    "official": 1,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": [
+      "report"
+    ]
+  },
+  {
+    "state": "KS",
+    "place": "Kansas DOT VRU HIN",
+    "official": 0,
+    "report": 1,
+    "dashboard": 2,
+    "gis": 1,
+    "missing": [
+      "official"
+    ]
+  },
+  {
+    "state": "MN",
+    "place": "Minnesota DOT VRU HIN",
+    "official": 1,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 2,
+    "missing": [
+      "report"
+    ]
+  },
+  {
+    "state": "NH",
+    "place": "New Hampshire DOT VRU",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "NM",
+    "place": "New Mexico DOT VRU HIN",
+    "official": 2,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "gis"
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "MORPC / Central Ohio",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Columbus",
+    "official": 1,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "OH",
+    "place": "Miami Valley Regional Planning Commission",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Dallas",
+    "official": 2,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 2,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "TX",
+    "place": "Harris County",
+    "official": 2,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": [
+      "report"
+    ]
+  },
+  {
+    "state": "WA",
+    "place": "Puget Sound Regional Council",
+    "official": 1,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "VA",
+    "place": "Arlington County",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CT",
+    "place": "Naugatuck Valley COG",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "IA",
+    "place": "Des Moines",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MO",
+    "place": "Kansas City",
+    "official": 3,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Las Vegas",
+    "official": 1,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "NV",
+    "place": "Zero Fatalities Nevada",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "WI",
+    "place": "Madison",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Sonoma County",
+    "official": 1,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "CA",
+    "place": "Cupertino",
+    "official": 0,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "NC",
+    "place": "Greensboro",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "ID",
+    "place": "COMPASS / Treasure Valley",
+    "official": 1,
+    "report": 2,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "gis"
+    ]
+  },
+  {
+    "state": "DE",
+    "place": "Dover/Kent County MPO",
+    "official": 0,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "gis"
+    ]
+  },
+  {
+    "state": "DE",
+    "place": "New Castle County / WILMAPCO",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "AK",
+    "place": "Anchorage",
+    "official": 2,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "HI",
+    "place": "O‘ahu / Honolulu",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "HI",
+    "place": "O‘ahu MPO",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "ME",
+    "place": "Greater Portland / PACTS",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "ME",
+    "place": "KACTS / Southern Maine",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MS",
+    "place": "Mississippi Gulf Coast MPO",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MS",
+    "place": "Central Mississippi PDD",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MS",
+    "place": "CHCRPA",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Billings",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Missoula",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MT",
+    "place": "Montana DOT VRU",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "ND",
+    "place": "Grand Forks-East Grand Forks MPO",
+    "official": 0,
+    "report": 2,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "gis"
+    ]
+  },
+  {
+    "state": "RI",
+    "place": "Rhode Island Statewide SS4A",
+    "official": 0,
+    "report": 1,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "gis"
+    ]
+  },
+  {
+    "state": "RI",
+    "place": "Newport",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "SC",
+    "place": "Lexington County",
+    "official": 0,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "SC",
+    "place": "Moncks Corner",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Rapid City",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "SECOG / Sioux Falls Region",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Sturgis",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "SD",
+    "place": "Spearfish",
+    "official": 0,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "VT",
+    "place": "Chittenden County / CCRPC",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "WV",
+    "place": "West Virginia DOT VRU",
+    "official": 1,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "WV",
+    "place": "HEPMPO / Hagerstown-Eastern Panhandle",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "WV",
+    "place": "New Martinsville",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Cheyenne MPO",
+    "official": 2,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Teton County",
+    "official": 0,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 1,
+    "missing": [
+      "official",
+      "report"
+    ]
+  },
+  {
+    "state": "WY",
+    "place": "Crook County",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "TARCOG / North Alabama",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Gadsden",
+    "official": 0,
+    "report": 0,
+    "dashboard": 1,
+    "gis": 0,
+    "missing": [
+      "official",
+      "report",
+      "gis"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Fairhope",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "report",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "AL",
+    "place": "Huntsville",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "MD",
+    "place": "Montgomery County",
+    "official": 2,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "dashboard"
+    ]
+  },
+  {
+    "state": "MD",
+    "place": "Prince George's County",
+    "official": 1,
+    "report": 0,
+    "dashboard": 0,
+    "gis": 1,
+    "missing": [
+      "report",
+      "dashboard"
+    ]
+  },
+  {
+    "state": "NE",
+    "place": "Sidney",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  },
+  {
+    "state": "NE",
+    "place": "Scottsbluff",
+    "official": 0,
+    "report": 1,
+    "dashboard": 0,
+    "gis": 0,
+    "missing": [
+      "official",
+      "dashboard",
+      "gis"
+    ]
+  }
+]
