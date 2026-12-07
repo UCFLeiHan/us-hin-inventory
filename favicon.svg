@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>High Injury Network</title>
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="8" fill="#f0f7f6" stroke="#8cb3b7" stroke-width="1.5"/>
+  <g fill="none" stroke="#0b6b78" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3">
+    <path d="M8 10h12l10 7v13H17L9 25Z"/>
+    <path d="m20 10 2 10 8 10m-21-5 13-5"/>
+  </g>
+  <path d="m9 25 13-5 8-3" fill="none" stroke="#b24118" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.6"/>
+  <g fill="#f0f7f6" stroke="#0b6b78" stroke-width="2">
+    <circle cx="8" cy="10" r="2.3"/>
+    <circle cx="20" cy="10" r="2.3"/>
+    <circle cx="30" cy="30" r="2.3"/>
+    <circle cx="17" cy="30" r="2.3"/>
+  </g>
+  <circle cx="22" cy="20" r="2" fill="#fff2e9"/>
+</svg>
